@@ -231,6 +231,82 @@ details p{margin:8px 0 0}
   #civics .score{min-width:54px}
   #civics .panelhead{justify-content:space-between}
 }
+#roundBar{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:15px 19px}
+#roundBar button{font-size:1.04rem;min-height:46px;line-height:1.2;color:#45617e;padding:6px}
+#roundBar button b{border-radius:50%;background:#e7f1fb;display:grid;place-items:center;width:29px;height:29px;flex:none;font-weight:1000}
+#roundBar small{display:none}
+#roundBar button[aria-pressed=true]{background:#e1f2ff;color:#175aad}
+#roundBar button[aria-pressed=true] b{background:var(--blue);color:white}
+.district{position:relative;background:linear-gradient(#94d9ff,#ddf6ff 60%);isolation:isolate}
+.skyline{position:absolute;width:100%;height:100%;inset:0;z-index:-1}
+#offices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3%;padding:3% 3% 2.5%}
+.office{--office:#2265c7;display:flex;flex-direction:column;gap:0;position:relative;padding:0;-webkit-tap-highlight-color:transparent}
+.president{--office:#087859}
+.court{--office:#7351b5}
+.office:enabled:hover,.office:enabled:active{background:none;transform:none}
+.office>svg{width:80%;max-width:249px;transition:transform .17s ease;filter:drop-shadow(0 4px 1px #2c55721a)}
+.officeSign{display:flex;flex-direction:column;align-items:center;justify-content:start;position:relative;width:92%;background:white;border:3px solid var(--office);box-shadow:0 4px 0 #23456d30;border-radius:17px;line-height:1.2;overflow:hidden;color:var(--ink);padding-bottom:10px}
+.officeSign b{font:600 1.55rem/1.15 var(--display);color:#fff;background:var(--office);padding:5px 4px 9px;width:100%;margin-bottom:7px}
+.officeSign span{font-size:1.03rem;font-weight:950}
+.officeSign small{font-size:.92rem;color:#486380;font-weight:730;margin-top:3px}
+.office.aim>svg,.office:enabled:hover>svg{transform:translateY(-6px)}
+.office.aim .officeSign,.office:enabled:hover .officeSign{box-shadow:0 0 0 5px #ffe970,0 4px 12px #1d5e8666}
+.office:disabled{opacity:1}
+.office.away{opacity:.66;filter:saturate(.65)}
+.office.received .officeSign{box-shadow:0 0 0 5px #ffe16c}
+.office.received::after,.office.mistake::after{content:"✓";display:grid;place-items:center;position:absolute;top:10%;right:9%;color:white;font-size:1.65rem;font-weight:1000;background:#188352;width:48px;height:48px;border:4px solid white;border-radius:50%;box-shadow:0 3px 6px #163e6850;animation:stampIn .38s ease}
+.office.mistake::after{content:"×";background:#d04c33}
+@keyframes stampIn{0%{transform:scale(.3) rotate(-30deg)}70%{transform:scale(1.18) rotate(5deg)}100%{transform:scale(1)}}
+#mailbox{padding:24px 28px;display:grid;grid-template-columns:1fr 165px;align-items:center;gap:16px 26px}
+#letter{background:linear-gradient(white,white) padding-box,repeating-linear-gradient(120deg,#e45b51 0 15px,#fffbef 15px 27px,#5488cf 27px 42px,#fffbef 42px 54px) border-box;border:5px solid transparent;border-radius:16px;box-shadow:0 0 0 1px #dce5f2,0 4px 0 #dde6f2;display:flex;align-items:center;gap:19px;padding:14px 20px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;min-height:115px}
+#letter:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+#letter.delivered{cursor:auto;background:linear-gradient(#f4faff,#f4faff) padding-box;border:2px solid #d5e7f7;box-shadow:none;touch-action:auto}
+#letter:active:not(.delivered){cursor:grabbing}
+#letter .grip{margin-left:auto;flex:none;width:17px;height:33px;background:radial-gradient(circle,#91adc8 2.5px,transparent 2.9px) 0 0/8px 8px}
+#letter.delivered .grip{display:none}
+#letter>svg{width:84px;flex:none}
+#mailCount{font-size:.95rem;font-weight:950;color:#2a639d;margin-bottom:4px}
+#job{font-size:1.39rem;line-height:1.24}
+#mailbox button{padding:9px 12px;margin:0;min-height:50px}
+#delivery{grid-column:1/-1;padding:13px 16px;font-weight:780;line-height:1.4;border-radius:12px}
+#delivery:empty{display:none}
+#delivery:not(.clue,.good){background:#f0f7ff}
+.flyingMail{position:fixed;pointer-events:none;filter:drop-shadow(0 4px 6px #193a6140);width:88px;z-index:10;transform:translate(-50%,-95%) rotate(-8deg)}
+@media(min-width:1001px) and (max-width:1220px){
+ .nav{gap:5px}.activities{gap:0}.activities a{font-size:.92rem;padding:10px;gap:6px}.logo{font-size:1.62rem}.logo svg{width:41px}.nav button{padding:8px;font-size:.95rem}nav[aria-label=Tools]{gap:4px}
+}
+@media(min-width:1001px) and (max-width:1100px){.activities .icon{display:none}}
+@media(max-width:850px){
+ #roundBar{gap:5px;padding:12px 8px}#roundBar button{font-size:.92rem;gap:6px}
+ #offices{padding:4% 1% 3%;gap:1%}
+ .officeSign{width:95%}.officeSign b{font-size:1.27rem}
+ .officeSign span{font-size:.94rem}.officeSign small{font-size:.86rem}
+ #mailbox{padding:20px;grid-template-columns:1fr 130px;gap:12px 16px}#letter{padding:12px;gap:12px}
+ #letter>svg{width:65px}#job{font-size:1.17rem}
+}
+@media(max-width:650px){
+ .nav .activities{gap:0}.activities .icon{display:none}.activities a{white-space:nowrap;padding:10px 4px;font-size:clamp(.78rem,3.4vw,.95rem);flex:1 0 auto}
+ #roundBar{padding:8px 4px;gap:2px}
+ #roundBar button{flex-direction:column;min-height:63px;padding:5px 1px;gap:4px}
+ #roundBar button b{height:23px;width:23px;font-size:.86rem}
+ #roundBar span{display:none}#roundBar small{display:block;font-size:clamp(.74rem,3.25vw,.92rem)}
+ #offices{padding:7% 1.5% 5%;gap:1.5%}
+ .skyline{height:84%}.district{background:linear-gradient(#96dafc,#e2f9ff 43%,#89d48a 49%)}
+ .office>svg{width:100%}
+ .officeSign{width:100%;flex:1;border-width:2px;border-radius:12px;padding-bottom:6px}
+ .officeSign b{font-size:clamp(.9rem,4.1vw,1.18rem);padding:5px 0 6px;margin-bottom:4px}
+ .officeSign span,.officeSign small{display:flex;align-items:center;justify-content:center;min-height:2.4em;font-size:clamp(.76rem,3.25vw,.9rem);padding:0 4px;line-height:1.15}
+ .officeSign small{margin-top:1px;font-size:clamp(.76rem,3.2vw,.88rem)}
+ .office.received::after,.office.mistake::after{font-size:1.15rem;width:30px;height:30px;right:1%;top:-4%;border-width:2px}
+ #mailbox{display:flex;flex-direction:column;align-items:stretch;padding:15px 12px;gap:12px}
+ #mailbox button{min-height:43px;order:2}
+ #letter{border-width:4px;min-height:96px;padding:10px 8px;gap:9px}
+ #letter>svg,.flyingMail{width:50px}#letter .grip{width:9px}#job{font-size:1.06rem}
+ #mailCount{font-size:.84rem}
+ #delivery{padding:10px 12px;font-size:.92rem}
+}
+@media(max-width:355px){.activities a{font-size:.73rem;padding:10px 1px}#letter>svg{width:38px}.officeSign b{font-size:.84rem}}
+@media(min-width:651px) and (max-width:850px){#mailbox{grid-template-columns:1fr 149px}#mailbox button{padding-inline:6px}}
 
 </style>
 </head>
@@ -256,6 +332,7 @@ details p{margin:8px 0 0}
 <nav class="activities" aria-label="Activities">
 <a href="#map"><svg class="icon"><use href="#mapIcon"/></svg>State map</a>
 <a href="#constitution"><svg class="icon"><use href="#paperIcon"/></svg>Constitution</a>
+<a href="#branches"><svg class="icon" viewBox="0 0 24 24"><path d="M12 6v5M4 15v-4h16v4M12 11v4"/><circle cx="12" cy="4" r="2.5"/><circle cx="4" cy="18" r="2.5"/><circle cx="12" cy="18" r="2.5"/><circle cx="20" cy="18" r="2.5"/></svg>Branches</a>
 <a href="#bill-to-law"><svg class="icon"><use href="#lawIcon"/></svg>Bill to law</a>
 </nav>
 <nav aria-label="Tools"><button id="journal"><svg class="icon"><use href="#book"/></svg>History journal</button>
@@ -449,6 +526,96 @@ details p{margin:8px 0 0}
       <button class="secondary" id="routes"><svg class="icon"><use href="#book"/></svg>How laws work</button>
     </aside>
   </section>
+  <section id="branchGame" class="sheet" aria-label="Government mail delivery" hidden>
+  <div id="roundBar" role="group" aria-label="Choose a mail route"></div>
+  <div class="district">
+    <svg class="skyline" viewBox="0 0 1080 300" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <g id="trees">
+          <path fill="#54ae7a" d="M0 100V66q-14-4-2-25 0-22 12-22 13 3 12 25 12 17-2 22v34Z"/>
+          <circle cx="39" cy="66" r="21" fill="#82ca68"/><circle cx="22" cy="77" r="13" fill="#6dbc77"/>
+          <path d="M10 50v46m30-30v31" fill="none" stroke="#37896a" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <g id="dcCloud" fill="white"><path d="M0 0Q3-16 22-16c4-32 54-42 67-8q29-5 33 24Z"/><rect x="21" y="6" width="81" height="5" rx="3"/></g>
+        <g id="dcBirds" fill="none" stroke="#578dbd" stroke-width="3" stroke-linecap="round">
+          <path d="M0 10q9-4 15 4 4-11 15-10m7 13q8-3 11 4 4-7 11-6"/>
+        </g>
+      </defs>
+      <g opacity=".86"><use href="#dcCloud" transform="translate(20 69) scale(.85)"/><use href="#dcCloud" transform="translate(345 87) scale(.7)"/><use href="#dcCloud" transform="translate(688 60) scale(.8)"/><use href="#dcCloud" transform="translate(980 88) scale(.65)"/></g>
+      <use href="#dcBirds" transform="translate(268 39) scale(.78)"/><use href="#dcBirds" transform="translate(845 26) scale(.8)"/>
+      <path fill="#9fd3de" d="M0 180v-57h60v-18h28v60h140v-43h46v15h31v-15h38l4-66 7-10 7 10 5 102h18v-38h36v-11h41v45h135v-42h42v27h31v-19h34v-10h18v-5h8v5h26v20h45v-13h49v44h99v-41h61v18h25v-20h56v130H0Z"/>
+      <path fill="#87cba3" d="M0 173Q136 122 365 163T731 152Q950 126 1080 160V300H0Z"/>
+      <path fill="#b5e58a" d="M0 167Q171 184 340 167T700 178Q911 192 1080 151V300H0Z"/>
+      <path fill="#89d48a" d="M0 191Q225 176 390 198T697 190Q934 171 1080 185V300H0Z"/>
+      <g transform="translate(0 84)"><use href="#trees" x="24"/><use href="#trees" x="302"/><use href="#trees" transform="translate(393 4) scale(-.8 .93)"/><use href="#trees" x="679"/><use href="#trees" transform="translate(771 3) scale(-1 .91)"/><use href="#trees" x="1020"/></g>
+      <path fill="#fae8b2" opacity=".8" d="m165 187-63 113h160l-66-113Zm357 0-63 113h160l-66-113Zm357 0-63 113h160l-66-113Z"/>
+    </svg>
+    <div id="offices">
+      <button data-office="0" aria-describedby="job" class="office congress">
+        <svg viewBox="0 0 240 165" aria-hidden="true"><ellipse cx="120" cy="152" rx="113" ry="9" fill="#246757" opacity=".25"/><use href="#capitol" x="20" width="200" height="160"/></svg>
+        <span class="officeSign"><b>Legislative</b><span>Congress</span><small>Makes laws</small></span>
+      </button>
+      <button data-office="1" aria-describedby="job" class="office president">
+        <svg viewBox="0 0 240 165" aria-hidden="true">
+          <defs>
+            <g id="dcWindow" fill="#5390ac" stroke="#366582" stroke-width="2"><rect width="10" height="18" rx="1"/><path d="M0 7h10" stroke="#d1f4ff"/></g>
+            <g id="dcWing"><use href="#dcWindow" x="23" y="84"/><use href="#dcWindow" x="45" y="84"/><use href="#dcWindow" x="67" y="84"/><use href="#dcWindow" x="23" y="115"/><use href="#dcWindow" x="45" y="115"/><use href="#dcWindow" x="67" y="115"/></g>
+          </defs>
+          <ellipse cx="120" cy="152" rx="117" ry="9" fill="#246757" opacity=".25"/>
+          <g stroke="#23556b" stroke-width="3.2" stroke-linejoin="round" fill="white">
+            <path d="M120 55V5"/><path fill="#f36050" d="M120 6h31l-6 9 6 9h-31Z" stroke-width="2"/>
+            <path d="M38 70V43h13v27m138 0V43h13v27"/><path fill="#5a98aa" d="m9 68 26-15h170l26 15Z"/>
+            <path fill="#f9ffff" d="M13 70h214v75H13Z"/><path fill="#b2d8df" d="M7 65h226v9H7Z"/>
+            <use href="#dcWing"/><use href="#dcWing" transform="translate(240 0) scale(-1 1)"/>
+            <path fill="#a7ccdc" d="M79 75h82v70H79Z"/><path fill="#315573" d="M111 143v-21a9 9 0 0 1 18 0v21Z"/>
+            <use href="#dcWindow" x="115" y="85"/>
+            <path stroke="#fff" stroke-width="10" d="M86 77v66m18-66v66m32-66v66m18-66v66"/>
+            <path d="m65 70 55-34 55 34v8H65Z"/><path d="m87 65 33-20 33 20Z" fill="#b8dbe3" stroke="none"/><circle cx="120" cy="58" r="5" fill="#f7ce62" stroke-width="2"/>
+            <path d="M8 141h224v9H8Z"/><path fill="#daecf6" d="M78 140h84l13 15H65Z"/><path d="M73 148h94" stroke-width="2"/>
+          </g>
+        </svg>
+        <span class="officeSign"><b>Executive</b><span>President &amp; agencies</span><small>Carries out laws</small></span>
+      </button>
+      <button data-office="2" aria-describedby="job" class="office court">
+        <svg viewBox="0 0 240 165" aria-hidden="true">
+          <defs><g id="dcColumn" stroke="#524b84" stroke-width="2.5" fill="white"><rect width="12" height="63" rx="2"/><path d="M8 4v55" stroke="#c8c7e7"/><path d="M-2 1h16v6H-2Zm0 56h16v6H-2Z"/></g></defs>
+          <ellipse cx="120" cy="152" rx="114" ry="9" fill="#246757" opacity=".25"/>
+          <g stroke="#474778" stroke-width="3.5" stroke-linejoin="round" fill="#fffdf8">
+            <path fill="#dfdfef" d="M12 68h216v72H12Z"/><path d="M8 63h224v10H8Z"/>
+            <path fill="#8e96c3" d="M37 65h166v72H37Z"/>
+            <path fill="#555787" d="M109 133V91h22v42M65 91h15v38H65zm95 0h15v38h-15z"/>
+            <g transform="translate(0 70)"><use href="#dcColumn" x="36"/><use href="#dcColumn" x="57"/><use href="#dcColumn" x="79"/><use href="#dcColumn" x="99"/><use href="#dcColumn" x="129"/><use href="#dcColumn" x="149"/><use href="#dcColumn" x="171"/><use href="#dcColumn" x="192"/></g>
+            <path d="M25 61 120 19l95 42v11H25Z"/><path fill="#d9d9f1" d="m50 59 70-31 70 31Z" stroke="none"/>
+            <path stroke-width="2.8" fill="#ffcb57" d="M120 33v22m-9 0h18m-26-14h34m-34 0-6 10h12Zm34 0-6 10h12Z"/>
+            <path d="M25 132h190v8H25Zm-6 8h202v7H19Zm-8 7h218v7H11Z"/>
+          </g>
+        </svg>
+        <span class="officeSign"><b>Judicial</b><span>Federal courts</span><small>Interprets laws</small></span>
+      </button>
+    </div>
+  </div>
+  <div id="mailbox">
+    <div id="letter" tabindex="0" role="group" aria-describedby="instruction">
+      <svg viewBox="0 0 100 82" aria-hidden="true">
+        <g transform="rotate(-8 50 41)" stroke-width="3" stroke-linejoin="round" stroke="#74421c">
+          <path d="M7 30 50 3l43 27v43H7Z" fill="#ffbf4c"/>
+          <path d="M16 59V14h68v45Z" fill="#fffdf6"/>
+          <path d="M28 25h42M28 34h29" stroke="#aac3db" stroke-linecap="round" stroke-width="4"/>
+          <path fill="#ffdb71" d="M7 30 50 57 93 30v45H7Z"/>
+          <path fill="#ffe695" d="m7 75 43-29 43 29Z"/>
+          <circle cx="50" cy="51" r="12" fill="#f35a49" stroke="#af3526"/>
+          <path d="m50 42 2 6 7 .2-5 4 2 6-6-4-6 4 2-6-5-4 7-.2Z" fill="#fff" stroke="none"/>
+        </g>
+      </svg>
+      <div><div id="mailCount"></div><h2 id="job" aria-live="polite"></h2></div>
+      <span class="grip" aria-hidden="true"></span>
+    </div>
+    <button class="gold" id="mailHint"><svg class="icon"><use href="#bulb"/></svg>Get a hint</button>
+    <button class="gold" id="mailNext" hidden>Next letter</button>
+    <div id="delivery" role="status"></div>
+  </div>
+</section>
+
   <div class="references"></div>
 </main>
 
@@ -1688,6 +1855,7 @@ byId("routes").onclick=()=>modal("How laws work",`
 <p><b>At the President’s desk</b> a signature makes the bill law. A veto sends it back with objections. Two-thirds of those voting in each chamber can override a veto when enough members are present.</p>
 <p><b>What if the President does nothing?</b> After ten days, not counting Sundays, the bill becomes law without a signature unless Congress adjourns in a way that prevents its return. Then it fails. That’s called a pocket veto.</p>`);
 byId("startAgain").onclick=()=>{
+  if(activity==="branches")return resetBranches();
   const isQuiz=activity==="constitution";
   modal("Start over?",'<p>This will reset '+(isQuiz?"all four Constitution chapters":"all three bill challenges")+'. Your other activities will stay saved.</p><button class="gold" id="resetActivity">Start over</button>');
   byId("resetActivity").onclick=()=>{
@@ -1699,28 +1867,213 @@ byId("startAgain").onclick=()=>{
 };
 function route(){
   if(dialog.open)dialog.close();
-  activity=["#constitution","#bill-to-law"].includes(location.hash)?location.hash.slice(1):"map";
-  const isMap=activity==="map", isQuiz=activity==="constitution";
+  cancelLetter();
+  activity=["#constitution","#bill-to-law","#branches"].includes(location.hash)?location.hash.slice(1):"map";
+  const isMap=activity==="map", isQuiz=activity==="constitution", isBranches=activity==="branches";
   byId("mapGame").hidden=!isMap;
   byId("journal").hidden=!isMap;
   byId("civics").hidden=isMap;
   document.querySelectorAll(".activities a").forEach(a=>a.setAttribute("aria-current",a.hash==="#"+activity?"page":"false"));
-  const title=isMap?"U.S. Map Challenge":isQuiz?"The U.S. Constitution":"How a bill becomes a law";
+  const title=isBranches?"Three Branches Challenge":isMap?"U.S. Map Challenge":isQuiz?"The U.S. Constitution":"How a bill becomes a law";
   document.title="State Quest • "+title;
-  byId("how").onclick=isMap?mapHelp:isQuiz?
+  byId("how").onclick=isMap?mapHelp:isBranches?branchHelp:isQuiz?
     ()=>modal("How to play","<p>Choose a chapter and answer five questions. If you miss one, use the explanation to try again. Open the study guide for help at any time.</p><p>Correct answers are saved in this browser. Practice a completed chapter as often as you like.</p>"):
     ()=>modal("How to play","<p>Read your bill’s story. Put the seven cards in order, from the earliest event to the last. Drag a card, tap it and then its new spot, or use the up and down buttons.</p><p>Check your order to see which steps are correct. A hint explains the first step that needs to move. Each story follows one possible path through Congress.</p>");
   if(!isMap){
     byId("lesson").hidden=!isQuiz;
-    byId("puzzle").hidden=isQuiz;
+    byId("puzzle").hidden=isQuiz||isBranches;
+    branchGame.hidden=!isBranches;
     textAt("activityTitle",title);
-    textAt("instruction",isQuiz?"Pick an answer and find out why it matters.":"Drag the steps into order, or tap a step and then its new spot.");
-    document.querySelector(".references").innerHTML="Explore the sources • "+(isQuiz?links.slice(0,3):[links[0],links[3]]).map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+'</a>').join(" · ");
-    if(isQuiz){practice=null;renderQuiz()}else renderBill();
+    textAt("instruction",isBranches?"Drag each letter to the right building, or tap the branch that can do the job.":isQuiz?"Pick an answer and find out why it matters.":"Drag the steps into order, or tap a step and then its new spot.");
+    document.querySelector(".references").innerHTML="Explore the sources • "+(isBranches?[["Branches of government","https://www.usa.gov/branches-of-government"],links[0]]:isQuiz?links.slice(0,3):[links[0],links[3]]).map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+'</a>').join(" · ");
+    if(isBranches)refreshMail();else if(isQuiz){practice=null;renderQuiz()}else renderBill();
   }
   window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",route);
+// Targets are 0 Congress, 1 President and agencies, 2 federal courts.
+// Each letter has a task, one clue, and a short explanation after delivery.
+const routes = [
+  {name:"Who does what?", short:"Meet the team", letters:[
+    [0,"Debate and pass a bill for safer bridges.","Which branch has two groups that both vote on bills?","Congress makes laws. The House and Senate must pass the same bill before sending it to the President."],
+    [2,"Decide what a federal law means when two sides disagree in court.","Look for the branch with judges.","Federal judges listen to both sides in a case. They interpret the law and decide how it applies."],
+    [1,"Sign a bill into law after Congress passes it.","Think about whose desk the bill goes to.","The President leads the executive branch. A presidential signature turns a bill into law."],
+    [1,"Send national park rangers to enforce a camping rule.","A park ranger works for a government agency.","The National Park Service is part of the executive branch. Its rangers put rules into action."],
+    [0,"Vote on how much federal money to spend on national parks.","Who decides what the country can spend?","Congress controls federal spending through laws. The President proposes a budget, and agencies carry out the spending laws."],
+    [2,"Review a lower federal court’s decision after someone appeals.","An appeal asks another court to review what happened.","A federal appeals court checks whether a lower court applied the law correctly. Both courts belong to the judicial branch."]
+  ]},
+  {name:"Sea turtle rescue", short:"Turtle rescue", letters:[
+    [0,"Kids spot sea turtle nests in danger. Who can introduce a new bill to protect them?","Anyone can suggest an idea. A senator or representative introduces it.","A member of Congress introduces the Sea Turtle Bill. In this story, both chambers vote to pass it."],
+    [1,"The bill passed both chambers. Who can sign it into law?","The bill leaves the Capitol and goes to the White House.","The President signs the bill. Now the law protects nests on national seashores."],
+    [1,"Put up signs and send rangers to guard the nests.","Think of the branch that puts the law to work.","Park rangers work for an executive agency. They protect the nests by carrying out the law."],
+    [2,"A beach visitor challenges a fine in federal court. Who decides whether the law covered that beach?","This is a dispute over what the law means.","A federal judge reads the law and hears the evidence. The court decides that this beach was outside the area the law covered."],
+    [0,"The law leaves a gap. Who can pass a new bill to include more beaches?","The court explained the old wording. Who can vote on new wording?","Congress can respond to a court’s reading of a law by changing the law. Both chambers pass a new bill and the President signs it."],
+    [1,"Update the park maps and train the rangers to protect the new areas.","Which branch runs the national parks?","The agency updates its maps. Congress wrote the rules, the courts settled a dispute, and the executive branch put the new protections into action."]
+  ]},
+  {name:"Checks and balances", short:"Power checks", letters:[
+    [1,"Congress passes a bill. Who can veto it and send it back?","This power belongs to the President.","A veto lets the President object to a bill. Congress can try to pass it again over that objection."],
+    [0,"The President vetoed the bill. Who can override the veto?","It takes a two-thirds vote in each chamber.","Congress can make the bill law over a veto if two-thirds of those voting in each chamber agree, with enough members present."],
+    [2,"Someone challenges the new law in a federal case. Who can rule that it violates the Constitution?","The branch must decide a real case about the law.","Federal courts can refuse to enforce an unconstitutional law. This check on the other branches is called judicial review."],
+    [1,"A Supreme Court seat opens. Who nominates a new justice?","One person in the White House gets to pick a candidate.","The President nominates a candidate. Choosing a name is only the first step."],
+    [0,"Who votes to confirm or reject the President’s nominee?","The Senate votes on the nomination. Which branch includes the Senate?","The Senate is part of Congress. Senators can say yes or no to the President’s choice. The House does not vote on this nomination."],
+    [2,"The new justice hears a case about a presidential order. Who can rule that the President went beyond the law?","Think about which branch the justice joined.","The courts can review actions by the President in a case. All three branches have limits, even when they disagree."]
+  ]}
+];
+const offices=[
+  ["Legislative","Congress writes and passes bills."],
+  ["Executive","The President and federal agencies carry out laws."],
+  ["Judicial","Federal courts interpret laws and decide cases."]
+];
+const mailKey="branch-mail-v1";
+const emptyMail=()=>({level:0,counts:routes.map(()=>0),waiting:routes.map(()=>false)});
+function loadMail(){
+  try{
+    const data=JSON.parse(localStorage.getItem(mailKey));
+    if(validIndex(data?.level,routes.length)&&["counts","waiting"].every(k=>Array.isArray(data[k])&&data[k].length===routes.length)
+      &&routes.every((level,i)=>validIndex(data.counts[i],level.letters.length+1)&&typeof data.waiting[i]==="boolean"
+        &&(!data.waiting[i]||data.counts[i]>0)))return data;
+  }catch{}
+  return emptyMail();
+}
+let mail=loadMail(), replay=null, mailDrag=null;
+const branchGame=byId("branchGame"), letter=byId("letter"), officesEl=byId("offices");
+const mailButtons=()=>Array.from(officesEl.querySelectorAll("button"));
+const saveMail=()=>{try{localStorage.setItem(mailKey,JSON.stringify(mail))}catch{}};
+function mailState(){
+  const i=mail.level, level=routes[i], count=replay?.count??mail.counts[i];
+  const finished=count===level.letters.length;
+  const waiting=finished||(replay?.waiting??mail.waiting[i]);
+  const number=count+(waiting?0:1);
+  return {i,level,count,finished,waiting,number,task:level.letters[number-1]};
+}
+function mailMessage(message,style=""){
+  byId("delivery").className=style;
+  textAt("delivery",message);
+}
+function refreshMail(){
+  const {level,i,task,waiting,finished,number}=mailState();
+  const earned=mail.counts.reduce((a,b)=>a+b,0);
+  const max=routes.reduce((a,r)=>a+r.letters.length,0);
+  meter(earned,max,"delivered");
+  byId("roundBar").innerHTML=routes.map((r,k)=>{
+    const done=mail.counts[k]===r.letters.length;
+    return '<button data-route="'+k+'" aria-pressed="'+(i===k)+'" aria-label="'+r.name+', '+mail.counts[k]+' of '+r.letters.length+' delivered"><b>'+(done?"✓":k+1)+'</b><span>'+r.name+'</span><small>'+r.short+'</small></button>';
+  }).join("");
+  mailButtons().forEach((button,k)=>{
+    button.disabled=waiting;
+    button.classList.remove("away","aim","mistake","received");
+    if(waiting)button.classList.add(task[0]===k?"received":"away");
+  });
+  letter.classList.toggle("delivered",waiting);
+  textAt("mailCount",(replay?"Practice · ":"")+(waiting?"Delivered to "+offices[task[0]][0].toLowerCase()+" branch":"Letter "+number+" of "+level.letters.length));
+  textAt("job",task[1]);
+  byId("mailNext").hidden=!waiting;
+  byId("mailHint").hidden=waiting;
+  if(waiting){
+    const final=finished&&earned===max;
+    textAt("mailNext",finished?(final?"Play again":"Next round"):"Next letter");
+    mailMessage((finished?(final?"All "+max+" letters delivered! ":"Round complete! "):"Correct! ")+task[3],"good");
+  }else{
+    mailMessage(i===1&&number===1?"This is a made-up story about a new federal law.":"");
+  }
+}
+function deliver(target){
+  const {task,i,waiting}=mailState();
+  if(waiting||!validIndex(target,3))return;
+  if(target!==task[0]){
+    mailButtons().forEach((b,k)=>b.classList.toggle("mistake",k===target));
+    mailMessage("Try another branch. "+offices[target][1]+" "+task[2],"clue");
+    return;
+  }
+  if(replay){replay.count++;replay.waiting=true}
+  else {mail.counts[i]++;mail.waiting[i]=true;saveMail()}
+  refreshMail();
+  byId("mailNext").focus({preventScroll:true});
+  const message=byId("delivery");
+  if(message.getBoundingClientRect().bottom>window.innerHeight)message.scrollIntoView({block:"nearest"});
+}
+function cancelLetter(){
+  mailDrag?.ghost?.remove();
+  mailDrag=null;
+  mailButtons().forEach(b=>b.classList.remove("aim"));
+}
+function changeRoute(index,practice=false){
+  cancelLetter();
+  mail.level=index;
+  replay=practice?{count:0,waiting:false}:null;
+  saveMail();
+  refreshMail();
+}
+byId("roundBar").onclick=e=>{
+  const button=e.target.closest("[data-route]");
+  if(!button)return;
+  const k=Number(button.dataset.route);
+  changeRoute(k,mail.counts[k]===routes[k].letters.length);
+  (mailButtons()[0]||letter).focus({preventScroll:true});
+};
+byId("mailNext").onclick=()=>{
+  const {finished,waiting,i}=mailState();
+  if(!waiting)return;
+  if(finished){
+    const next=routes.findIndex((level,k)=>mail.counts[k]<level.letters.length);
+    changeRoute(next<0?i:next,next<0);
+  }else{
+    if(replay)replay.waiting=false;
+    else mail.waiting[i]=false;
+    saveMail();
+    refreshMail();
+  }
+  revealTop();
+  (mailButtons()[0]||letter).focus({preventScroll:true});
+};
+byId("mailHint").onclick=()=>mailMessage(mailState().task[2],"clue");
+officesEl.onclick=e=>{
+  const building=e.target.closest("[data-office]");
+  if(building)deliver(Number(building.dataset.office));
+};
+function atOffice(e){
+  return document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-office]");
+}
+letter.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0||mailState().waiting)return;
+  letter.setPointerCapture(e.pointerId);
+  mailDrag={id:e.pointerId,x:e.clientX,y:e.clientY};
+};
+letter.onpointermove=e=>{
+  if(!mailDrag||mailDrag.id!==e.pointerId)return;
+  if(!mailDrag.ghost){
+    if(Math.hypot(e.clientX-mailDrag.x,e.clientY-mailDrag.y)<5)return;
+    const ghost=letter.querySelector("svg").cloneNode(true);
+    ghost.classList.add("flyingMail");
+    document.body.append(ghost);
+    mailDrag.ghost=ghost;
+  }
+  mailDrag.ghost.style.left=e.clientX+"px";
+  mailDrag.ghost.style.top=e.clientY+"px";
+  const target=atOffice(e);
+  mailButtons().forEach(b=>b.classList.toggle("aim",b===target));
+};
+letter.onpointerup=e=>{
+  if(!mailDrag||mailDrag.id!==e.pointerId)return;
+  const office=atOffice(e);
+  cancelLetter();
+  if(office)deliver(Number(office.dataset.office));
+  else mailMessage("Choose the branch that can do this job. Tap its building or drag the letter there.");
+};
+letter.onpointercancel=letter.onlostpointercapture=cancelLetter;
+function branchHelp(){
+  modal("Deliver the mail",`
+    <p>Read each letter. Drag it to the branch with that power, or pick a building with a tap. You can also use Tab and Enter.</p>
+    <p><b>Legislative · Article I</b><br>Congress meets at the Capitol. The House and Senate vote on bills and decide how to spend federal money.</p>
+    <p><b>Executive · Article II</b><br>The President works at the White House and leads the branch that carries out federal laws. The President can sign or veto bills.</p>
+    <p><b>Judicial · Article III</b><br>The Supreme Court and other federal courts interpret laws, settle cases and check whether government actions follow the Constitution.</p>
+    <p>Each route has six letters. Try again as often as you want. Choose a finished route for more practice without losing your score.</p>`);
+}
+function resetBranches(){
+  modal("Restart delivery?",'<p>This clears all 18 letters. Your map, Constitution and bill scores stay saved.</p><button class="gold" id="confirmMail">Start over</button>');
+  byId("confirmMail").onclick=()=>{mail=emptyMail();changeRoute(0);dialog.close()};
+}
+
 route();
 
 </script>

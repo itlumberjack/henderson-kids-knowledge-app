@@ -3,12 +3,13 @@ const source = name => readFileSync("src/"+name,"utf8");
 const font=(name,weight)=>"@font-face{font-family:"+name+";font-weight:"+weight+";font-display:swap;src:url(data:font/woff2;base64,"+readFileSync("src/fonts/"+name+".woff2","base64")+") format('woff2')}";
 const page=source("page.html")
 .replace("/* @fonts */",font("nunito","200 1000")+font("fredoka",600))
-.replace("/* @styles */",source("style.css")+source("civics.css"))
+.replace("/* @styles */",source("style.css")+source("civics.css")+source("branches.css"))
 .replace("<!-- @map -->",source("map.svg"))
 .replace("<!-- @mascot -->",source("eagle.svg"))
 .replace("// @history",source("history.js"))
 .replace("// @game",source("shapes.js")+source("game.js"))
 .replace("<!-- @activities -->",source("activities.html").replace("<!-- @art -->",source("civics.svg")))
-.replace("// @civics",source("lessons.js")+source("civics.js"))
+.replace("<!-- @branches -->",source("branches.html"))
+.replace("// @civics",source("lessons.js")+source("civics.js")+source("branches.js")+"\nroute();\n")
 .replace("@licenses",source("licenses.txt").replaceAll("--","—"));
 writeFileSync("index.html",page);

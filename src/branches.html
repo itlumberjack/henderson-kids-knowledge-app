@@ -1,0 +1,89 @@
+<section id="branchGame" class="sheet" aria-label="Government mail delivery" hidden>
+  <div id="roundBar" role="group" aria-label="Choose a mail route"></div>
+  <div class="district">
+    <svg class="skyline" viewBox="0 0 1080 300" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <g id="trees">
+          <path fill="#54ae7a" d="M0 100V66q-14-4-2-25 0-22 12-22 13 3 12 25 12 17-2 22v34Z"/>
+          <circle cx="39" cy="66" r="21" fill="#82ca68"/><circle cx="22" cy="77" r="13" fill="#6dbc77"/>
+          <path d="M10 50v46m30-30v31" fill="none" stroke="#37896a" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <g id="dcCloud" fill="white"><path d="M0 0Q3-16 22-16c4-32 54-42 67-8q29-5 33 24Z"/><rect x="21" y="6" width="81" height="5" rx="3"/></g>
+        <g id="dcBirds" fill="none" stroke="#578dbd" stroke-width="3" stroke-linecap="round">
+          <path d="M0 10q9-4 15 4 4-11 15-10m7 13q8-3 11 4 4-7 11-6"/>
+        </g>
+      </defs>
+      <g opacity=".86"><use href="#dcCloud" transform="translate(20 69) scale(.85)"/><use href="#dcCloud" transform="translate(345 87) scale(.7)"/><use href="#dcCloud" transform="translate(688 60) scale(.8)"/><use href="#dcCloud" transform="translate(980 88) scale(.65)"/></g>
+      <use href="#dcBirds" transform="translate(268 39) scale(.78)"/><use href="#dcBirds" transform="translate(845 26) scale(.8)"/>
+      <path fill="#9fd3de" d="M0 180v-57h60v-18h28v60h140v-43h46v15h31v-15h38l4-66 7-10 7 10 5 102h18v-38h36v-11h41v45h135v-42h42v27h31v-19h34v-10h18v-5h8v5h26v20h45v-13h49v44h99v-41h61v18h25v-20h56v130H0Z"/>
+      <path fill="#87cba3" d="M0 173Q136 122 365 163T731 152Q950 126 1080 160V300H0Z"/>
+      <path fill="#b5e58a" d="M0 167Q171 184 340 167T700 178Q911 192 1080 151V300H0Z"/>
+      <path fill="#89d48a" d="M0 191Q225 176 390 198T697 190Q934 171 1080 185V300H0Z"/>
+      <g transform="translate(0 84)"><use href="#trees" x="24"/><use href="#trees" x="302"/><use href="#trees" transform="translate(393 4) scale(-.8 .93)"/><use href="#trees" x="679"/><use href="#trees" transform="translate(771 3) scale(-1 .91)"/><use href="#trees" x="1020"/></g>
+      <path fill="#fae8b2" opacity=".8" d="m165 187-63 113h160l-66-113Zm357 0-63 113h160l-66-113Zm357 0-63 113h160l-66-113Z"/>
+    </svg>
+    <div id="offices">
+      <button data-office="0" aria-describedby="job" class="office congress">
+        <svg viewBox="0 0 240 165" aria-hidden="true"><ellipse cx="120" cy="152" rx="113" ry="9" fill="#246757" opacity=".25"/><use href="#capitol" x="20" width="200" height="160"/></svg>
+        <span class="officeSign"><b>Legislative</b><span>Congress</span><small>Makes laws</small></span>
+      </button>
+      <button data-office="1" aria-describedby="job" class="office president">
+        <svg viewBox="0 0 240 165" aria-hidden="true">
+          <defs>
+            <g id="dcWindow" fill="#5390ac" stroke="#366582" stroke-width="2"><rect width="10" height="18" rx="1"/><path d="M0 7h10" stroke="#d1f4ff"/></g>
+            <g id="dcWing"><use href="#dcWindow" x="23" y="84"/><use href="#dcWindow" x="45" y="84"/><use href="#dcWindow" x="67" y="84"/><use href="#dcWindow" x="23" y="115"/><use href="#dcWindow" x="45" y="115"/><use href="#dcWindow" x="67" y="115"/></g>
+          </defs>
+          <ellipse cx="120" cy="152" rx="117" ry="9" fill="#246757" opacity=".25"/>
+          <g stroke="#23556b" stroke-width="3.2" stroke-linejoin="round" fill="white">
+            <path d="M120 55V5"/><path fill="#f36050" d="M120 6h31l-6 9 6 9h-31Z" stroke-width="2"/>
+            <path d="M38 70V43h13v27m138 0V43h13v27"/><path fill="#5a98aa" d="m9 68 26-15h170l26 15Z"/>
+            <path fill="#f9ffff" d="M13 70h214v75H13Z"/><path fill="#b2d8df" d="M7 65h226v9H7Z"/>
+            <use href="#dcWing"/><use href="#dcWing" transform="translate(240 0) scale(-1 1)"/>
+            <path fill="#a7ccdc" d="M79 75h82v70H79Z"/><path fill="#315573" d="M111 143v-21a9 9 0 0 1 18 0v21Z"/>
+            <use href="#dcWindow" x="115" y="85"/>
+            <path stroke="#fff" stroke-width="10" d="M86 77v66m18-66v66m32-66v66m18-66v66"/>
+            <path d="m65 70 55-34 55 34v8H65Z"/><path d="m87 65 33-20 33 20Z" fill="#b8dbe3" stroke="none"/><circle cx="120" cy="58" r="5" fill="#f7ce62" stroke-width="2"/>
+            <path d="M8 141h224v9H8Z"/><path fill="#daecf6" d="M78 140h84l13 15H65Z"/><path d="M73 148h94" stroke-width="2"/>
+          </g>
+        </svg>
+        <span class="officeSign"><b>Executive</b><span>President &amp; agencies</span><small>Carries out laws</small></span>
+      </button>
+      <button data-office="2" aria-describedby="job" class="office court">
+        <svg viewBox="0 0 240 165" aria-hidden="true">
+          <defs><g id="dcColumn" stroke="#524b84" stroke-width="2.5" fill="white"><rect width="12" height="63" rx="2"/><path d="M8 4v55" stroke="#c8c7e7"/><path d="M-2 1h16v6H-2Zm0 56h16v6H-2Z"/></g></defs>
+          <ellipse cx="120" cy="152" rx="114" ry="9" fill="#246757" opacity=".25"/>
+          <g stroke="#474778" stroke-width="3.5" stroke-linejoin="round" fill="#fffdf8">
+            <path fill="#dfdfef" d="M12 68h216v72H12Z"/><path d="M8 63h224v10H8Z"/>
+            <path fill="#8e96c3" d="M37 65h166v72H37Z"/>
+            <path fill="#555787" d="M109 133V91h22v42M65 91h15v38H65zm95 0h15v38h-15z"/>
+            <g transform="translate(0 70)"><use href="#dcColumn" x="36"/><use href="#dcColumn" x="57"/><use href="#dcColumn" x="79"/><use href="#dcColumn" x="99"/><use href="#dcColumn" x="129"/><use href="#dcColumn" x="149"/><use href="#dcColumn" x="171"/><use href="#dcColumn" x="192"/></g>
+            <path d="M25 61 120 19l95 42v11H25Z"/><path fill="#d9d9f1" d="m50 59 70-31 70 31Z" stroke="none"/>
+            <path stroke-width="2.8" fill="#ffcb57" d="M120 33v22m-9 0h18m-26-14h34m-34 0-6 10h12Zm34 0-6 10h12Z"/>
+            <path d="M25 132h190v8H25Zm-6 8h202v7H19Zm-8 7h218v7H11Z"/>
+          </g>
+        </svg>
+        <span class="officeSign"><b>Judicial</b><span>Federal courts</span><small>Interprets laws</small></span>
+      </button>
+    </div>
+  </div>
+  <div id="mailbox">
+    <div id="letter" tabindex="0" role="group" aria-describedby="instruction">
+      <svg viewBox="0 0 100 82" aria-hidden="true">
+        <g transform="rotate(-8 50 41)" stroke-width="3" stroke-linejoin="round" stroke="#74421c">
+          <path d="M7 30 50 3l43 27v43H7Z" fill="#ffbf4c"/>
+          <path d="M16 59V14h68v45Z" fill="#fffdf6"/>
+          <path d="M28 25h42M28 34h29" stroke="#aac3db" stroke-linecap="round" stroke-width="4"/>
+          <path fill="#ffdb71" d="M7 30 50 57 93 30v45H7Z"/>
+          <path fill="#ffe695" d="m7 75 43-29 43 29Z"/>
+          <circle cx="50" cy="51" r="12" fill="#f35a49" stroke="#af3526"/>
+          <path d="m50 42 2 6 7 .2-5 4 2 6-6-4-6 4 2-6-5-4 7-.2Z" fill="#fff" stroke="none"/>
+        </g>
+      </svg>
+      <div><div id="mailCount"></div><h2 id="job" aria-live="polite"></h2></div>
+      <span class="grip" aria-hidden="true"></span>
+    </div>
+    <button class="gold" id="mailHint"><svg class="icon"><use href="#bulb"/></svg>Get a hint</button>
+    <button class="gold" id="mailNext" hidden>Next letter</button>
+    <div id="delivery" role="status"></div>
+  </div>
+</section>

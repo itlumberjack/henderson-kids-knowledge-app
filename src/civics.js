@@ -300,6 +300,7 @@ byId("routes").onclick=()=>modal("How laws work",`
 <p><b>At the President’s desk</b> a signature makes the bill law. A veto sends it back with objections. Two-thirds of those voting in each chamber can override a veto when enough members are present.</p>
 <p><b>What if the President does nothing?</b> After ten days, not counting Sundays, the bill becomes law without a signature unless Congress adjourns in a way that prevents its return. Then it fails. That’s called a pocket veto.</p>`);
 byId("startAgain").onclick=()=>{
+  if(activity==="branches")return resetBranches();
   const isQuiz=activity==="constitution";
   modal("Start over?",'<p>This will reset '+(isQuiz?"all four Constitution chapters":"all three bill challenges")+'. Your other activities will stay saved.</p><button class="gold" id="resetActivity">Start over</button>');
   byId("resetActivity").onclick=()=>{
@@ -311,26 +312,27 @@ byId("startAgain").onclick=()=>{
 };
 function route(){
   if(dialog.open)dialog.close();
-  activity=["#constitution","#bill-to-law"].includes(location.hash)?location.hash.slice(1):"map";
-  const isMap=activity==="map", isQuiz=activity==="constitution";
+  cancelLetter();
+  activity=["#constitution","#bill-to-law","#branches"].includes(location.hash)?location.hash.slice(1):"map";
+  const isMap=activity==="map", isQuiz=activity==="constitution", isBranches=activity==="branches";
   byId("mapGame").hidden=!isMap;
   byId("journal").hidden=!isMap;
   byId("civics").hidden=isMap;
   document.querySelectorAll(".activities a").forEach(a=>a.setAttribute("aria-current",a.hash==="#"+activity?"page":"false"));
-  const title=isMap?"U.S. Map Challenge":isQuiz?"The U.S. Constitution":"How a bill becomes a law";
+  const title=isBranches?"Three Branches Challenge":isMap?"U.S. Map Challenge":isQuiz?"The U.S. Constitution":"How a bill becomes a law";
   document.title="State Quest • "+title;
-  byId("how").onclick=isMap?mapHelp:isQuiz?
+  byId("how").onclick=isMap?mapHelp:isBranches?branchHelp:isQuiz?
     ()=>modal("How to play","<p>Choose a chapter and answer five questions. If you miss one, use the explanation to try again. Open the study guide for help at any time.</p><p>Correct answers are saved in this browser. Practice a completed chapter as often as you like.</p>"):
     ()=>modal("How to play","<p>Read your bill’s story. Put the seven cards in order, from the earliest event to the last. Drag a card, tap it and then its new spot, or use the up and down buttons.</p><p>Check your order to see which steps are correct. A hint explains the first step that needs to move. Each story follows one possible path through Congress.</p>");
   if(!isMap){
     byId("lesson").hidden=!isQuiz;
-    byId("puzzle").hidden=isQuiz;
+    byId("puzzle").hidden=isQuiz||isBranches;
+    branchGame.hidden=!isBranches;
     textAt("activityTitle",title);
-    textAt("instruction",isQuiz?"Pick an answer and find out why it matters.":"Drag the steps into order, or tap a step and then its new spot.");
-    document.querySelector(".references").innerHTML="Explore the sources • "+(isQuiz?links.slice(0,3):[links[0],links[3]]).map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+'</a>').join(" · ");
-    if(isQuiz){practice=null;renderQuiz()}else renderBill();
+    textAt("instruction",isBranches?"Drag each letter to the right building, or tap the branch that can do the job.":isQuiz?"Pick an answer and find out why it matters.":"Drag the steps into order, or tap a step and then its new spot.");
+    document.querySelector(".references").innerHTML="Explore the sources • "+(isBranches?[["Branches of government","https://www.usa.gov/branches-of-government"],links[0]]:isQuiz?links.slice(0,3):[links[0],links[3]]).map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+'</a>').join(" · ");
+    if(isBranches)refreshMail();else if(isQuiz){practice=null;renderQuiz()}else renderBill();
   }
   window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",route);
-route();
