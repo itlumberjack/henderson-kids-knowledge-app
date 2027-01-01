@@ -108,6 +108,129 @@ details p{margin:8px 0 0}
 }
 @media(min-width:651px) and (max-width:1060px){.score{width:193px}.score>div{white-space:nowrap}.intro p{font-size:1rem}}
 @media(max-width:650px){.score>div{white-space:nowrap}.tile{min-width:0;overflow-wrap:anywhere}.intro p{font-size:.9rem}}
+[hidden]{display:none!important}
+.activities{gap:5px}
+.activities a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#415e7d;line-height:1.25;padding:12px 15px;border-radius:14px;font-weight:900}
+.activities a:hover{background:#f0f8ff}
+.activities [aria-current=page]{background:#e0f1ff;color:#165ec0}
+.activities .icon{width:21px;height:21px}
+#civics{max-width:1100px}
+#activityTitle:focus,#prompt:focus{outline:none}
+#civics .score{width:182px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 316px;align-items:start;gap:24px}
+.sheet{background:white;border-radius:24px;border:2px solid var(--edge);box-shadow:var(--shadow);overflow:hidden}
+.banner,.hill{background:linear-gradient(135deg,#d6f3ff,#a0dfff)}
+.banner{display:flex;align-items:center;position:relative;height:166px;padding-left:32px;isolation:isolate}
+.banner>div{z-index:1}
+#qNumber{font-size:1rem;font-weight:900;color:#285b8f;margin-bottom:6px}
+.banner h2{font-size:clamp(1.75rem,2.4vw,2.1rem)}
+.banner svg{position:absolute;right:0;bottom:0;height:auto;width:min(53%,368px);mask-image:linear-gradient(90deg,transparent,#000 20%)}
+.question,.order{padding:24px 30px 26px}
+.question h2{line-height:1.24;font-size:1.62rem}
+#choices{display:grid;gap:12px;margin-top:20px}
+.answer,.secondary,.step,#chapters button,#cases button{background:white;border:2px solid #dbe7f2;box-shadow:0 3px #e2ecf6;border-radius:14px;text-align:left}
+.answer{justify-content:flex-start;padding:10px 16px;gap:15px;font-size:1.08rem;min-height:60px}
+.answer b{border-radius:11px;display:grid;place-items:center;min-width:34px;height:34px;font-weight:1000;background:#e3f1ff;color:#1d62c2}
+.answer:nth-child(2) b{background:#eee7ff;color:#7547b8}
+.answer:nth-child(3) b{background:#ffefce;color:#974a0c}
+.answer:disabled,.step:disabled{opacity:1}
+.answer.right,.right .step,.good{background:#e0f9eb;border-color:#6dd5a6;box-shadow:none;color:#126042}
+.answer.wrong,.wrong .step{background:#fff2ed;border-color:#eea28b;box-shadow:none;color:#98391b}
+.answer.right b,.right .position,#steps .right .position{color:white;background:#14925f}
+.answer.wrong b{color:white;background:#ca593e}
+#response:not(:empty),#result:not(:empty){font-size:1rem;line-height:1.45;font-weight:780;border-radius:13px;padding:12px 16px;margin-top:16px}
+.clue{color:#774a13;background:#fff6d8}
+#advance{width:100%;margin-top:16px}
+.sheet.sidebar{padding:23px;display:grid;gap:19px}
+#chapters,#cases{display:grid;gap:12px}
+#chapters button,#cases button{justify-content:flex-start;padding:11px 10px;line-height:1.25;gap:12px;font-weight:900;min-height:72px}
+#chapters button[aria-pressed=true],#cases button[aria-pressed=true]{background:#edf7ff;box-shadow:0 3px #bbddfa;border-color:#6baff1}
+.sidebar small{display:block;font-size:.88rem;font-weight:740;color:#506c88;margin-top:4px}
+.sidebar button svg:first-child:not(.icon){width:47px;flex:none}
+.sidebar button svg:not(:first-child){width:19px;margin-left:auto;color:#138159}
+.secondary{min-height:46px;background:#eef7ff;border-color:#cfe5fb;color:#1f5eb3;box-shadow:0 3px #d4e7fa;padding:8px 16px}
+.references{text-align:center;color:#516e8d;font-size:.9rem;padding:25px 0}
+.references a{color:#285e9a;text-underline-offset:3px}
+.hill{width:calc(100% + 46px);margin:-23px -23px 0}
+#scramble{color:#195dc0;padding:7px 8px}
+#scenario{font-size:1rem}
+#steps{display:grid;gap:10px;padding:0;margin:17px 0;list-style:none}
+#steps li,.move,.actions{display:flex;align-items:center;gap:10px}
+#steps li{position:relative;user-select:none;-webkit-user-select:none}
+#steps .position{display:grid;place-items:center;background:#e6f3ff;flex:none;color:#255d9b;font-size:1.08rem;font-weight:950;width:31px;height:31px;border-radius:50%}
+#steps li:not(:last-child)::after{content:"";position:absolute;left:14px;top:calc(50% + 16px);height:calc(100% - 22px);border-left:3px dotted #c7dced}
+.step{flex:1;min-height:49px;padding:9px 14px;gap:14px;line-height:1.2;touch-action:none;cursor:grab;justify-content:start;-webkit-touch-callout:none}
+.step:disabled{cursor:default}
+.step i{flex:none;width:14px;height:21px;background:radial-gradient(circle,#91adc8 2px,transparent 2.25px) 0 0/7px 7px}
+.step:disabled i{display:none}
+.step svg{margin-left:auto}
+.move{gap:4px}
+.move button{width:36px;height:38px;background:#eef6ff;color:#27568c}
+.move svg{width:18px}
+#steps li.raised{z-index:5;pointer-events:none}
+#steps .raised .step,#steps .picked .step{cursor:grabbing;background:#e6f4ff;box-shadow:0 5px 16px #1a559735;border-color:#3488e5}
+#steps .destination .step{outline:3px dashed #398ce5;outline-offset:1px}
+.actions{margin-top:18px}
+.actions .gold{flex:1;margin:0}
+.actions .secondary{min-width:115px}
+@media(max-width:1130px){
+.nav{gap:6px}.activities a{padding:11px 9px;font-size:.94rem}.nav nav{gap:4px}.nav button{padding:9px}.logo{font-size:1.7rem}.logo svg{width:44px;margin-right:6px}
+.layout{grid-template-columns:minmax(0,1fr) 280px;gap:15px}.sheet.sidebar{padding:16px}.hill{margin:-16px -16px 0;width:calc(100% + 32px)}.banner{height:145px}.question,.order{padding:22px}
+}
+@media(max-width:1000px){
+.nav{flex-wrap:wrap;height:auto;padding:8px 0}.activities{order:3;width:100%;justify-content:center}.activities a{justify-content:center;flex:1;max-width:220px;padding:10px 3px}.logo svg{height:40px}
+.banner{height:130px;padding-left:22px}.banner h2{font-size:1.6rem}.question h2{font-size:1.4rem}
+#steps li{gap:5px}.step{gap:9px;padding:7px 10px}.move button{width:33px}
+}
+@media(max-width:850px){
+.layout{grid-template-columns:1fr;gap:18px}
+#civics{max-width:705px}
+#chapters,#cases{grid-template-columns:1fr 1fr}
+.hill{display:none}
+.sheet.sidebar{gap:14px}
+#civics .intro{margin-top:18px}
+#civics h1{font-size:1.86rem}
+.banner{height:145px}
+}
+@media(max-width:650px){
+.nav{padding:6px 0 8px}.logo{font-size:1.35rem}.logo svg{width:35px;height:35px}.activities a{font-size:clamp(.8rem,3.5vw,.95rem);gap:5px;padding:9px 0;border-radius:10px}.nav button{padding:6px}
+#civics .score{width:auto}
+#civics .score>div:after{display:none}
+#civics .score>div span{display:block;font-size:.88rem}
+#civics .intro{gap:6px;margin:13px 0}
+#civics .intro .meters{gap:6px}
+#civics h1{font-size:clamp(1.25rem,5.3vw,1.65rem);white-space:normal}
+#civics .score svg{width:18px}
+#civics .intro p{font-size:.93rem}
+.banner{padding-left:16px;height:105px}.banner svg{width:47%}
+#qNumber{font-size:.88rem;margin-bottom:4px}
+.banner h2{font-size:clamp(1.15rem,5vw,1.6rem)}
+.sheet{border-radius:18px}.question,.order{padding:16px 13px 19px}.question h2,.order h2,.sidebar h2{font-size:1.25rem}
+.answer{font-size:1rem;padding:10px;gap:11px;min-height:53px}
+#choices{margin-top:14px;gap:10px}
+#response:not(:empty),#result:not(:empty){font-size:.94rem;padding:10px}
+#advance,.actions button{min-height:44px}
+#steps{gap:9px}.step{font-size:.92rem;min-height:52px;padding:6px 8px;gap:6px}.step i{width:7px}.step svg{width:16px}.move{gap:1px;flex-direction:column}.move button{height:27px;width:35px;border-radius:8px}.move button .icon{height:16px}
+#steps .position{width:24px;height:24px;font-size:.92rem}#steps li:not(:last-child)::after{left:11px;top:calc(50% + 12px);height:calc(100% - 15px)}
+#scenario{font-size:.93rem}
+#scramble{font-size:.9rem;gap:5px;padding:5px}
+#chapters,#cases{gap:9px}
+#cases{grid-template-columns:1fr}
+#chapters button,#cases button{padding:8px;gap:7px;font-size:.92rem;min-height:63px}
+.sidebar button svg:first-child:not(.icon){width:35px}
+.sidebar small{font-size:.8rem}
+#chapters button .icon{display:none}
+.sheet.sidebar{padding:13px}
+}
+@media(max-width:420px){
+.activities .icon{display:none}#civics .score svg{display:none}#chapters button svg:first-child:not(.icon){width:27px}.nav button{font-size:.8rem}
+}
+@media(max-width:355px){#chapters{grid-template-columns:1fr}.logo{font-size:1.15rem}}
+@media(max-width:650px){
+  #civics #goal span{display:none}
+  #civics .score{min-width:54px}
+  #civics .panelhead{justify-content:space-between}
+}
 
 </style>
 </head>
@@ -130,10 +253,15 @@ details p{margin:8px 0 0}
 <path fill="#ffdb61" d="m25 19 15 6 2 31-19-6z"/>
 <path d="m6 42 17-5 18 7 17-6" stroke="white" stroke-width="4" fill="none"/>
 <path d="M32 40C28 35 16 24 16 17a16 16 0 0 1 32 0c0 8-12 19-16 23Z" fill="#ff604c"/><circle cx="32" cy="17" r="6.5" fill="white" stroke="none"/></g></svg>State<span>Quest</span></div>
-<nav><button id="journal"><svg class="icon"><use href="#book"/></svg>History journal</button>
+<nav class="activities" aria-label="Activities">
+<a href="#map"><svg class="icon"><use href="#mapIcon"/></svg>State map</a>
+<a href="#constitution"><svg class="icon"><use href="#paperIcon"/></svg>Constitution</a>
+<a href="#bill-to-law"><svg class="icon"><use href="#lawIcon"/></svg>Bill to law</a>
+</nav>
+<nav aria-label="Tools"><button id="journal"><svg class="icon"><use href="#book"/></svg>History journal</button>
 <button id="how" aria-label="How to play"><svg class="icon"><use href="#help"/></svg><span>How to play</span></button></nav>
 </div></header>
-<main class="wrap">
+<main class="wrap" id="mapGame">
 <section class="intro">
 <div><h1>U.S. Map Challenge</h1>
 <p>Drag a name to its state, or tap the name and state.</p></div>
@@ -227,6 +355,103 @@ details p{margin:8px 0 0}
 <button id="next" title="Next history fact" aria-label="Next history fact"><svg class="icon" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
 </section>
 </main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="mapIcon" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></symbol>
+<symbol id="paperIcon" viewBox="0 0 24 24"><path d="M7 3h12a2 2 0 0 1 2 2v3h-4V5a2 2 0 0 1 2-2M5 16V5a2 2 0 0 1 2-2M3 16h11v2a1.5 1.5 0 0 0 3 0V8M3 16v2a2 2 0 0 0 2 2h10M9 8h4m-4 4h4"/></symbol>
+<symbol id="lawIcon" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6zm3 3v5m5-5v5m4-5v5m5-5v5M2 21h20"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="scroll" viewBox="0 0 200 160">
+<g stroke="#814124" stroke-linejoin="round" stroke-width="3.5" transform="rotate(-6 100 80)">
+<path fill="#efa852" d="M49 17H25q-16 3-11 26h36Z"/>
+<path fill="#ffedb5" d="M24 17h119q18 0 14 26l-11 85-6 13H16Q30 141 35 109L41 41Q44 17 24 17Z"/>
+<path fill="#ffda83" d="M39 43h114l-2 10H39z" stroke="none"/>
+<path fill="#ffc866" d="M15 141q-12 0-12-23h118q-2 23 17 23Z"/>
+<path fill="#e9973f" d="M139 141q13-1 10-23h-28q0 22 18 23Z"/>
+<g fill="none" stroke-linecap="round" stroke="#c38745" stroke-width="4"><path d="M56 63h63M54 76h70M52 89h54M50 102h37"/></g>
+<path fill="#da3735" d="m98 115-5 36 12-8 10 8 3-36Z"/>
+<circle cx="108" cy="112" r="17" fill="#fb6245"/><circle cx="108" cy="112" r="10" fill="#de3b32" stroke="none"/>
+<path fill="#6ba7ff" stroke="#1c508d" d="M134 98Q129 44 196 24L186 53l-14 7 10 1q-7 26-48 37Z"/>
+<path d="M193 28q-51 41-67 86" stroke="#1c508d" stroke-linecap="round" fill="none"/>
+<text x="56" y="38" stroke="none" fill="#794421" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="13">We the People</text>
+</g></symbol>
+<symbol id="capitol" viewBox="0 0 200 160">
+<g stroke="#244e80" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100 34V4" fill="none"/><path fill="#ff634e" d="M101 5h28l-6 8 6 8h-28Z" stroke-width="2"/>
+<path fill="#e8f7ff" d="M90 40V27h20v13m-52 46q1-49 42-49t42 49Z"/>
+<path d="M76 78q0-38 24-41 24 3 24 41M100 39v38" fill="none" stroke="#709aca"/>
+<path fill="#a7d0e7" d="M54 76h92v9H54zm-39 25h170v48H15Z"/>
+<path fill="#f8ffff" d="M5 108h190v-9H5zm33-3 62-24 62 24v5H38Z"/>
+<path d="M18 113v30m14-30v30m136-30v30m14-30v30" stroke="#f7ffff" stroke-width="9"/>
+<path fill="#5a86b4" d="M50 110h100v36H50z"/>
+<path d="M55 112v32m18-32v32m18-32v32m18-32v32m18-32v32m18-32v32" stroke="#fff" stroke-width="11"/>
+<path fill="#fff" d="M10 144h180v9H10z"/><circle cx="100" cy="98" r="5" fill="#ffc848" stroke-width="2"/>
+</g></symbol>
+<symbol id="shield" viewBox="0 0 200 160">
+<g stroke-linejoin="round" stroke="#19446f" stroke-width="4"><path fill="#ffcf50" d="M100 5q20 16 66 19 1 95-66 131Q33 119 34 24q46-3 66-19Z"/>
+<path fill="#357ddd" d="M100 19q23 14 54 16-2 73-54 106Q48 108 46 35q31-2 54-16Z"/>
+<path fill="#fff" stroke="none" d="m100 38 12 25 29 4-21 20 5 28-25-14-25 14 5-28-21-20 29-4Z"/></g></symbol>
+<symbol id="ballot" viewBox="0 0 200 160">
+<g stroke="#204673" stroke-linejoin="round" stroke-width="4"><path fill="#558eed" d="M27 83h146v66H27z"/><path fill="#a7d9ff" d="m18 89 17-36h130l17 36z"/>
+<path d="M55 73h90" stroke-width="6" stroke-linecap="round"/>
+<path fill="#fff" d="m59 21 71-17 14 68H70z"/><path d="m83 40 14 10 19-28" fill="none" stroke="#1db284" stroke-width="9" stroke-linecap="round"/>
+<rect x="47" y="103" width="106" height="32" rx="6" fill="white" stroke="none"/>
+<text x="100" y="127" text-anchor="middle" stroke="none" font-family="Fredoka,sans-serif" font-size="23" font-weight="600" fill="#244a81">VOTE</text>
+</g></symbol>
+<symbol id="scene" viewBox="0 0 400 185">
+<path fill="white" opacity=".8" d="M16 74q1-11 14-11 10-28 34-14 9 5 9 13 19-2 20 12zm269-25q2-10 14-10 12-22 32-10 6 4 7 11 14-2 17 9z"/>
+<path fill="#fff" opacity=".72" d="M0 124q79-40 171 8 114-61 229-34v87H0Z"/>
+<path fill="#ade092" d="M0 153Q89 118 185 151T400 127v58H0Z"/>
+<path fill="#70c88b" d="M0 145q110 40 222 13t178 3v24H0Z"/>
+<g fill="#ffbd31"><path d="m94 16 4 12 11 4-11 4-4 12-4-12-11-4 11-4Zm209 63 4 12 11 4-11 4-4 12-4-12-11-4 11-4Z"/></g>
+<g stroke="#6798c8" stroke-width="3" fill="none" stroke-linecap="round"><path d="M45 106q8-1 13 6 2-8 10-10m270-25q6 0 9 4 3-6 8-6"/></g>
+</symbol>
+</defs></svg>
+
+<main class="wrap" id="civics" hidden>
+  <section class="intro">
+    <div><h1 id="activityTitle" tabindex="-1"></h1><p id="instruction"></p></div>
+    <div class="meters">
+      <div class="score"><div><svg width="29" height="29"><use href="#star"/></svg><strong id="points"></strong><span id="goal"></span></div>
+      <progress id="total" aria-label="Activity progress"></progress></div>
+      <button class="round" id="startAgain" aria-label="Start activity over" title="Start activity over"><svg class="icon"><use href="#restart"/></svg></button>
+    </div>
+  </section>
+  <section id="lesson" class="layout">
+    <article class="sheet">
+      <div class="banner"><div><div id="qNumber"></div><h2 id="unitName"></h2></div>
+        <svg viewBox="0 0 400 185" aria-hidden="true"><use href="#scene"/><use id="artwork" x="102" y="10" width="196" height="161"/></svg>
+      </div>
+      <div class="question">
+        <h2 id="prompt" tabindex="-1"></h2>
+        <div id="choices"></div>
+        <div id="response" role="status"></div>
+        <button id="advance" class="gold" hidden></button>
+      </div>
+    </article>
+    <aside class="sheet sidebar">
+      <h2><svg class="icon"><use href="#book"/></svg>Chapters</h2>
+      <div id="chapters"></div>
+      <button class="secondary" id="guide"><svg class="icon"><use href="#paperIcon"/></svg>Study guide</button>
+    </aside>
+  </section>
+  <section id="puzzle" class="layout" hidden>
+    <article class="sheet order">
+      <div class="panelhead"><h2 id="caseName"></h2><button id="scramble"><svg class="icon"><use href="#shuffle"/></svg>Shuffle</button></div>
+      <p id="scenario"></p>
+      <ol id="steps" aria-label="Put the steps in order"></ol>
+      <div id="result" role="status"></div>
+      <div class="actions"><button class="secondary" id="giveClue"><svg class="icon"><use href="#bulb"/></svg>Hint</button><button id="check" class="gold">Check order</button></div>
+    </article>
+    <aside class="sheet sidebar">
+      <svg viewBox="0 0 400 185" class="hill" aria-hidden="true"><use href="#scene"/><use href="#capitol" x="95" y="8" width="210" height="169"/></svg>
+      <h2>Bill challenges</h2>
+      <div id="cases"></div>
+      <button class="secondary" id="routes"><svg class="icon"><use href="#book"/></svg>How laws work</button>
+    </aside>
+  </section>
+  <div class="references"></div>
+</main>
+
 <dialog aria-labelledby="title"><div class="modalhead"><h2 id="title"></h2><button id="closeModal" aria-label="Close"><svg class="icon"><use href="#close"/></svg></button></div><div id="content"></div></dialog>
 <script>
 'use strict';
@@ -1045,6 +1270,458 @@ stamp();
 renderBank();
 fit();
 if(game.done.length) tell(game.done.at(-1));
+
+// A question includes the correct choice, two distractors and a teaching note.
+// Answers are shuffled for each new question.
+const chapters = [
+  {name:"We the People",art:"scroll",questions:[
+    ["Why does the Constitution begin with “We the People”?","The people give the government its power","Only presidents can make new rules","The states all have the same population","The opening says the people give the government its power. That idea is called popular sovereignty."],
+    ["What job does the Preamble do?","Explains the goals of the Constitution","Lists the names of all the states","Tells us who won an election","A preamble is an introduction. It explains why the people wanted a government and what they wanted it to do."],
+    ["Your soccer league has a rulebook. What does the Constitution do for the United States?","Sets up the government and limits its power","Names the winner of each election","Lists every law ever passed","It sets the ground rules. It gives different jobs to different branches and protects people’s rights."],
+    ["Which goal of the Preamble fits a court giving both sides a fair hearing?","Establish justice","Provide for the common defense","Form a more perfect union","Justice means fairness. Common defense means protecting the country, and a stronger union means working together."],
+    ["Delegates signed the Constitution in Philadelphia in 1787. What still had to happen?","State conventions had to approve it","A king had to approve it","The Supreme Court had to sign it","To ratify means to approve officially. Article VII said nine states had to ratify the Constitution for it to take effect among those states."]
+  ]},
+  {name:"Three branches",art:"capitol",questions:[
+    ["Congress debates a plan to protect national parks. Which branch is doing this work?","Legislative","Executive","Judicial","Article I gives lawmaking powers to Congress. Its two chambers are the House of Representatives and the Senate."],
+    ["Which two groups must pass the same version of a federal bill?","The House and the Senate","The Senate and the Supreme Court","The President and the governors","The House and Senate make up Congress. Both must agree on the exact wording before a bill goes to the President."],
+    ["Congress passed a law to clean up rivers. Which branch carries it out?","Executive","Legislative","Judicial","Article II gives executive power to the President. Federal departments and agencies help carry out laws."],
+    ["Two sides disagree about what a federal law means. Which branch decides the case in federal court?","Judicial","Executive","Legislative","Article III sets up the Supreme Court and lets Congress create other federal courts. Judges interpret laws when deciding cases."],
+    ["A President vetoes a bill and Congress votes to override the veto. What does that show?","Checks and balances","A change to the Constitution","An election","Each branch has ways to limit the others. Congress can override a veto with a two-thirds vote in each chamber."]
+  ]},
+  {name:"Bill of Rights",art:"shield",questions:[
+    ["You turn to the Bill of Rights. Which part of the Constitution are you reading?","The first ten amendments","The seven articles","The Preamble","The first ten amendments were ratified in 1791. They protect freedoms and set limits on government."],
+    ["People sign a letter asking city leaders to build a playground. Which First Amendment right are they using?","The right to petition","The right to a jury","The right to bear arms","A petition asks the government to do something. The First Amendment also protects speech, religion, the press and peaceful gatherings."],
+    ["Which amendment protects people from unreasonable government searches?","Fourth","First","Eighth","The Fourth Amendment protects people and their belongings. A search warrant must be backed by a good legal reason called probable cause."],
+    ["The government wants private land for a public road. Which protection applies?","Fair payment for the land","A vote by every neighbor","A presidential election","The Fifth Amendment requires just compensation. That means the government must pay fairly when it takes private property for public use."],
+    ["A person accused of a crime needs help in court. Which amendment protects the right to a lawyer?","Sixth","Second","Tenth","The Sixth Amendment protects people facing criminal charges. It also promises a speedy, public trial by an impartial jury."]
+  ]},
+  {name:"Making changes",art:"ballot",questions:[
+    ["What do we call an official change to the Constitution?","An amendment","A veto","A petition","Article V explains how amendments are proposed and ratified. Three-fourths of the states must approve a proposed change."],
+    ["Which amendment abolished slavery, except as punishment after a criminal conviction?","Thirteenth","First","Twenty-sixth","The Thirteenth Amendment was ratified in 1865, the year the Civil War ended. Its text includes an exception for punishment after conviction."],
+    ["Which amendment says states must give people equal protection under the law?","Fourteenth","Second","Twelfth","The Fourteenth Amendment was ratified in 1868. It protects equal treatment under the law and defines U.S. citizenship."],
+    ["In 1920, which amendment barred governments from denying citizens a vote because of their sex?","Nineteenth","Fifteenth","Twenty-second","The Nineteenth Amendment protected women’s voting rights. Many women of color still faced unfair barriers at the polls."],
+    ["A U.S. citizen turns 18. Which amendment says their age can’t keep them from voting?","Twenty-sixth","Tenth","Fourth","The Twenty-sixth Amendment took effect in 1971. A citizen who is 18 or older cannot be turned away from voting just because of age."]
+  ]}
+];
+const guide = [
+  ["The Preamble","The opening explains the people’s goals. Work together, be fair, keep peace at home, defend the country, help people thrive and keep future generations free."],
+  ["Article I","Congress makes federal laws. Each state has two senators. Seats in the House depend on population."],
+  ["Article II","The President leads the executive branch and is responsible for carrying out federal laws."],
+  ["Article III","The Supreme Court and other federal courts decide cases about federal law and the Constitution."],
+  ["Article IV","States have duties to one another. Congress can admit new states."],
+  ["Article V","An amendment changes the Constitution. Congress can propose one by a two-thirds vote in each chamber. A convention can also propose changes. Three-fourths of the states must ratify."],
+  ["Article VI","The Constitution, federal laws made under it and U.S. treaties are the supreme law of the land. They take priority over conflicting state laws."],
+  ["Article VII","Conventions in nine states had to ratify the Constitution to put it into effect among the states that approved it."]
+];
+const amendments = [
+  "Protects religion, speech, the press, peaceful gatherings and petitions to the government.",
+  "Protects the right to keep and bear arms.",
+  "In peacetime, the government cannot make owners house soldiers without permission.",
+  "Protects against unreasonable searches and seizures by the government.",
+  "Includes fair legal procedures, protection against forced self-incrimination and fair payment for private property taken for public use.",
+  "Protects rights in criminal cases, including a speedy public trial, an impartial jury and a lawyer.",
+  "Protects jury trials in certain federal civil cases, such as disputes over money.",
+  "Bans excessive bail, excessive fines and cruel and unusual punishments.",
+  "Listing some rights does not mean people have no other rights.",
+  "Powers the Constitution neither gives to the federal government nor forbids to the states stay with the states or the people.",
+  "Limits certain lawsuits against states in federal court.",
+  "Electors vote separately for President and Vice President.",
+  "Abolishes slavery and forced labor, with an exception for punishment after a criminal conviction.",
+  "Defines citizenship and requires states to respect due process and equal protection.",
+  "Protects citizens from being denied the vote because of race, color or past enslavement.",
+  "Allows Congress to tax income without dividing the tax among states by population.",
+  "Voters in each state elect their U.S. senators directly.",
+  "Banned making, selling and transporting alcoholic drinks. Amendment 21 ended that ban.",
+  "Protects citizens from being denied the vote because of sex.",
+  "Sets start dates for new congressional and presidential terms in January.",
+  "Repeals the nationwide alcohol ban in Amendment 18.",
+  "Limits how many times someone can be elected President, usually to two elections.",
+  "Gives Washington, D.C., a role in choosing the President through the Electoral College.",
+  "Bans requiring payment of a poll tax or other tax to vote in federal elections.",
+  "Explains how a Vice President takes over if the President dies, resigns, is removed or cannot serve, and how to fill a Vice President vacancy.",
+  "Protects citizens age 18 and older from being denied the vote because of age.",
+  "A law changing congressional pay must wait until after an election for the House to take effect."
+];
+const bills = [
+  {
+    name:"Park Pass Bill", route:"Presidential signature", art:"capitol",
+    story:"Students want free national park passes for kids. Their bill starts in the House and the President signs it.",
+    steps:[
+      ["Students suggest free park passes","Start with a problem and an idea. Anyone can suggest a law."],
+      ["A representative introduces the bill","A member of the House turns the idea into a formal proposal."],
+      ["A House committee studies the bill","A smaller group studies the proposal and recommends it to the full House."],
+      ["The House votes to pass it","The full chamber votes after its committee reviews the bill."],
+      ["The Senate passes the same wording","The other chamber must agree to the exact text the House passed."],
+      ["Congress sends the bill to the President","Only after both chambers agree can Congress send the final version."],
+      ["The President signs it into law","A signature makes the bill a law. The new law can set a later start date."]
+    ],
+    finish:"The President signed the Park Pass Bill! Both chambers passed the same text first. In real life, many bills stop in committee or never get enough votes."
+  },
+  {
+    name:"River Cleanup Bill",route:"Two versions",art:"scroll",
+    story:"A bill starts in the Senate. The House adds a plan to clean up streams, too. Both chambers must agree on every word.",
+    steps:[
+      ["A senator introduces a river cleanup bill","This time a member of the Senate starts the process."],
+      ["A Senate committee reviews the plan","A smaller group in the starting chamber studies the bill."],
+      ["The Senate passes its original bill","The full Senate votes before the bill moves to the House."],
+      ["The House adds streams and passes its version","The second chamber changes the text, so the two versions are different."],
+      ["The Senate approves the House changes","Since the House added streams, the Senate must agree to the new wording."],
+      ["Congress sends the agreed bill to the President","Once both chambers approve identical wording, the bill can leave Congress."],
+      ["The President signs the bill into law","The President signs the version that includes rivers and streams."]
+    ],
+    finish:"The law now covers rivers and streams. The Senate accepted the House changes. Sometimes a group from both chambers works out a compromise and each chamber votes again."
+  },
+  {
+    name:"Library Bus Bill",route:"Veto override",art:"ballot",
+    story:"A bill for traveling libraries begins in the House. The President vetoes it. Can Congress still make it law?",
+    steps:[
+      ["A representative introduces the library bill","A representative proposes the bill in the House."],
+      ["The House passes the bill","The chamber where the bill began votes first in this example."],
+      ["The Senate passes the same text","The Senate must agree to the House wording before the bill goes to the President."],
+      ["Congress sends the bill to the President","The President needs the finished bill before deciding what to do."],
+      ["The President vetoes it and returns it to the House","The President objects and sends the bill back to the chamber where it began."],
+      ["Two-thirds in the House vote to override","The original chamber votes first to pass the bill over the President’s objection."],
+      ["Two-thirds in the Senate agree, making it law","The second chamber must also reach a two-thirds vote for the override to succeed."]
+    ],
+    finish:"Both chambers reached two-thirds, so the Library Bus Bill became law without the President’s signature. If either chamber fell short, the veto would stand."
+  }
+];
+// Keep the other activities independent of State Quest's saved map.
+const civicsKey="civics-progress-v1";
+const range = n=>Array.from({length:n},(_,i)=>i);
+const validIndex=(n,max)=>Number.isInteger(n)&&n>=0&&n<max;
+function shuffledOrder(n){
+  const order=shuffle(range(n));
+  if(order.every((id,i)=>id===i)) order.push(order.shift());
+  return order;
+}
+function freshLessons(){
+  return {chapter:0,marks:chapters.map(()=>0)};
+}
+function freshPuzzles(){
+  return {index:0,rounds:bills.map(b=>({order:shuffledOrder(b.steps.length),won:false,solved:false,checked:false}))};
+}
+function readCivics(){
+  const data={quiz:freshLessons(),puzzles:freshPuzzles()};
+  try{
+    const {quiz,puzzles}=JSON.parse(localStorage.getItem(civicsKey))||{};
+    if(validIndex(quiz?.chapter,chapters.length)&&Array.isArray(quiz.marks)&&quiz.marks.length===chapters.length&&
+       quiz.marks.every((n,i)=>validIndex(n,chapters[i].questions.length+1))) data.quiz=quiz;
+    if(validIndex(puzzles?.index,bills.length)&&Array.isArray(puzzles.rounds)&&puzzles.rounds.length===bills.length&&
+       puzzles.rounds.every(({order,won,checked},i)=>Array.isArray(order)&&order.length===bills[i].steps.length&&
+         new Set(order).size===order.length&&order.every(n=>validIndex(n,order.length))&&typeof won==="boolean"&&typeof checked==="boolean")){
+      puzzles.rounds.forEach(r=>r.solved=Boolean(r.solved||r.won));data.puzzles=puzzles;
+    }
+  }catch{}
+  return data;
+}
+const progress=readCivics();
+function saveCivics(){
+  try{localStorage.setItem(civicsKey,JSON.stringify(progress))} catch{}
+}
+const mapHelp=byId("how").onclick;
+const textAt=(id,value)=>{byId(id).textContent=value};
+const icon=name=>'<svg class="icon" aria-hidden="true"><use href="#'+name+'"/></svg>';
+const art=name=>'<svg viewBox="0 0 200 160" aria-hidden="true"><use href="#'+name+'"/></svg>';
+const archives="https://www.archives.gov/founding-docs/";
+const links=[
+  ["Constitution",archives+"constitution-transcript"],
+  ["Bill of Rights",archives+"bill-of-rights-transcript"],
+  ["Amendments 11–27",archives+"amendments-11-27"],
+  ["The legislative process","https://www.house.gov/the-house-explained/the-legislative-process"]
+];
+let activity=null, answerKey=[], questionDone=false, practice=null, picked=null, lift=null;
+function meter(num,total,label){
+  textAt("points",num);
+  byId("goal").innerHTML="/ "+total+" <span>"+label+"</span>";
+  byId("total").max=total;
+  byId("total").value=num;
+}
+function optionRow(i,name,image,detail,active,done){
+  return '<button data-unit="'+i+'" aria-pressed="'+active+'">'+art(image)+'<span>'+name+'<small>'+detail+'</small></span>'+(done?icon("tick"):"")+'</button>';
+}
+function chapterMenu(){
+  const {marks,chapter}=progress.quiz;
+  byId("chapters").innerHTML=chapters.map((ch,i)=>optionRow(i,ch.name,ch.art,marks[i]+" of "+ch.questions.length+" correct",i===chapter,marks[i]===ch.questions.length)).join("");
+  meter(marks.reduce((a,b)=>a+b,0),chapters.reduce((s,c)=>s+c.questions.length,0),"correct");
+}
+function currentQuestion(){
+  const {chapter,marks}=progress.quiz;
+  return chapters[chapter].questions[practice??marks[chapter]];
+}
+function renderQuiz(){
+  const {chapter,marks}=progress.quiz, unit=chapters[chapter];
+  const n=practice??marks[chapter], item=currentQuestion();
+  chapterMenu();
+  questionDone=false;
+  byId("artwork").setAttribute("href","#"+unit.art);
+  textAt("unitName",unit.name);
+  byId("choices").innerHTML="";
+  byId("response").className="";
+  textAt("response","");
+  byId("advance").hidden=true;
+  if(!item){
+    const finished=marks.every((v,i)=>v===chapters[i].questions.length);
+    textAt("qNumber","Chapter complete");
+    textAt("prompt",finished?"You finished all four chapters!":"You finished this chapter!");
+    textAt("response",finished?"You answered every question. Play a chapter again or try making a law.":"You got every question right. Pick another chapter or practice these questions again.");
+    byId("choices").innerHTML='<button id="review" class="secondary">Practice this chapter</button>';
+    byId("review").onclick=()=>{practice=0;renderQuiz()};
+    byId("advance").hidden=false;
+    textAt("advance",finished?"Play Bill to law":"Next chapter");
+    byId("advance").onclick=()=>{
+      if(finished) location.hash="bill-to-law";
+      else openChapter(marks.findIndex((v,i)=>v<chapters[i].questions.length));
+    };
+    return;
+  }
+  textAt("qNumber",(practice===null?"Question ":"Practice ")+(n+1)+" of "+unit.questions.length);
+  textAt("prompt",item[0]);
+  answerKey=shuffle([1,2,3]);
+  byId("choices").innerHTML=answerKey.map((k,i)=>'<button class="answer" data-choice="'+i+'"><b>'+"ABC"[i]+'</b><span>'+item[k]+'</span></button>').join("");
+}
+function answer(i){
+  if(questionDone||!validIndex(i,3))return;
+  const {marks,chapter}=progress.quiz, item=currentQuestion();
+  if(!item) return;
+  const btn=byId("choices").querySelector('[data-choice="'+i+'"]');
+  const correct=answerKey[i]===1;
+  btn.classList.add(correct?"right":"wrong");
+  btn.querySelector("b").textContent=correct?"✓":"×";
+  btn.disabled=true;
+  byId("response").className=correct?"good":"clue";
+  textAt("response",(correct?"You got it! ":"Try again. ")+item[4]);
+  if(!correct) return;
+  questionDone=true;
+  byId("choices").querySelectorAll("button").forEach(b=>b.disabled=true);
+  if(practice===null) marks[chapter]++;
+  saveCivics();
+  chapterMenu();
+  const nextIndex=practice===null?marks[chapter]:practice+1;
+  byId("advance").hidden=false;
+  textAt("advance",nextIndex===chapters[chapter].questions.length?"Finish chapter":"Next question");
+  byId("advance").onclick=()=>{
+    if(practice!==null)practice=nextIndex;
+    renderQuiz();
+    byId("prompt").focus({preventScroll:true});
+    revealTop();
+  };
+  byId("advance").focus({preventScroll:true});
+  if(byId("advance").getBoundingClientRect().bottom>window.innerHeight) byId("advance").scrollIntoView({block:"nearest"});
+}
+function revealTop(){
+  if(byId("activityTitle").getBoundingClientRect().top<0) window.scrollTo(0,0);
+}
+function openChapter(i){
+  practice=null;
+  progress.quiz.chapter=i;
+  saveCivics();
+  renderQuiz();
+  revealTop();
+}
+byId("choices").onclick=e=>{
+  const el=e.target.closest("[data-choice]");
+  if(el)answer(Number(el.dataset.choice));
+};
+byId("chapters").onclick=e=>{
+  const el=e.target.closest("[data-unit]");
+  if(el)openChapter(Number(el.dataset.unit));
+};
+byId("guide").onclick=()=>{
+  const entry=([name,description])=>'<details><summary>'+name+'</summary><p>'+description+'</p></details>';
+  modal("Constitution study guide",'<p>Tap a heading for a short explanation. The links below the game take you to the original text.</p><h3>The Preamble and seven articles</h3>'+guide.map(entry).join("")+'<h3>The Bill of Rights</h3>'+amendments.map((description,i)=>(i===10?"<h3>Later amendments</h3>":"")+entry(["Amendment "+(i+1),description])).join(""));
+};
+// Each scenario has a fixed, explicit sequence. A move inserts the card at
+// its new position, shifting all cards in between by one place.
+const puzzle=()=>bills[progress.puzzles.index];
+const round=()=>progress.puzzles.rounds[progress.puzzles.index];
+function aligned(order){return order.filter((id,i)=>id===i).length}
+function result(message="",style=""){
+  textAt("result",message);
+  byId("result").className=style;
+}
+function orderRows(){
+  const {order,won,checked}=round();
+  byId("steps").innerHTML=order.map((id,i)=>{
+    const title=puzzle().steps[id][0];
+    const status=checked||won?(id===i?"right":"wrong"):"";
+    const label=status==="right"?"Correct. ":status?"Move this step. ":"";
+    const controls=won?"":'<div class="move">'+[-1,1].map(move=>'<button data-move="'+move+'" aria-label="Move step '+(i+1)+(move<0?' up':' down')+'" '+(validIndex(i+move,order.length)?"":"disabled")+'><svg viewBox="0 0 24 24" class="icon"><path d="'+(move<0?"M5 15l7-7 7 7":"M5 9l7 7 7-7")+'"/></svg></button>').join("")+'</div>';
+    return '<li data-pos="'+i+'" class="'+status+(picked===i?" picked":"")+'"><span class="position">'+(i+1)+'</span><button class="step" aria-pressed="'+(picked===i)+'" aria-label="'+label+'Step '+(i+1)+'. '+title+'" '+(won?"disabled":"")+'><i></i><span>'+title+'</span>'+(status?icon(status==="right"?"tick":"close"):"")+'</button>'+controls+'</li>';
+  }).join("");
+}
+function renderBill(){
+  picked=null;
+  const {index,rounds}=progress.puzzles, r=round(), b=puzzle();
+  textAt("caseName",b.name);
+  textAt("scenario",b.story);
+  byId("cases").innerHTML=bills.map((bill,i)=>optionRow(i,bill.name,bill.art,bill.route,index===i,rounds[i].solved)).join("");
+  meter(rounds.filter(r=>r.solved).length,bills.length,"solved");
+  orderRows();
+  const completed=rounds.every(r=>r.solved);
+  byId("giveClue").hidden=r.won;
+  textAt("check",r.won?(completed?"Play this one again":"Next challenge"):"Check order");
+  if(r.won) result((completed?"All three solved! ":"You made a law! ")+b.finish,"good");
+  else if(r.checked) showScore();
+  else result();
+}
+function moveStep(from,to,focus){
+  const r=round(), order=r.order;
+  if(r.won||!validIndex(from,order.length)||!validIndex(to,order.length))return;
+  picked=null;
+  if(from!==to){
+    order.splice(to,0,order.splice(from,1)[0]);
+    r.checked=false;
+    saveCivics();
+  }
+  orderRows();
+  result();
+  if(focus){
+    const row=byId("steps").children[to];
+    (row.querySelector(focus+":enabled")||row.querySelector(".step")).focus({preventScroll:true});
+  }
+}
+function showScore(){
+  const order=round().order;
+  result(aligned(order)+" of "+order.length+" in the right spot. Aim for a check mark beside every step.","clue");
+}
+function openPuzzle(index){
+  progress.puzzles.index=index;
+  saveCivics();
+  renderBill();
+  revealTop();
+}
+function scramble(){
+  const r=round();
+  const old=r.order.join();
+  r.order=shuffledOrder(r.order.length);
+  if(r.order.join()===old) [r.order[0],r.order[1],r.order[2]]=[r.order[2],r.order[0],r.order[1]];
+  if(aligned(r.order)===r.order.length) r.order.reverse();
+  r.checked=false;
+  saveCivics();
+  renderBill();
+}
+byId("scramble").onclick=()=>{
+  if(round().won) {round().won=false}
+  scramble();
+};
+byId("check").onclick=()=>{
+  const r=round();
+  if(r.won){
+    const next=progress.puzzles.rounds.findIndex(x=>!x.solved);
+    if(next<0){r.won=false;scramble();revealTop()}
+    else openPuzzle(next);
+    return;
+  }
+  r.checked=true;
+  r.won=aligned(r.order)===r.order.length;
+  if(r.won) r.solved=true;
+  saveCivics();
+  renderBill();
+};
+byId("giveClue").onclick=()=>{
+  const i=round().order.findIndex((value,i)=>value!==i);
+  result(i<0?"Looks good! Check your order.":"Step "+(i+1)+" • "+puzzle().steps[i][1],"clue");
+};
+byId("cases").onclick=e=>{
+  const el=e.target.closest("[data-unit]");
+  if(el)openPuzzle(Number(el.dataset.unit));
+};
+const steps=byId("steps");
+let stopClick=false;
+steps.onclick=e=>{
+  if(stopClick&&e.detail) return;
+  const button=e.target.closest("button");
+  if(!button||round().won)return;
+  const i=Number(button.closest("li").dataset.pos);
+  if(button.dataset.move){
+    moveStep(i,i+Number(button.dataset.move),'[data-move="'+button.dataset.move+'"]');
+  }else if(picked!==null){
+    moveStep(picked,i,".step");
+  }else{
+    picked=i;
+    button.closest("li").classList.add("picked");
+    button.setAttribute("aria-pressed","true");
+    result("Tap the position where step "+(i+1)+" should go. Tap it again to cancel.","clue");
+  }
+};
+steps.onpointerdown=e=>{
+  const button=e.target.closest(".step");
+  if(!button||round().won||!e.isPrimary||e.button!==0)return;
+  stopClick=false;
+  button.setPointerCapture(e.pointerId);
+  const row=button.closest("li");
+  lift={id:e.pointerId,row,from:Number(row.dataset.pos),start:e.clientY,dragging:false};
+};
+steps.onpointermove=e=>{
+  if(!lift||lift.id!==e.pointerId)return;
+  const delta=e.clientY-lift.start;
+  if(!lift.dragging && Math.abs(delta)<6)return;
+  if(!lift.dragging){
+    lift.dragging=true;
+    lift.centers=Array.from(steps.children,el=>{
+      const box=el.getBoundingClientRect();
+      return box.top+box.height/2;
+    });
+    lift.row.classList.add("raised");
+  }
+  lift.row.style.transform="translateY("+delta+"px)";
+  const d=i=>Math.abs(lift.centers[i]-e.clientY);
+  lift.to=lift.centers.reduce((best,_,i)=>d(i)<d(best)?i:best,0);
+  Array.from(steps.children).forEach((el,i)=>el.classList.toggle("destination",lift.to===i&&i!==lift.from));
+};
+function release(e){
+  if(!lift||e.pointerId!==lift.id)return;
+  const action=lift;
+  lift=null;
+  if(!action.dragging)return;
+  stopClick=true;
+  setTimeout(()=>stopClick=false,250);
+  if(e.type==="pointerup") moveStep(action.from,action.to);
+  else orderRows();
+}
+steps.onpointerup=steps.onpointercancel=steps.onlostpointercapture=release;
+byId("routes").onclick=()=>modal("How laws work",`
+<p><b>A bill is a proposed law.</b> Most bills can start in either chamber. Bills for raising revenue must start in the House.</p>
+<p><b>Committees</b> are smaller groups of lawmakers who study bills. Some bills stop here. Our puzzles show examples that move forward and skip some details.</p>
+<p><b>One version.</b> The House and Senate have to pass exactly the same text. If they disagree, they can trade changes or work out a compromise.</p>
+<p><b>At the President’s desk</b> a signature makes the bill law. A veto sends it back with objections. Two-thirds of those voting in each chamber can override a veto when enough members are present.</p>
+<p><b>What if the President does nothing?</b> After ten days, not counting Sundays, the bill becomes law without a signature unless Congress adjourns in a way that prevents its return. Then it fails. That’s called a pocket veto.</p>`);
+byId("startAgain").onclick=()=>{
+  const isQuiz=activity==="constitution";
+  modal("Start over?",'<p>This will reset '+(isQuiz?"all four Constitution chapters":"all three bill challenges")+'. Your other activities will stay saved.</p><button class="gold" id="resetActivity">Start over</button>');
+  byId("resetActivity").onclick=()=>{
+    if(isQuiz){progress.quiz=freshLessons();practice=null;renderQuiz()}
+    else {progress.puzzles=freshPuzzles();renderBill()}
+    saveCivics();
+    dialog.close();
+  };
+};
+function route(){
+  if(dialog.open)dialog.close();
+  activity=["#constitution","#bill-to-law"].includes(location.hash)?location.hash.slice(1):"map";
+  const isMap=activity==="map", isQuiz=activity==="constitution";
+  byId("mapGame").hidden=!isMap;
+  byId("journal").hidden=!isMap;
+  byId("civics").hidden=isMap;
+  document.querySelectorAll(".activities a").forEach(a=>a.setAttribute("aria-current",a.hash==="#"+activity?"page":"false"));
+  const title=isMap?"U.S. Map Challenge":isQuiz?"The U.S. Constitution":"How a bill becomes a law";
+  document.title="State Quest • "+title;
+  byId("how").onclick=isMap?mapHelp:isQuiz?
+    ()=>modal("How to play","<p>Choose a chapter and answer five questions. If you miss one, use the explanation to try again. Open the study guide for help at any time.</p><p>Correct answers are saved in this browser. Practice a completed chapter as often as you like.</p>"):
+    ()=>modal("How to play","<p>Read your bill’s story. Put the seven cards in order, from the earliest event to the last. Drag a card, tap it and then its new spot, or use the up and down buttons.</p><p>Check your order to see which steps are correct. A hint explains the first step that needs to move. Each story follows one possible path through Congress.</p>");
+  if(!isMap){
+    byId("lesson").hidden=!isQuiz;
+    byId("puzzle").hidden=isQuiz;
+    textAt("activityTitle",title);
+    textAt("instruction",isQuiz?"Pick an answer and find out why it matters.":"Drag the steps into order, or tap a step and then its new spot.");
+    document.querySelector(".references").innerHTML="Explore the sources • "+(isQuiz?links.slice(0,3):[links[0],links[3]]).map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+'</a>').join(" · ");
+    if(isQuiz){practice=null;renderQuiz()}else renderBill();
+  }
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);
+route();
 
 </script>
 <!-- Copyright 2013-2019 Michael Bostock

@@ -1,0 +1,51 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="mapIcon" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></symbol>
+<symbol id="paperIcon" viewBox="0 0 24 24"><path d="M7 3h12a2 2 0 0 1 2 2v3h-4V5a2 2 0 0 1 2-2M5 16V5a2 2 0 0 1 2-2M3 16h11v2a1.5 1.5 0 0 0 3 0V8M3 16v2a2 2 0 0 0 2 2h10M9 8h4m-4 4h4"/></symbol>
+<symbol id="lawIcon" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6zm3 3v5m5-5v5m4-5v5m5-5v5M2 21h20"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="scroll" viewBox="0 0 200 160">
+<g stroke="#814124" stroke-linejoin="round" stroke-width="3.5" transform="rotate(-6 100 80)">
+<path fill="#efa852" d="M49 17H25q-16 3-11 26h36Z"/>
+<path fill="#ffedb5" d="M24 17h119q18 0 14 26l-11 85-6 13H16Q30 141 35 109L41 41Q44 17 24 17Z"/>
+<path fill="#ffda83" d="M39 43h114l-2 10H39z" stroke="none"/>
+<path fill="#ffc866" d="M15 141q-12 0-12-23h118q-2 23 17 23Z"/>
+<path fill="#e9973f" d="M139 141q13-1 10-23h-28q0 22 18 23Z"/>
+<g fill="none" stroke-linecap="round" stroke="#c38745" stroke-width="4"><path d="M56 63h63M54 76h70M52 89h54M50 102h37"/></g>
+<path fill="#da3735" d="m98 115-5 36 12-8 10 8 3-36Z"/>
+<circle cx="108" cy="112" r="17" fill="#fb6245"/><circle cx="108" cy="112" r="10" fill="#de3b32" stroke="none"/>
+<path fill="#6ba7ff" stroke="#1c508d" d="M134 98Q129 44 196 24L186 53l-14 7 10 1q-7 26-48 37Z"/>
+<path d="M193 28q-51 41-67 86" stroke="#1c508d" stroke-linecap="round" fill="none"/>
+<text x="56" y="38" stroke="none" fill="#794421" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="13">We the People</text>
+</g></symbol>
+<symbol id="capitol" viewBox="0 0 200 160">
+<g stroke="#244e80" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100 34V4" fill="none"/><path fill="#ff634e" d="M101 5h28l-6 8 6 8h-28Z" stroke-width="2"/>
+<path fill="#e8f7ff" d="M90 40V27h20v13m-52 46q1-49 42-49t42 49Z"/>
+<path d="M76 78q0-38 24-41 24 3 24 41M100 39v38" fill="none" stroke="#709aca"/>
+<path fill="#a7d0e7" d="M54 76h92v9H54zm-39 25h170v48H15Z"/>
+<path fill="#f8ffff" d="M5 108h190v-9H5zm33-3 62-24 62 24v5H38Z"/>
+<path d="M18 113v30m14-30v30m136-30v30m14-30v30" stroke="#f7ffff" stroke-width="9"/>
+<path fill="#5a86b4" d="M50 110h100v36H50z"/>
+<path d="M55 112v32m18-32v32m18-32v32m18-32v32m18-32v32m18-32v32" stroke="#fff" stroke-width="11"/>
+<path fill="#fff" d="M10 144h180v9H10z"/><circle cx="100" cy="98" r="5" fill="#ffc848" stroke-width="2"/>
+</g></symbol>
+<symbol id="shield" viewBox="0 0 200 160">
+<g stroke-linejoin="round" stroke="#19446f" stroke-width="4"><path fill="#ffcf50" d="M100 5q20 16 66 19 1 95-66 131Q33 119 34 24q46-3 66-19Z"/>
+<path fill="#357ddd" d="M100 19q23 14 54 16-2 73-54 106Q48 108 46 35q31-2 54-16Z"/>
+<path fill="#fff" stroke="none" d="m100 38 12 25 29 4-21 20 5 28-25-14-25 14 5-28-21-20 29-4Z"/></g></symbol>
+<symbol id="ballot" viewBox="0 0 200 160">
+<g stroke="#204673" stroke-linejoin="round" stroke-width="4"><path fill="#558eed" d="M27 83h146v66H27z"/><path fill="#a7d9ff" d="m18 89 17-36h130l17 36z"/>
+<path d="M55 73h90" stroke-width="6" stroke-linecap="round"/>
+<path fill="#fff" d="m59 21 71-17 14 68H70z"/><path d="m83 40 14 10 19-28" fill="none" stroke="#1db284" stroke-width="9" stroke-linecap="round"/>
+<rect x="47" y="103" width="106" height="32" rx="6" fill="white" stroke="none"/>
+<text x="100" y="127" text-anchor="middle" stroke="none" font-family="Fredoka,sans-serif" font-size="23" font-weight="600" fill="#244a81">VOTE</text>
+</g></symbol>
+<symbol id="scene" viewBox="0 0 400 185">
+<path fill="white" opacity=".8" d="M16 74q1-11 14-11 10-28 34-14 9 5 9 13 19-2 20 12zm269-25q2-10 14-10 12-22 32-10 6 4 7 11 14-2 17 9z"/>
+<path fill="#fff" opacity=".72" d="M0 124q79-40 171 8 114-61 229-34v87H0Z"/>
+<path fill="#ade092" d="M0 153Q89 118 185 151T400 127v58H0Z"/>
+<path fill="#70c88b" d="M0 145q110 40 222 13t178 3v24H0Z"/>
+<g fill="#ffbd31"><path d="m94 16 4 12 11 4-11 4-4 12-4-12-11-4 11-4Zm209 63 4 12 11 4-11 4-4 12-4-12-11-4 11-4Z"/></g>
+<g stroke="#6798c8" stroke-width="3" fill="none" stroke-linecap="round"><path d="M45 106q8-1 13 6 2-8 10-10m270-25q6 0 9 4 3-6 8-6"/></g>
+</symbol>
+</defs></svg>

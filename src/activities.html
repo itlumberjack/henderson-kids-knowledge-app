@@ -1,0 +1,45 @@
+<!-- @art -->
+<main class="wrap" id="civics" hidden>
+  <section class="intro">
+    <div><h1 id="activityTitle" tabindex="-1"></h1><p id="instruction"></p></div>
+    <div class="meters">
+      <div class="score"><div><svg width="29" height="29"><use href="#star"/></svg><strong id="points"></strong><span id="goal"></span></div>
+      <progress id="total" aria-label="Activity progress"></progress></div>
+      <button class="round" id="startAgain" aria-label="Start activity over" title="Start activity over"><svg class="icon"><use href="#restart"/></svg></button>
+    </div>
+  </section>
+  <section id="lesson" class="layout">
+    <article class="sheet">
+      <div class="banner"><div><div id="qNumber"></div><h2 id="unitName"></h2></div>
+        <svg viewBox="0 0 400 185" aria-hidden="true"><use href="#scene"/><use id="artwork" x="102" y="10" width="196" height="161"/></svg>
+      </div>
+      <div class="question">
+        <h2 id="prompt" tabindex="-1"></h2>
+        <div id="choices"></div>
+        <div id="response" role="status"></div>
+        <button id="advance" class="gold" hidden></button>
+      </div>
+    </article>
+    <aside class="sheet sidebar">
+      <h2><svg class="icon"><use href="#book"/></svg>Chapters</h2>
+      <div id="chapters"></div>
+      <button class="secondary" id="guide"><svg class="icon"><use href="#paperIcon"/></svg>Study guide</button>
+    </aside>
+  </section>
+  <section id="puzzle" class="layout" hidden>
+    <article class="sheet order">
+      <div class="panelhead"><h2 id="caseName"></h2><button id="scramble"><svg class="icon"><use href="#shuffle"/></svg>Shuffle</button></div>
+      <p id="scenario"></p>
+      <ol id="steps" aria-label="Put the steps in order"></ol>
+      <div id="result" role="status"></div>
+      <div class="actions"><button class="secondary" id="giveClue"><svg class="icon"><use href="#bulb"/></svg>Hint</button><button id="check" class="gold">Check order</button></div>
+    </article>
+    <aside class="sheet sidebar">
+      <svg viewBox="0 0 400 185" class="hill" aria-hidden="true"><use href="#scene"/><use href="#capitol" x="95" y="8" width="210" height="169"/></svg>
+      <h2>Bill challenges</h2>
+      <div id="cases"></div>
+      <button class="secondary" id="routes"><svg class="icon"><use href="#book"/></svg>How laws work</button>
+    </aside>
+  </section>
+  <div class="references"></div>
+</main>
