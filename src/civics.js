@@ -139,10 +139,7 @@ byId("chapters").onclick=e=>{
   const el=e.target.closest("[data-unit]");
   if(el)openChapter(Number(el.dataset.unit));
 };
-byId("guide").onclick=()=>{
-  const entry=([name,description])=>'<details><summary>'+name+'</summary><p>'+description+'</p></details>';
-  modal("Constitution study guide",'<p>Tap a heading for a short explanation. The links below the game take you to the original text.</p><h3>The Preamble and seven articles</h3>'+guide.map(entry).join("")+'<h3>The Bill of Rights</h3>'+amendments.map((description,i)=>(i===10?"<h3>Later amendments</h3>":"")+entry(["Amendment "+(i+1),description])).join(""));
-};
+byId("studyLink").onclick=byId("guide").onclick=()=>location.hash="study";
 // Each scenario has a fixed, explicit sequence. A move inserts the card at
 // its new position, shifting all cards in between by one place.
 const puzzle=()=>bills[progress.puzzles.index];
@@ -301,6 +298,7 @@ byId("routes").onclick=()=>modal("How laws work",`
 <p><b>What if the President does nothing?</b> After ten days, not counting Sundays, the bill becomes law without a signature unless Congress adjourns in a way that prevents its return. Then it fails. That’s called a pocket veto.</p>`);
 byId("startAgain").onclick=()=>{
   if(activity==="branches")return resetBranches();
+  if(activity==="study"||activity==="capitals")return resetLearning();
   const isQuiz=activity==="constitution";
   modal("Start over?",'<p>This will reset '+(isQuiz?"all four Constitution chapters":"all three bill challenges")+'. Your other activities will stay saved.</p><button class="gold" id="resetActivity">Start over</button>');
   byId("resetActivity").onclick=()=>{
@@ -310,28 +308,48 @@ byId("startAgain").onclick=()=>{
     dialog.close();
   };
 };
+const activityInfo={
+  map:["U.S. Map Challenge","",null,mapHelp],
+  constitution:["The U.S. Constitution","Pick an answer and find out why it matters.","lesson",
+    ()=>modal("How to play","<p>Choose a chapter and answer five questions. If you miss one, use the explanation to try again. The study guide has interactive cards and practice questions.</p><p>Correct answers are saved in this browser. Practice a completed chapter as often as you like.</p>")],
+  "bill-to-law":["How a bill becomes a law","Drag the steps into order, or tap a step and then its new spot.","puzzle",
+    ()=>modal("How to play","<p>Put the seven cards in order from the earliest event to the last. Drag a card, tap it and then its new spot, or use the up and down buttons.</p><p>Check your order to see which steps are correct. A hint explains the first step that needs to move. Each story follows one possible path through Congress.</p>")],
+  branches:["Three Branches Challenge","Drag each letter to the right building, or tap the branch that can do the job.","branchGame",branchHelp],
+  study:["Constitution study guide","Flip a card to learn the idea, then test yourself.","studyRoom",
+    ()=>modal("How to study","<p>Choose a set or jump to a topic. Think of the answer before you flip the card. Tap Test yourself to try an example.</p><p>If you miss a question, try again for credit. Answer it correctly on your first try in a later round to clear it from Review.</p><p>Study scores are separate from the Constitution quiz.</p>")],
+  capitals:["State Capitals Challenge","","capitalGame",
+    ()=>modal("How to play","<p>A capital is where a state’s government is based. In Quiz, the gold shape shows the state. Pick its capital city. A hint gives you the first two letters.</p><p>Explore lets you tap the map. Use State list to find tiny states. In Review, get a missed or hinted answer right on your first try without help to clear it.</p>")]
+};
 function route(){
   if(dialog.open)dialog.close();
   cancelLetter();
-  activity=["#constitution","#bill-to-law","#branches"].includes(location.hash)?location.hash.slice(1):"map";
-  const isMap=activity==="map", isQuiz=activity==="constitution", isBranches=activity==="branches";
-  byId("mapGame").hidden=!isMap;
-  byId("journal").hidden=!isMap;
-  byId("civics").hidden=isMap;
-  document.querySelectorAll(".activities a").forEach(a=>a.setAttribute("aria-current",a.hash==="#"+activity?"page":"false"));
-  const title=isBranches?"Three Branches Challenge":isMap?"U.S. Map Challenge":isQuiz?"The U.S. Constitution":"How a bill becomes a law";
+  const key=location.hash.slice(1);
+  activity=Object.hasOwn(activityInfo,key)?key:"map";
+  const [title,instruction,panel,help]=activityInfo[activity];
+  byId("mapGame").hidden=byId("journal").hidden=activity!=="map";
+  byId("civics").hidden=activity==="map";
+  byId("studyLink").hidden=activity!=="constitution";
+  const navKey=activity==="study"?"constitution":activity;
+  document.querySelectorAll(".activities a").forEach(a=>a.setAttribute("aria-current",a.hash==="#"+navKey?"page":"false"));
   document.title="State Quest • "+title;
-  byId("how").onclick=isMap?mapHelp:isBranches?branchHelp:isQuiz?
-    ()=>modal("How to play","<p>Choose a chapter and answer five questions. If you miss one, use the explanation to try again. Open the study guide for help at any time.</p><p>Correct answers are saved in this browser. Practice a completed chapter as often as you like.</p>"):
-    ()=>modal("How to play","<p>Read your bill’s story. Put the seven cards in order, from the earliest event to the last. Drag a card, tap it and then its new spot, or use the up and down buttons.</p><p>Check your order to see which steps are correct. A hint explains the first step that needs to move. Each story follows one possible path through Congress.</p>");
-  if(!isMap){
-    byId("lesson").hidden=!isQuiz;
-    byId("puzzle").hidden=isQuiz||isBranches;
-    branchGame.hidden=!isBranches;
+  byId("how").onclick=help;
+  for(const [,,name] of Object.values(activityInfo)) if(name)byId(name).hidden=name!==panel;
+  if(panel){
     textAt("activityTitle",title);
-    textAt("instruction",isBranches?"Drag each letter to the right building, or tap the branch that can do the job.":isQuiz?"Pick an answer and find out why it matters.":"Drag the steps into order, or tap a step and then its new spot.");
-    document.querySelector(".references").innerHTML="Explore the sources • "+(isBranches?[["Branches of government","https://www.usa.gov/branches-of-government"],links[0]]:isQuiz?links.slice(0,3):[links[0],links[3]]).map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+'</a>').join(" · ");
-    if(isBranches)refreshMail();else if(isQuiz){practice=null;renderQuiz()}else renderBill();
+    textAt("instruction",instruction);
+    let sources=links.slice(0,3);
+    switch(activity){
+      case "branches":
+        sources=[["Branches of government","https://www.usa.gov/branches-of-government"],links[0]];
+        refreshMail(); break;
+      case "constitution":practice=null;renderQuiz();break;
+      case "bill-to-law":sources=[links[0],links[3]];renderBill();break;
+      case "study":openDeck(sectionFor(cardTracker.data.last),cardTracker.data.last);break;
+      case "capitals":
+        sources=[["U.S. states and capitals","https://www.50states.com/tools/thelist.htm"]];
+        startCities("quiz",cityTracker.data.last);break;
+    }
+    document.querySelector(".references").innerHTML="Explore the sources • "+sources.map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+'</a>').join(" · ");
   }
   window.scrollTo(0,0);
 }

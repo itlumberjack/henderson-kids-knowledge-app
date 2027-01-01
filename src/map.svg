@@ -5,7 +5,7 @@
 <g id="cloud" fill="white" opacity=".8"><path d="M0 0Q1-15 18-15Q29-52 62-35Q77-29 79-16Q102-22 106 0Z"/><rect x="20" y="6" width="56" height="5" rx="3"/></g>
 </defs>
 <g id="world">
-<g class="scenery">
+<g id="scenery" class="scenery">
 <use href="#cloud" transform="translate(212 20) scale(.76)"/><use href="#cloud" transform="translate(753 45) scale(.95)"/><use href="#cloud" transform="translate(936 318) scale(.68)"/>
 <use href="#sea" x="972" y="84"/><use href="#sea" x="967" y="212"/><use href="#sea" x="884" y="444"/><use href="#sea" x="700" y="596"/><use href="#sea" x="-30" y="236"/><use href="#sea" x="191" y="457"/><use href="#sea" x="351" y="527"/><use href="#sea" x="191" y="593"/>
 <use href="#gull" transform="translate(833 89) scale(.7) rotate(-12)"/><use href="#gull" transform="translate(801 75) scale(.52) rotate(4)"/>

@@ -307,6 +307,106 @@ details p{margin:8px 0 0}
 }
 @media(max-width:355px){.activities a{font-size:.73rem;padding:10px 1px}#letter>svg{width:38px}.officeSign b{font-size:.84rem}}
 @media(min-width:651px) and (max-width:850px){#mailbox{grid-template-columns:1fr 149px}#mailbox button{padding-inline:6px}}
+.nav .activities{gap:3px}
+.nav .activities a{font-size:.97rem;padding:12px 10px}
+.nav nav[aria-label=Tools]{gap:5px}
+.nav nav[aria-label=Tools] button{padding:9px}
+#studyLink{background:#e4f2ff;color:#1857a6}
+.notebook,.cityPanel{padding:22px}
+.notebook .panelhead{justify-content:space-between;margin-bottom:17px}
+.notebook .panelhead button{font-size:.97rem;min-height:40px}
+#studyNumber,#stateTag,#checkTag{font-size:1rem;font-weight:900;color:#47678a}
+#shuffleGuide{background:#eaf4ff;color:#2569c3;width:41px}
+#flipCard{display:flex;width:100%;flex-direction:column;justify-content:center;min-height:328px;padding:14px 28px 22px;gap:9px;border:2px solid #99d1f4;background:linear-gradient(#ceefff,#f3faff);color:var(--ink);box-shadow:0 4px #cae7fb,0 8px white,0 10px #cfe7fa;border-radius:20px}
+#flipCard:hover{border-color:#65b7ec}
+#flipCard>svg{width:min(100%,315px);max-height:145px;border-radius:38%;mask-image:linear-gradient(90deg,transparent,#000 20% 80%,transparent)}
+#studyName{font:600 2.12rem/1.12 var(--display)}
+#memoryPrompt{font-size:1.18rem;font-weight:800}
+#turnCard{font-size:.95rem;color:#245ca1;margin-top:6px;padding:5px 16px;background:white;border-radius:20px;border:1px solid #c3e1f5}
+#flipCard.back{background:#fffae9;border-color:#f2d08b;box-shadow:0 4px #f9e3a7,0 8px white,0 10px #f8e4b4}
+#flipCard.back>svg{max-height:75px}
+#flipCard.back #studyName{font-size:1.6rem;color:#895219}
+#flipCard.back #memoryPrompt{font-size:1.16rem;line-height:1.5}
+#studyQuestion{font-size:1.48rem;line-height:1.22;margin:9px 0 17px}
+#studyQuestion:focus,#cityState:focus{outline:none}
+.studyControls{display:flex;gap:12px;margin-top:26px}
+.studyControls button{margin:0;min-height:48px}
+.studyControls .gold{flex:1}
+#decks,.answerGrid{display:grid;gap:12px}
+#decks button{padding:14px 10px;line-height:1.2;text-align:left;justify-content:flex-start;gap:12px;min-height:75px;border:2px solid var(--edge);box-shadow:0 3px #e4eef7}
+#decks button[aria-pressed=true]{background:#eaf5ff;border-color:#83befb;box-shadow:0 3px #cce5ff}
+#decks button:disabled{opacity:.68}
+#decks button .icon{margin:0 12px;color:#346dc1}
+.learningNote:not(:empty){padding:13px 15px;line-height:1.4;margin-top:16px;border-radius:14px;font-weight:780}
+#jumpList{display:grid;gap:4px}
+#jumpList button{justify-content:space-between;gap:22px;text-align:left;padding:10px 6px;border-bottom:1px solid var(--edge)}
+#jumpList button span{color:#1b5ba4;min-width:110px}
+#jumpList button small{font-weight:700;font-size:.95rem;text-align:right}
+.capitalBar,.modes,#cityHead{display:flex;align-items:center}
+.capitalBar{justify-content:space-between;gap:6px;margin-bottom:17px}
+.modes{padding:4px;background:#dcecf9;border-radius:16px}
+.capitalBar button{padding:8px 19px;min-height:40px}
+.modes button[aria-pressed=true]{background:white;color:#1d5cb5;box-shadow:0 2px 4px #3765a41f}
+#cityList{color:#245fb0;padding-inline:10px}
+.cityLayout{display:grid;grid-template-columns:minmax(0,1fr) 327px;gap:22px;align-items:stretch}
+#cityAtlas{width:100%}
+#cityLand{filter:drop-shadow(0 4px 0 #5d9c8e)}
+#cityLand path{stroke:white;stroke-width:2.6;stroke-linejoin:round;fill:#9cdb99}
+#cityLand .known{fill:#4e9edd}
+#cityLand .current{fill:#ffcc42;stroke:#da771a;stroke-width:3}
+.browsing #cityLand path{cursor:pointer}
+.browsing #cityLand path:hover,.browsing #cityLand path:focus-visible{fill:#ffdc81;outline:none;stroke:#d47318}
+#cityHead{gap:14px}
+#cityState{font-size:1.75rem;letter-spacing:-.3px}
+#stateTag{font-size:.92rem}
+#miniShape{width:59px;height:54px;overflow:visible;fill:#f7b323;stroke:#bc6517;stroke-width:1;flex:none}
+#cityQuestion{margin:17px 0 13px;font-size:1.16rem;font-weight:900}
+.cityPanel .answer{padding:8px 12px;min-height:50px}
+.answerGrid .answer:nth-child(4):enabled b{background:#dff6ed;color:#147654}
+.cityPanel .gold{width:100%;min-height:45px;margin-top:18px}
+.cityName{color:#1967c1;font-size:2rem}
+.cityPanel p{font-size:1.05rem}
+@media(max-width:1210px){.nav .activities a{font-size:.92rem;gap:4px;padding:10px 7px}.activities .icon{display:none}.nav .logo{font-size:1.65rem}.nav nav[aria-label=Tools] button{font-size:.92rem}}
+@media(max-width:1000px){.cityLayout{grid-template-columns:minmax(0,1fr) 284px;gap:14px}.cityPanel,.notebook{padding:15px}}
+@media(max-width:850px){
+.cityLayout{grid-template-columns:1fr}
+#cityAnswers:has(.answer){grid-template-columns:repeat(2,minmax(0,1fr))}
+#decks{grid-template-columns:1fr 1fr}
+}
+@media(max-width:650px){
+.nav .activities{gap:0;justify-content:space-between}
+.nav .activities a{font-size:clamp(.77rem,3.29vw,.94rem);padding:9px 3px;flex:0 0 auto;letter-spacing:-.15px}
+.nav .logo{font-size:1.35rem}
+.nav nav[aria-label=Tools] button{padding:6px;font-size:.84rem}
+.capitalBar{margin-bottom:11px}.capitalBar button{font-size:.9rem;min-height:35px;padding:6px 10px}#cityList{padding:4px;gap:4px}
+#cityList .icon{width:18px}
+.cityLayout{gap:11px}.cityPanel{padding:13px}
+.cityPanel .answer{min-height:46px;line-height:1.16;padding:7px;gap:7px;font-size:.96rem}
+.cityPanel .answer b{min-width:25px;height:27px;border-radius:8px}
+#cityAnswers{gap:9px}#cityState{font-size:1.43rem}
+#miniShape{width:47px;height:41px}
+#cityQuestion{font-size:1.05rem;margin:10px 0}
+#flipCard{padding:12px 15px 16px;min-height:272px}
+#flipCard>svg{max-height:117px}#studyName{font-size:1.7rem}
+#memoryPrompt,#flipCard.back #memoryPrompt{font-size:1.06rem}
+.notebook{padding:13px 11px 17px}
+.notebook .panelhead button{padding:6px 10px;font-size:.9rem}
+#studyNumber{font-size:.9rem}
+.studyControls{gap:7px}.studyControls button{font-size:.92rem;padding:7px 10px;min-height:43px}
+#decks button{padding:9px 6px;font-size:.92rem;gap:7px}
+#decks button svg:first-child{width:31px}
+#decks button .icon{margin:0}
+#studyQuestion{font-size:1.28rem}
+#jumpList button{gap:8px}#jumpList button small{font-size:.88rem}
+.learningNote:not(:empty){font-size:.95rem;padding:10px}
+}
+@media(max-width:365px){
+.nav .activities a{font-size:.72rem;padding-inline:2px}
+.nav .logo{font-size:1.15rem}
+#cityList .icon,.cityPanel .answer b,#studyLink .icon{display:none}
+#decks{grid-template-columns:1fr}.capitalBar button{padding:6px}
+.studyControls button{font-size:.84rem;padding:6px}
+}
 
 </style>
 </head>
@@ -331,12 +431,13 @@ details p{margin:8px 0 0}
 <path d="M32 40C28 35 16 24 16 17a16 16 0 0 1 32 0c0 8-12 19-16 23Z" fill="#ff604c"/><circle cx="32" cy="17" r="6.5" fill="white" stroke="none"/></g></svg>State<span>Quest</span></div>
 <nav class="activities" aria-label="Activities">
 <a href="#map"><svg class="icon"><use href="#mapIcon"/></svg>State map</a>
+<a href="#capitals"><svg class="icon" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Capitals</a>
 <a href="#constitution"><svg class="icon"><use href="#paperIcon"/></svg>Constitution</a>
 <a href="#branches"><svg class="icon" viewBox="0 0 24 24"><path d="M12 6v5M4 15v-4h16v4M12 11v4"/><circle cx="12" cy="4" r="2.5"/><circle cx="4" cy="18" r="2.5"/><circle cx="12" cy="18" r="2.5"/><circle cx="20" cy="18" r="2.5"/></svg>Branches</a>
 <a href="#bill-to-law"><svg class="icon"><use href="#lawIcon"/></svg>Bill to law</a>
 </nav>
 <nav aria-label="Tools"><button id="journal"><svg class="icon"><use href="#book"/></svg>History journal</button>
-<button id="how" aria-label="How to play"><svg class="icon"><use href="#help"/></svg><span>How to play</span></button></nav>
+<button id="studyLink" hidden><svg class="icon"><use href="#book"/></svg>Study guide</button><button id="how" aria-label="How to play"><svg class="icon"><use href="#help"/></svg><span>How to play</span></button></nav>
 </div></header>
 <main class="wrap" id="mapGame">
 <section class="intro">
@@ -356,7 +457,7 @@ details p{margin:8px 0 0}
 <g id="cloud" fill="white" opacity=".8"><path d="M0 0Q1-15 18-15Q29-52 62-35Q77-29 79-16Q102-22 106 0Z"/><rect x="20" y="6" width="56" height="5" rx="3"/></g>
 </defs>
 <g id="world">
-<g class="scenery">
+<g id="scenery" class="scenery">
 <use href="#cloud" transform="translate(212 20) scale(.76)"/><use href="#cloud" transform="translate(753 45) scale(.95)"/><use href="#cloud" transform="translate(936 318) scale(.68)"/>
 <use href="#sea" x="972" y="84"/><use href="#sea" x="967" y="212"/><use href="#sea" x="884" y="444"/><use href="#sea" x="700" y="596"/><use href="#sea" x="-30" y="236"/><use href="#sea" x="191" y="457"/><use href="#sea" x="351" y="527"/><use href="#sea" x="191" y="593"/>
 <use href="#gull" transform="translate(833 89) scale(.7) rotate(-12)"/><use href="#gull" transform="translate(801 75) scale(.52) rotate(4)"/>
@@ -613,6 +714,58 @@ details p{margin:8px 0 0}
     <button class="gold" id="mailHint"><svg class="icon"><use href="#bulb"/></svg>Get a hint</button>
     <button class="gold" id="mailNext" hidden>Next letter</button>
     <div id="delivery" role="status"></div>
+  </div>
+</section>
+<section id="studyRoom" class="layout" hidden>
+  <article class="sheet notebook">
+    <div class="panelhead">
+      <button id="studyMenu" class="secondary"><svg class="icon"><use href="#stack"/></svg>All topics</button>
+      <span id="studyNumber"></span>
+      <button id="shuffleGuide" title="Shuffle topics" aria-label="Shuffle topics"><svg class="icon"><use href="#shuffle"/></svg></button>
+    </div>
+    <button id="flipCard" aria-describedby="turnCard">
+      <svg viewBox="0 0 400 185" aria-hidden="true"><use href="#scene"/><use id="studyPicture" href="#scroll" x="100" y="6" width="200" height="170"/></svg>
+      <span id="studyName"></span>
+      <span id="memoryPrompt"></span>
+      <span id="turnCard"></span>
+    </button>
+    <div id="studyCheck" hidden>
+      <div id="checkTag"></div>
+      <h2 id="studyQuestion" tabindex="-1"></h2>
+      <div id="studyAnswers" class="answerGrid"></div>
+    </div>
+    <div id="studyNote" role="status" class="learningNote"></div>
+    <div class="studyControls">
+      <button id="previousTopic" class="secondary">Previous</button>
+      <button id="quizTopic" class="gold">Test yourself</button>
+      <button id="nextTopic" class="secondary">Next</button>
+    </div>
+  </article>
+  <aside class="sheet sidebar">
+    <h2><svg class="icon"><use href="#book"/></svg>Study sets</h2>
+    <div id="decks"></div>
+    <button id="backQuiz" class="secondary">Back to Constitution</button>
+  </aside>
+</section>
+<section id="capitalGame" hidden>
+  <div class="capitalBar">
+    <div class="modes"><button id="takeQuiz">Quiz</button><button id="explore">Explore</button><button id="reviewCities">Review</button></div>
+    <button id="cityList"><svg class="icon"><use href="#book"/></svg>State list</button>
+  </div>
+  <div class="cityLayout">
+    <div class="map">
+      <svg id="cityAtlas" viewBox="-58 -34 1086 682" aria-label="U.S. states" role="group">
+        <use href="#scenery" pointer-events="none"/>
+        <g id="cityLand"></g><g id="locator" pointer-events="none"></g>
+      </svg>
+    </div>
+    <article class="sheet cityPanel">
+      <div id="cityHead"><svg id="miniShape" aria-hidden="true"><path id="cityPath"/></svg><div><div id="stateTag"></div><h2 id="cityState" tabindex="-1"></h2></div></div>
+      <div id="cityQuestion">What’s the capital?</div>
+      <div id="cityAnswers" class="answerGrid"></div>
+      <div id="cityNote" class="learningNote" role="status"></div>
+      <button id="cityAction" class="gold">Get a hint</button>
+    </article>
   </div>
 </section>
 
@@ -1694,10 +1847,7 @@ byId("chapters").onclick=e=>{
   const el=e.target.closest("[data-unit]");
   if(el)openChapter(Number(el.dataset.unit));
 };
-byId("guide").onclick=()=>{
-  const entry=([name,description])=>'<details><summary>'+name+'</summary><p>'+description+'</p></details>';
-  modal("Constitution study guide",'<p>Tap a heading for a short explanation. The links below the game take you to the original text.</p><h3>The Preamble and seven articles</h3>'+guide.map(entry).join("")+'<h3>The Bill of Rights</h3>'+amendments.map((description,i)=>(i===10?"<h3>Later amendments</h3>":"")+entry(["Amendment "+(i+1),description])).join(""));
-};
+byId("studyLink").onclick=byId("guide").onclick=()=>location.hash="study";
 // Each scenario has a fixed, explicit sequence. A move inserts the card at
 // its new position, shifting all cards in between by one place.
 const puzzle=()=>bills[progress.puzzles.index];
@@ -1856,6 +2006,7 @@ byId("routes").onclick=()=>modal("How laws work",`
 <p><b>What if the President does nothing?</b> After ten days, not counting Sundays, the bill becomes law without a signature unless Congress adjourns in a way that prevents its return. Then it fails. That’s called a pocket veto.</p>`);
 byId("startAgain").onclick=()=>{
   if(activity==="branches")return resetBranches();
+  if(activity==="study"||activity==="capitals")return resetLearning();
   const isQuiz=activity==="constitution";
   modal("Start over?",'<p>This will reset '+(isQuiz?"all four Constitution chapters":"all three bill challenges")+'. Your other activities will stay saved.</p><button class="gold" id="resetActivity">Start over</button>');
   byId("resetActivity").onclick=()=>{
@@ -1865,28 +2016,48 @@ byId("startAgain").onclick=()=>{
     dialog.close();
   };
 };
+const activityInfo={
+  map:["U.S. Map Challenge","",null,mapHelp],
+  constitution:["The U.S. Constitution","Pick an answer and find out why it matters.","lesson",
+    ()=>modal("How to play","<p>Choose a chapter and answer five questions. If you miss one, use the explanation to try again. The study guide has interactive cards and practice questions.</p><p>Correct answers are saved in this browser. Practice a completed chapter as often as you like.</p>")],
+  "bill-to-law":["How a bill becomes a law","Drag the steps into order, or tap a step and then its new spot.","puzzle",
+    ()=>modal("How to play","<p>Put the seven cards in order from the earliest event to the last. Drag a card, tap it and then its new spot, or use the up and down buttons.</p><p>Check your order to see which steps are correct. A hint explains the first step that needs to move. Each story follows one possible path through Congress.</p>")],
+  branches:["Three Branches Challenge","Drag each letter to the right building, or tap the branch that can do the job.","branchGame",branchHelp],
+  study:["Constitution study guide","Flip a card to learn the idea, then test yourself.","studyRoom",
+    ()=>modal("How to study","<p>Choose a set or jump to a topic. Think of the answer before you flip the card. Tap Test yourself to try an example.</p><p>If you miss a question, try again for credit. Answer it correctly on your first try in a later round to clear it from Review.</p><p>Study scores are separate from the Constitution quiz.</p>")],
+  capitals:["State Capitals Challenge","","capitalGame",
+    ()=>modal("How to play","<p>A capital is where a state’s government is based. In Quiz, the gold shape shows the state. Pick its capital city. A hint gives you the first two letters.</p><p>Explore lets you tap the map. Use State list to find tiny states. In Review, get a missed or hinted answer right on your first try without help to clear it.</p>")]
+};
 function route(){
   if(dialog.open)dialog.close();
   cancelLetter();
-  activity=["#constitution","#bill-to-law","#branches"].includes(location.hash)?location.hash.slice(1):"map";
-  const isMap=activity==="map", isQuiz=activity==="constitution", isBranches=activity==="branches";
-  byId("mapGame").hidden=!isMap;
-  byId("journal").hidden=!isMap;
-  byId("civics").hidden=isMap;
-  document.querySelectorAll(".activities a").forEach(a=>a.setAttribute("aria-current",a.hash==="#"+activity?"page":"false"));
-  const title=isBranches?"Three Branches Challenge":isMap?"U.S. Map Challenge":isQuiz?"The U.S. Constitution":"How a bill becomes a law";
+  const key=location.hash.slice(1);
+  activity=Object.hasOwn(activityInfo,key)?key:"map";
+  const [title,instruction,panel,help]=activityInfo[activity];
+  byId("mapGame").hidden=byId("journal").hidden=activity!=="map";
+  byId("civics").hidden=activity==="map";
+  byId("studyLink").hidden=activity!=="constitution";
+  const navKey=activity==="study"?"constitution":activity;
+  document.querySelectorAll(".activities a").forEach(a=>a.setAttribute("aria-current",a.hash==="#"+navKey?"page":"false"));
   document.title="State Quest • "+title;
-  byId("how").onclick=isMap?mapHelp:isBranches?branchHelp:isQuiz?
-    ()=>modal("How to play","<p>Choose a chapter and answer five questions. If you miss one, use the explanation to try again. Open the study guide for help at any time.</p><p>Correct answers are saved in this browser. Practice a completed chapter as often as you like.</p>"):
-    ()=>modal("How to play","<p>Read your bill’s story. Put the seven cards in order, from the earliest event to the last. Drag a card, tap it and then its new spot, or use the up and down buttons.</p><p>Check your order to see which steps are correct. A hint explains the first step that needs to move. Each story follows one possible path through Congress.</p>");
-  if(!isMap){
-    byId("lesson").hidden=!isQuiz;
-    byId("puzzle").hidden=isQuiz||isBranches;
-    branchGame.hidden=!isBranches;
+  byId("how").onclick=help;
+  for(const [,,name] of Object.values(activityInfo)) if(name)byId(name).hidden=name!==panel;
+  if(panel){
     textAt("activityTitle",title);
-    textAt("instruction",isBranches?"Drag each letter to the right building, or tap the branch that can do the job.":isQuiz?"Pick an answer and find out why it matters.":"Drag the steps into order, or tap a step and then its new spot.");
-    document.querySelector(".references").innerHTML="Explore the sources • "+(isBranches?[["Branches of government","https://www.usa.gov/branches-of-government"],links[0]]:isQuiz?links.slice(0,3):[links[0],links[3]]).map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+'</a>').join(" · ");
-    if(isBranches)refreshMail();else if(isQuiz){practice=null;renderQuiz()}else renderBill();
+    textAt("instruction",instruction);
+    let sources=links.slice(0,3);
+    switch(activity){
+      case "branches":
+        sources=[["Branches of government","https://www.usa.gov/branches-of-government"],links[0]];
+        refreshMail(); break;
+      case "constitution":practice=null;renderQuiz();break;
+      case "bill-to-law":sources=[links[0],links[3]];renderBill();break;
+      case "study":openDeck(sectionFor(cardTracker.data.last),cardTracker.data.last);break;
+      case "capitals":
+        sources=[["U.S. states and capitals","https://www.50states.com/tools/thelist.htm"]];
+        startCities("quiz",cityTracker.data.last);break;
+    }
+    document.querySelector(".references").innerHTML="Explore the sources • "+sources.map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+'</a>').join(" · ");
   }
   window.scrollTo(0,0);
 }
@@ -2073,6 +2244,324 @@ function resetBranches(){
   modal("Restart delivery?",'<p>This clears all 18 letters. Your map, Constitution and bill scores stay saved.</p><button class="gold" id="confirmMail">Start over</button>');
   byId("confirmMail").onclick=()=>{mail=emptyMail();changeRoute(0);dialog.close()};
 }
+// Each entry corresponds to the existing guide, in Constitutional order.
+// A memory prompt, a practice scenario, the correct answer and two distractors.
+const exercises=[
+ ["What is the introduction for?","Which goal belongs in the Preamble?","Help the states work together","Choose a national capital","Set the number of senators"],
+ ["Who makes federal laws?","A new law could help farmers. Which group debates and passes the bill?","Congress","The Supreme Court","The President’s Cabinet"],
+ ["Who leads the executive branch?","A new clean water law just passed. Who leads the branch that carries it out?","The President","The Chief Justice","The Speaker of the House"],
+ ["What do federal courts do?","Two sides disagree about the meaning of a federal law in a court case. Who settles the case?","Federal judges","Senators","Governors"],
+ ["How do the states work together?","A territory hopes to become a state. Who has the power to admit new states?","Congress","The President acting alone","The oldest state"],
+ ["How can the Constitution change?","An amendment has been proposed. What share of states must ratify it?","Three-fourths","One-half","One-fourth"],
+ ["Which rules take priority?","A state rule conflicts with a valid federal law. Which takes priority?","The federal law","The state rule","Whichever rule is newer"],
+ ["How many states had to approve?","How many state conventions had to approve the original Constitution for it to take effect among those states?","Nine","All thirteen","Five"],
+ ["Which five freedoms are protected?","Neighbors sign a letter asking their mayor for a park. What freedom are they using?","Petitioning the government","Serving on a jury","Voting in an election"],
+ ["What right does the Second Amendment protect?","Which right belongs to the Second Amendment?","Keeping and bearing arms","Gathering peacefully","Receiving a speedy trial"],
+ ["Can soldiers move into your home?","During peacetime, soldiers want to stay in a family’s home. Whose permission do they need?","The owner’s","The neighbor’s","A senator’s"],
+ ["What limits a government search?","Which action is the Fourth Amendment designed to prevent?","An unreasonable government search","A peaceful public gathering","A debate in Congress"],
+ ["What happens when the government takes private land for public use?","The government takes a family’s land for a public highway. What must it provide?","Fair payment","Free gas for a year","A seat in Congress"],
+ ["What protections apply in criminal court?","A person accused of a crime needs someone to help defend them. Which right applies?","Help from a lawyer","A choice of any judge","An automatic pardon"],
+ ["What is a civil jury?","Which case could involve the Seventh Amendment right to a jury?","A federal civil dispute about money","A criminal trial for robbery","A vote to pass a new law"],
+ ["What punishments are forbidden?","Which punishment does the Eighth Amendment forbid?","An excessive fine","Every possible fine","Any community service"],
+ ["Does the Constitution list every right?","A classmate says people have only the rights written in the Constitution. What does Amendment 9 say?","People keep other rights too","Only listed rights exist","Only Congress has rights"],
+ ["Who keeps powers left over?","A power was never given to the federal government or forbidden to the states. Who keeps it?","The states or the people","Only the President","Only federal judges"],
+ ["When can a state be sued?","What does Amendment 11 limit?","Certain lawsuits against states in federal court","The number of senators","The number of states"],
+ ["How do electors cast their votes?","How do presidential electors vote for President and Vice President?","With separate votes for each office","With one vote for either office","By letting the Senate choose every time"],
+ ["What did the country abolish in 1865?","Which change became part of the Constitution in 1865?","The abolition of slavery","Direct election of senators","The voting age of 18"],
+ ["What protections must states give people?","A state gives one group less protection under the law. Which promise could help them?","Equal protection","A speedy trial","Freedom of the press"],
+ ["What barrier to voting did this remove?","Which reason for turning a voter away does Amendment 15 forbid?","The voter’s race","The voter is only ten","The voter already voted in that election"],
+ ["Which tax can Congress collect?","Which tax does Amendment 16 specifically address?","Income tax","A tax on voting","A city parking fee"],
+ ["Who elects U.S. senators?","Who chooses the U.S. senators for a state in a regular election today?","Voters in that state","The President","Supreme Court justices"],
+ ["What was Prohibition?","Which activity did the Eighteenth Amendment ban nationwide before its repeal?","Selling alcoholic drinks","Selling newspapers","Selling tickets to games"],
+ ["What did women win in 1920?","Which reason for denying a citizen the vote did the Nineteenth Amendment forbid?","Sex","A missed tax payment","Age under 18"],
+ ["When do new terms begin?","When do the regular terms of a newly elected President and Congress begin?","January","July","November"],
+ ["Can one amendment undo another?","Which change did the Twenty-first Amendment make?","It ended national Prohibition","It started national Prohibition","It changed the voting age"],
+ ["How many times can a President be elected?","A President has already been elected twice. Can this person be elected President again?","No, two elections are the limit","Yes, after a four-year break","Yes, if Congress agrees"],
+ ["How does Washington, D.C., take part?","What did the Twenty-third Amendment give Washington, D.C.?","Electors for President and Vice President","Two U.S. senators","The power to admit states"],
+ ["Can a state charge you to vote for President?","A voter must pay a tax to vote for President. What does Amendment 24 say?","That payment cannot be required","Only first-time voters must pay","The fee must be small"],
+ ["Who takes over for a President?","The President resigns. Who becomes President?","The Vice President","The Chief Justice","The Senate majority leader"],
+ ["How young can an adult voter be?","A citizen is 18 and otherwise eligible to vote. Can their state make them wait until 21?","No, their age cannot keep them from voting","Yes, every state can require 21","Only for presidential elections"],
+ ["When can Congress change its own pay?","Congress votes to change its pay. What must happen before the change takes effect?","An election for the House","A meeting of the Supreme Court","A new state joins the Union"]
+];
+const studyCards=[...guide,...amendments.map((a,i)=>["Amendment "+(i+1),a])].map(([title,note],i)=>{
+  const [prompt,question,...choices]=exercises[i];
+  return {title,note,prompt,question,choices};
+});
+const cities={
+  AL:"Montgomery",AK:"Juneau",AZ:"Phoenix",AR:"Little Rock",CA:"Sacramento",
+  CO:"Denver",CT:"Hartford",DE:"Dover",FL:"Tallahassee",GA:"Atlanta",
+  HI:"Honolulu",ID:"Boise",IL:"Springfield",IN:"Indianapolis",IA:"Des Moines",
+  KS:"Topeka",KY:"Frankfort",LA:"Baton Rouge",ME:"Augusta",MD:"Annapolis",
+  MA:"Boston",MI:"Lansing",MN:"Saint Paul",MS:"Jackson",MO:"Jefferson City",
+  MT:"Helena",NE:"Lincoln",NV:"Carson City",NH:"Concord",NJ:"Trenton",
+  NM:"Santa Fe",NY:"Albany",NC:"Raleigh",ND:"Bismarck",OH:"Columbus",
+  OK:"Oklahoma City",OR:"Salem",PA:"Harrisburg",RI:"Providence",SC:"Columbia",
+  SD:"Pierre",TN:"Nashville",TX:"Austin",UT:"Salt Lake City",VT:"Montpelier",
+  VA:"Richmond",WA:"Olympia",WV:"Charleston",WI:"Madison",WY:"Cheyenne"
+};
+// A first-try answer clears a review flag. A corrected answer still earns
+// credit but stays in Review until it is recalled without a clue.
+function tracker(key,items){
+  let data={done:[],missed:[],last:items[0]};
+  try{
+    const saved=JSON.parse(localStorage.getItem(key));
+    if(items.includes(saved?.last)&&["done","missed"].every(k=>Array.isArray(saved[k])&&saved[k].every(n=>items.includes(n))&&new Set(saved[k]).size===saved[k].length))data=saved;
+  }catch{}
+  function persist(){try{localStorage.setItem(key,JSON.stringify(data))}catch{}}
+  function record(id,correct,assisted){
+    if(!correct||assisted){
+      if(!data.missed.includes(id))data.missed.push(id);
+    }else data.missed=data.missed.filter(n=>n!==id);
+    if(correct&&!data.done.includes(id))data.done.push(id);
+    persist();
+  }
+  return {data,record,remember(id){data.last=id;persist()},clear(){data.last=items[0];data.done=[];data.missed=[];persist()}};
+}
+function showChoices(prefix,choices,attempts,answer){
+  byId(prefix+"Answers").innerHTML=choices.map((label,index)=>{
+    const tried=attempts.includes(index),right=tried&&index===answer;
+    const state=right?"right":tried?"wrong":"";
+    return '<button class="answer '+state+'" data-pick="'+index+'" '+(tried||attempts.includes(answer)?"disabled":"")+'><b>'+(right?"✓":tried?"×":"ABCD"[index])+'</b><span>'+label+'</span></button>';
+  }).join("");
+}
+function learningNote(prefix,message="",style=""){
+  const el=byId(prefix+"Note");
+  el.textContent=message;
+  el.className="learningNote "+style;
+}
+function chooseFrom(prefix,handler){
+  byId(prefix+"Answers").onclick=e=>{
+    const button=e.target.closest("[data-pick]");
+    if(button&&!button.disabled)handler(Number(button.dataset.pick));
+  };
+}
+function pickList(title,rows,onSelect){
+  modal(title,'<div id="jumpList">'+rows.map(([id,label,detail])=>'<button data-jump="'+id+'"><span>'+label+'</span><small>'+detail+'</small></button>').join("")+'</div>');
+  byId("jumpList").onclick=e=>{
+    const button=e.target.closest("[data-jump]");
+    if(button){dialog.close();onSelect(button.dataset.jump)}
+  };
+}
+function resetLearning(){
+  const study=activity==="study";
+  modal("Start over?",'<p>Clear just your '+(study?"study cards":"capital scores")+' and review list? Your other games stay saved.</p><button class="gold" id="clearLearning">Start over</button>');
+  byId("clearLearning").onclick=()=>{
+    if(study){cardTracker.clear();openDeck(0,0)}
+    else {cityTracker.clear();startCities("quiz","AL")}
+    dialog.close();
+  };
+}
+
+const cardTracker=tracker("constitution-cards-v1",range(studyCards.length));
+const cardGroups=[
+  ["Preamble & articles",range(8),"scroll"],
+  ["Bill of Rights",range(10).map(i=>i+8),"shield"],
+  ["Amendments 11–27",range(17).map(i=>i+18),"ballot"]
+];
+function sectionFor(n){return cardGroups.findIndex(group=>group[1].includes(n))}
+let deck,topic,deckIndex,studyMode,cardChoices,cardAttempts;
+function openDeck(index,firstTopic){
+  const group=index===3?cardTracker.data.missed:cardGroups[index][1];
+  if(!group.length)return;
+  deckIndex=index;
+  deck=group.slice();
+  showTopic(deck.includes(firstTopic)?firstTopic:deck.find(id=>!cardTracker.data.done.includes(id))??deck[0]);
+}
+function showTopic(n){
+  topic=n;
+  cardTracker.remember(n);
+  studyMode="prompt";
+  cardAttempts=[];
+  cardChoices=shuffle(studyCards[n].choices);
+  paintStudy();
+}
+function paintStudy(){
+  const card=studyCards[topic], testing=studyMode==="test", back=studyMode==="back";
+  const {done,missed}=cardTracker.data;
+  const right=cardChoices.indexOf(card.choices[0]), solved=cardAttempts.includes(right);
+  meter(done.length,studyCards.length,"correct");
+  byId("decks").innerHTML=cardGroups.concat([["Review",missed,"book"]]).map(([name,items,picture],i)=>{
+    const count=items.filter(id=>done.includes(id)).length;
+    const detail=i===3?(items.length?items.length+" to try again":"Nothing to review"):count+" of "+items.length+" correct";
+    return '<button data-deck="'+i+'" aria-pressed="'+(i===deckIndex)+'" '+(!items.length?"disabled":"")+'>'+(i===3?icon("restart"):art(picture))+'<span>'+name+'<small>'+detail+'</small></span></button>';
+  }).join("");
+  textAt("studyNumber",(deckIndex===3?"Review ":"Card ")+(deck.indexOf(topic)+1)+" of "+deck.length);
+  byId("shuffleGuide").disabled=deck.length<2;
+  byId("flipCard").hidden=testing;
+  byId("studyCheck").hidden=!testing;
+  byId("flipCard").classList.toggle("back",back);
+  byId("studyPicture").setAttribute("href","#"+cardGroups[sectionFor(topic)][2]);
+  textAt("studyName",card.title);
+  textAt("memoryPrompt",back?card.note:card.prompt);
+  textAt("turnCard",back?"Show question":"Tap to reveal");
+  textAt("quizTopic",testing?(solved?"Continue":"Read card"):"Test yourself");
+  byId("nextTopic").hidden=testing&&solved;
+  textAt("nextTopic",deck.indexOf(topic)===deck.length-1&&deckIndex<2?"Next set":"Next");
+  learningNote("study");
+  if(testing){
+    textAt("checkTag",card.title+" · Quick check");
+    textAt("studyQuestion",card.question);
+    showChoices("study",cardChoices,cardAttempts,right);
+    if(solved) learningNote("study",(done.length===35?"All 35 topics complete! ":"Correct! ")+card.note+(missed.includes(topic)?" Try it again in Review.":""),"good");
+    else if(cardAttempts.length) learningNote("study","Try again. "+card.note,"clue");
+  }else if(missed.includes(topic))learningNote("study","In Review. Get it right on your first try next time to clear it.","clue");
+}
+function checkCard(n){
+  const right=cardChoices.indexOf(studyCards[topic].choices[0]);
+  if(studyMode!=="test"||!validIndex(n,3)||cardAttempts.includes(n)||cardAttempts.includes(right))return;
+  cardTracker.record(topic,n===right,cardAttempts.length>0);
+  cardAttempts.push(n);
+  paintStudy();
+  if(n===right)byId("quizTopic").focus({preventScroll:true});
+}
+function moveCard(delta){
+  const next=deck.indexOf(topic)+delta;
+  if(next===deck.length&&deckIndex===3){
+    if(cardTracker.data.missed.length)openDeck(3);
+    else {openDeck(0);learningNote("study","You cleared your review list!","good")}
+  }else if(next===deck.length&&deckIndex<2)openDeck(deckIndex+1);
+  else showTopic(deck[(next+deck.length)%deck.length]);
+  revealTop();
+}
+byId("flipCard").onclick=()=>{studyMode=studyMode==="back"?"prompt":"back";paintStudy()};
+byId("quizTopic").onclick=()=>{
+  if(studyMode==="test"&&cardAttempts.includes(cardChoices.indexOf(studyCards[topic].choices[0])))return moveCard(1);
+  studyMode=studyMode==="test"?"back":"test";
+  paintStudy();
+  byId(studyMode==="test"?"studyQuestion":"flipCard").focus({preventScroll:true});
+  revealTop();
+};
+byId("decks").onclick=e=>{
+  const choice=e.target.closest("[data-deck]");
+  if(choice){openDeck(Number(choice.dataset.deck));revealTop()}
+};
+byId("previousTopic").onclick=()=>moveCard(-1);
+byId("nextTopic").onclick=()=>moveCard(1);
+byId("shuffleGuide").onclick=()=>{
+  deck=shuffle(deck);
+  if(deck[0]===topic)deck.push(deck.shift());
+  showTopic(deck[0]);
+};
+byId("studyMenu").onclick=()=>pickList("All 35 topics",studyCards.map(({title,prompt},i)=>[i,title,prompt]),key=>{
+  openDeck(sectionFor(Number(key)),Number(key));
+  revealTop();
+});
+byId("backQuiz").onclick=()=>location.hash="constitution";
+chooseFrom("study",checkCard);
+
+const cityTracker=tracker("capitals-v1",ids);
+let cityMode,cityId,cityQueue,cityChoices,cityAttempts,cityAssisted;
+function startCities(mode,start){
+  if(mode==="review"&&!cityTracker.data.missed.length)return;
+  cityMode=mode;
+  if(mode==="browse")cityQueue=ids.slice();
+  else if(mode==="review")cityQueue=shuffle(cityTracker.data.missed);
+  else{
+    const remaining=ids.filter(id=>!cityTracker.data.done.includes(id));
+    cityQueue=shuffle(remaining.length?remaining:ids);
+  }
+  if(mode==="quiz"&&cityQueue.includes(start))cityQueue=[start,...cityQueue.filter(id=>id!==start)];
+  showCity(mode==="browse"&&ids.includes(start)?start:cityQueue[0]);
+}
+function showCity(id){
+  cityId=id;
+  cityAssisted=false;
+  cityAttempts=[];
+  cityChoices=shuffle([id,...shuffle(ids.filter(x=>x!==id)).slice(0,3)]);
+  if(cityMode==="quiz")cityTracker.remember(id);
+  paintCities();
+}
+function paintCityMap(){
+  const explore=cityMode==="browse";
+  const [x,y]=shapes[cityId].label;
+  const place=byId("cityLand");
+  if(!place.innerHTML){
+    place.innerHTML=ids.map(id=>'<path id="geo-'+id+'" data-geo="'+id+'" aria-label="'+shapes[id].name+'" d="'+shapes[id].path+'"/>').join("");
+  }
+  for(const id of ids){
+    const path=byId("geo-"+id);
+    path.setAttribute("role",explore?"button":"img");
+    path.setAttribute("tabindex",explore?"0":"-1");
+    path.setAttribute("class",id===cityId?"current":cityTracker.data.done.includes(id)?"known":"");
+  }
+  byId("cityAtlas").classList.toggle("browsing",explore);
+  const small=shapes[cityId].box.split(" ").slice(2).some(v=>Number(v)<55)||cityId==="HI";
+  byId("locator").innerHTML=small?'<circle cx="'+x+'" cy="'+y+'" r="24" fill="none" stroke="#cd5721" stroke-width="4" stroke-dasharray="5 4"/>':"";
+}
+function paintCities(){
+  const {done,missed}=cityTracker.data;
+  const browse=cityMode==="browse", right=cityChoices.indexOf(cityId), solved=cityAttempts.includes(right);
+  const name=shapes[cityId].name;
+  meter(done.length,50,"correct");
+  for(const [id,mode] of [["explore","browse"],["takeQuiz","quiz"],["reviewCities","review"]])byId(id).setAttribute("aria-pressed",mode===cityMode);
+  byId("reviewCities").disabled=!missed.length;
+  textAt("reviewCities","Review ("+missed.length+")");
+  textAt("instruction",browse?"Tap a state or open the state list to discover its capital.":"Find the gold state and choose its capital city.");
+  paintCityMap();
+  byId("miniShape").setAttribute("viewBox",shapes[cityId].box);
+  byId("cityPath").setAttribute("d",shapes[cityId].path);
+  textAt("stateTag",browse?"Explore the map":cityMode==="review"?"Review":"Highlighted state");
+  textAt("cityState",name);
+  textAt("cityQuestion",browse?"Capital city":"What’s the capital?");
+  learningNote("city");
+  if(browse){
+    byId("cityAnswers").innerHTML='<h2 class="cityName">'+cities[cityId]+'</h2><p>'+stories[cityId].fact+'</p>';
+    textAt("cityAction","Next state");
+  }else{
+    showChoices("city",cityChoices.map(id=>cities[id]),cityAttempts,right);
+    if(solved){
+      const last=cityQueue.length===1;
+      textAt("cityAction",last?(missed.length?"Review misses":cityMode==="review"?"Back to quiz":"Play again"):"Next state");
+      learningNote("city",(last&&done.length===50?"All 50 capitals! ":"Correct! ")+cities[cityId]+" is the capital of "+name+"."+(missed.includes(cityId)?" Saved for review.":""),"good");
+    }else{
+      textAt("cityAction",cityAssisted?"Show answer":"Get a hint");
+      if(cityAttempts.length){
+        const other=cityChoices[cityAttempts.at(-1)];
+        learningNote("city",cities[other]+" is the capital of "+shapes[other].name+". Try again!","clue");
+      }else if(cityAssisted)learningNote("city","Look for a city starting with "+cities[cityId].slice(0,2).toUpperCase()+".","clue");
+    }
+  }
+}
+function checkCity(index){
+  const right=cityChoices.indexOf(cityId);
+  if(cityMode==="browse"||!validIndex(index,4)||cityAttempts.includes(index)||cityAttempts.includes(right))return;
+  cityTracker.record(cityId,index===right,cityAssisted||cityAttempts.length>0);
+  cityAttempts.push(index);
+  paintCities();
+  if(index===right)byId("cityAction").focus({preventScroll:true});
+}
+chooseFrom("city",checkCity);
+byId("cityAction").onclick=()=>{
+  if(cityMode==="browse")showCity(ids[(ids.indexOf(cityId)+1)%ids.length]);
+  else if(cityAttempts.includes(cityChoices.indexOf(cityId))){
+    cityQueue.shift();
+    if(cityQueue.length)showCity(cityQueue[0]);
+    else startCities(cityTracker.data.missed.length?"review":"quiz");
+  }else{
+    if(cityAssisted){
+      learningNote("city","It’s "+cities[cityId]+". Tap the matching city to continue.","clue");
+    }else{
+      cityAssisted=true;
+      cityTracker.record(cityId,false,true);
+      paintCities();
+      learningNote("city","Look for a city starting with "+cities[cityId].slice(0,2).toUpperCase()+".","clue");
+    }
+    return;
+  }
+  revealTop();
+  byId("cityState").focus({preventScroll:true});
+};
+byId("explore").onclick=()=>startCities("browse",cityId);
+byId("takeQuiz").onclick=()=>startCities("quiz",cityTracker.data.last);
+byId("reviewCities").onclick=()=>startCities("review");
+byId("cityList").onclick=()=>pickList("Explore the states",ids.map(id=>[id,shapes[id].name,cities[id]]),id=>startCities("browse",id));
+byId("cityLand").onclick=e=>{
+  const id=e.target.dataset.geo;
+  if(cityMode==="browse"&&ids.includes(id))showCity(id);
+};
+byId("cityLand").onkeydown=e=>{
+  if(["Enter"," "].includes(e.key)){e.preventDefault();byId("cityLand").onclick(e)}
+};
 
 route();
 

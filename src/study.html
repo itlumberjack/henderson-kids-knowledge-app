@@ -1,0 +1,52 @@
+<section id="studyRoom" class="layout" hidden>
+  <article class="sheet notebook">
+    <div class="panelhead">
+      <button id="studyMenu" class="secondary"><svg class="icon"><use href="#stack"/></svg>All topics</button>
+      <span id="studyNumber"></span>
+      <button id="shuffleGuide" title="Shuffle topics" aria-label="Shuffle topics"><svg class="icon"><use href="#shuffle"/></svg></button>
+    </div>
+    <button id="flipCard" aria-describedby="turnCard">
+      <svg viewBox="0 0 400 185" aria-hidden="true"><use href="#scene"/><use id="studyPicture" href="#scroll" x="100" y="6" width="200" height="170"/></svg>
+      <span id="studyName"></span>
+      <span id="memoryPrompt"></span>
+      <span id="turnCard"></span>
+    </button>
+    <div id="studyCheck" hidden>
+      <div id="checkTag"></div>
+      <h2 id="studyQuestion" tabindex="-1"></h2>
+      <div id="studyAnswers" class="answerGrid"></div>
+    </div>
+    <div id="studyNote" role="status" class="learningNote"></div>
+    <div class="studyControls">
+      <button id="previousTopic" class="secondary">Previous</button>
+      <button id="quizTopic" class="gold">Test yourself</button>
+      <button id="nextTopic" class="secondary">Next</button>
+    </div>
+  </article>
+  <aside class="sheet sidebar">
+    <h2><svg class="icon"><use href="#book"/></svg>Study sets</h2>
+    <div id="decks"></div>
+    <button id="backQuiz" class="secondary">Back to Constitution</button>
+  </aside>
+</section>
+<section id="capitalGame" hidden>
+  <div class="capitalBar">
+    <div class="modes"><button id="takeQuiz">Quiz</button><button id="explore">Explore</button><button id="reviewCities">Review</button></div>
+    <button id="cityList"><svg class="icon"><use href="#book"/></svg>State list</button>
+  </div>
+  <div class="cityLayout">
+    <div class="map">
+      <svg id="cityAtlas" viewBox="-58 -34 1086 682" aria-label="U.S. states" role="group">
+        <use href="#scenery" pointer-events="none"/>
+        <g id="cityLand"></g><g id="locator" pointer-events="none"></g>
+      </svg>
+    </div>
+    <article class="sheet cityPanel">
+      <div id="cityHead"><svg id="miniShape" aria-hidden="true"><path id="cityPath"/></svg><div><div id="stateTag"></div><h2 id="cityState" tabindex="-1"></h2></div></div>
+      <div id="cityQuestion">What’s the capital?</div>
+      <div id="cityAnswers" class="answerGrid"></div>
+      <div id="cityNote" class="learningNote" role="status"></div>
+      <button id="cityAction" class="gold">Get a hint</button>
+    </article>
+  </div>
+</section>

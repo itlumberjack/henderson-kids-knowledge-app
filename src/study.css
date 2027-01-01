@@ -1,0 +1,100 @@
+.nav .activities{gap:3px}
+.nav .activities a{font-size:.97rem;padding:12px 10px}
+.nav nav[aria-label=Tools]{gap:5px}
+.nav nav[aria-label=Tools] button{padding:9px}
+#studyLink{background:#e4f2ff;color:#1857a6}
+.notebook,.cityPanel{padding:22px}
+.notebook .panelhead{justify-content:space-between;margin-bottom:17px}
+.notebook .panelhead button{font-size:.97rem;min-height:40px}
+#studyNumber,#stateTag,#checkTag{font-size:1rem;font-weight:900;color:#47678a}
+#shuffleGuide{background:#eaf4ff;color:#2569c3;width:41px}
+#flipCard{display:flex;width:100%;flex-direction:column;justify-content:center;min-height:328px;padding:14px 28px 22px;gap:9px;border:2px solid #99d1f4;background:linear-gradient(#ceefff,#f3faff);color:var(--ink);box-shadow:0 4px #cae7fb,0 8px white,0 10px #cfe7fa;border-radius:20px}
+#flipCard:hover{border-color:#65b7ec}
+#flipCard>svg{width:min(100%,315px);max-height:145px;border-radius:38%;mask-image:linear-gradient(90deg,transparent,#000 20% 80%,transparent)}
+#studyName{font:600 2.12rem/1.12 var(--display)}
+#memoryPrompt{font-size:1.18rem;font-weight:800}
+#turnCard{font-size:.95rem;color:#245ca1;margin-top:6px;padding:5px 16px;background:white;border-radius:20px;border:1px solid #c3e1f5}
+#flipCard.back{background:#fffae9;border-color:#f2d08b;box-shadow:0 4px #f9e3a7,0 8px white,0 10px #f8e4b4}
+#flipCard.back>svg{max-height:75px}
+#flipCard.back #studyName{font-size:1.6rem;color:#895219}
+#flipCard.back #memoryPrompt{font-size:1.16rem;line-height:1.5}
+#studyQuestion{font-size:1.48rem;line-height:1.22;margin:9px 0 17px}
+#studyQuestion:focus,#cityState:focus{outline:none}
+.studyControls{display:flex;gap:12px;margin-top:26px}
+.studyControls button{margin:0;min-height:48px}
+.studyControls .gold{flex:1}
+#decks,.answerGrid{display:grid;gap:12px}
+#decks button{padding:14px 10px;line-height:1.2;text-align:left;justify-content:flex-start;gap:12px;min-height:75px;border:2px solid var(--edge);box-shadow:0 3px #e4eef7}
+#decks button[aria-pressed=true]{background:#eaf5ff;border-color:#83befb;box-shadow:0 3px #cce5ff}
+#decks button:disabled{opacity:.68}
+#decks button .icon{margin:0 12px;color:#346dc1}
+.learningNote:not(:empty){padding:13px 15px;line-height:1.4;margin-top:16px;border-radius:14px;font-weight:780}
+#jumpList{display:grid;gap:4px}
+#jumpList button{justify-content:space-between;gap:22px;text-align:left;padding:10px 6px;border-bottom:1px solid var(--edge)}
+#jumpList button span{color:#1b5ba4;min-width:110px}
+#jumpList button small{font-weight:700;font-size:.95rem;text-align:right}
+.capitalBar,.modes,#cityHead{display:flex;align-items:center}
+.capitalBar{justify-content:space-between;gap:6px;margin-bottom:17px}
+.modes{padding:4px;background:#dcecf9;border-radius:16px}
+.capitalBar button{padding:8px 19px;min-height:40px}
+.modes button[aria-pressed=true]{background:white;color:#1d5cb5;box-shadow:0 2px 4px #3765a41f}
+#cityList{color:#245fb0;padding-inline:10px}
+.cityLayout{display:grid;grid-template-columns:minmax(0,1fr) 327px;gap:22px;align-items:stretch}
+#cityAtlas{width:100%}
+#cityLand{filter:drop-shadow(0 4px 0 #5d9c8e)}
+#cityLand path{stroke:white;stroke-width:2.6;stroke-linejoin:round;fill:#9cdb99}
+#cityLand .known{fill:#4e9edd}
+#cityLand .current{fill:#ffcc42;stroke:#da771a;stroke-width:3}
+.browsing #cityLand path{cursor:pointer}
+.browsing #cityLand path:hover,.browsing #cityLand path:focus-visible{fill:#ffdc81;outline:none;stroke:#d47318}
+#cityHead{gap:14px}
+#cityState{font-size:1.75rem;letter-spacing:-.3px}
+#stateTag{font-size:.92rem}
+#miniShape{width:59px;height:54px;overflow:visible;fill:#f7b323;stroke:#bc6517;stroke-width:1;flex:none}
+#cityQuestion{margin:17px 0 13px;font-size:1.16rem;font-weight:900}
+.cityPanel .answer{padding:8px 12px;min-height:50px}
+.answerGrid .answer:nth-child(4):enabled b{background:#dff6ed;color:#147654}
+.cityPanel .gold{width:100%;min-height:45px;margin-top:18px}
+.cityName{color:#1967c1;font-size:2rem}
+.cityPanel p{font-size:1.05rem}
+@media(max-width:1210px){.nav .activities a{font-size:.92rem;gap:4px;padding:10px 7px}.activities .icon{display:none}.nav .logo{font-size:1.65rem}.nav nav[aria-label=Tools] button{font-size:.92rem}}
+@media(max-width:1000px){.cityLayout{grid-template-columns:minmax(0,1fr) 284px;gap:14px}.cityPanel,.notebook{padding:15px}}
+@media(max-width:850px){
+.cityLayout{grid-template-columns:1fr}
+#cityAnswers:has(.answer){grid-template-columns:repeat(2,minmax(0,1fr))}
+#decks{grid-template-columns:1fr 1fr}
+}
+@media(max-width:650px){
+.nav .activities{gap:0;justify-content:space-between}
+.nav .activities a{font-size:clamp(.77rem,3.29vw,.94rem);padding:9px 3px;flex:0 0 auto;letter-spacing:-.15px}
+.nav .logo{font-size:1.35rem}
+.nav nav[aria-label=Tools] button{padding:6px;font-size:.84rem}
+.capitalBar{margin-bottom:11px}.capitalBar button{font-size:.9rem;min-height:35px;padding:6px 10px}#cityList{padding:4px;gap:4px}
+#cityList .icon{width:18px}
+.cityLayout{gap:11px}.cityPanel{padding:13px}
+.cityPanel .answer{min-height:46px;line-height:1.16;padding:7px;gap:7px;font-size:.96rem}
+.cityPanel .answer b{min-width:25px;height:27px;border-radius:8px}
+#cityAnswers{gap:9px}#cityState{font-size:1.43rem}
+#miniShape{width:47px;height:41px}
+#cityQuestion{font-size:1.05rem;margin:10px 0}
+#flipCard{padding:12px 15px 16px;min-height:272px}
+#flipCard>svg{max-height:117px}#studyName{font-size:1.7rem}
+#memoryPrompt,#flipCard.back #memoryPrompt{font-size:1.06rem}
+.notebook{padding:13px 11px 17px}
+.notebook .panelhead button{padding:6px 10px;font-size:.9rem}
+#studyNumber{font-size:.9rem}
+.studyControls{gap:7px}.studyControls button{font-size:.92rem;padding:7px 10px;min-height:43px}
+#decks button{padding:9px 6px;font-size:.92rem;gap:7px}
+#decks button svg:first-child{width:31px}
+#decks button .icon{margin:0}
+#studyQuestion{font-size:1.28rem}
+#jumpList button{gap:8px}#jumpList button small{font-size:.88rem}
+.learningNote:not(:empty){font-size:.95rem;padding:10px}
+}
+@media(max-width:365px){
+.nav .activities a{font-size:.72rem;padding-inline:2px}
+.nav .logo{font-size:1.15rem}
+#cityList .icon,.cityPanel .answer b,#studyLink .icon{display:none}
+#decks{grid-template-columns:1fr}.capitalBar button{padding:6px}
+.studyControls button{font-size:.84rem;padding:6px}
+}
