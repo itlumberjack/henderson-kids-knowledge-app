@@ -407,6 +407,109 @@ details p{margin:8px 0 0}
 #decks{grid-template-columns:1fr}.capitalBar button{padding:6px}
 .studyControls button{font-size:.84rem;padding:6px}
 }
+#gameLink{display:flex;align-items:center;gap:7px;padding:10px 12px;text-decoration:none;font-weight:900;background:#edeaff;color:#5742aa;border-radius:13px}
+#gameLink .icon{color:inherit}
+#gameLink:hover,#gameLink[aria-current=page]{background:#664fc2;color:white}
+.nav .activities a{padding-inline:8px}
+.nav nav[aria-label=Tools] button{padding-inline:7px}
+@media(min-width:1001px){.nav #how span{display:none}.nav .activities a{gap:5px}.nav .logo{font-size:1.7rem}.nav .logo svg{width:43px;margin-right:4px}}
+@media(min-width:1001px) and (max-width:1250px){.nav .activities .icon,#journal .icon,#studyLink .icon{display:none}.nav .activities a{padding-inline:6px;font-size:.92rem}.nav #gameLink{padding:8px;font-size:.94rem}.nav .logo{font-size:1.45rem}}
+@media(max-width:650px){
+.nav .activities{display:grid;grid-template-columns:1fr 1fr 1fr}
+.nav .activities a{font-size:.92rem;padding:7px 1px;width:100%;max-width:none}
+.nav #gameLink{font-size:.88rem;padding:6px 8px;gap:4px}
+.nav #journal svg,.nav #studyLink svg{display:none}
+.nav nav[aria-label=Tools] button{padding-inline:4px}
+.nav .logo{font-size:1.18rem}
+.nav .logo svg{width:31px;margin-right:3px}
+}
+@media(max-width:400px){.nav #gameLink svg{display:none}.nav #journal,.nav #studyLink{font-size:.8rem}.nav nav[aria-label=Tools]{gap:2px}}
+@media(max-width:360px){.nav .logo svg{display:none}.nav .logo{font-size:1rem}.nav #gameLink{padding:6px}.nav .activities a{font-size:.86rem}}
+.panorama{width:100%;display:block}
+.leaderText,#raceCard{padding:24px 30px 28px}
+.eyebrow{font-size:1rem;color:#235eae;font-weight:950}
+#leaderName{font-size:2rem;margin-top:9px}
+#leaderClue{color:var(--ink);font-weight:850;margin-top:12px}
+#leaderFact{font-size:1.06rem;margin-top:12px}
+.raceActions,.raceBar{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.raceActions{margin-top:20px}
+.raceActions .gold{flex:1;margin:0}
+.leaderBrowse{padding:18px}
+#leaderFind{border-radius:12px;border:2px solid var(--edge);padding:9px 12px;font:inherit;color:inherit;width:100%;margin:12px 0}
+#leaderList{position:relative;height:354px;overflow-y:auto;overscroll-behavior:contain}
+#leaderList button{width:100%;text-align:left;justify-content:flex-start;line-height:1.25;gap:12px;padding:9px 6px}
+#leaderList button[aria-current=true]{background:#e4f3ff;color:#165cba}
+#leaderList button:focus-visible{outline-offset:-3px}
+#leaderList strong{background:#eef3fa;border:2px solid white;min-width:37px;height:37px;border-radius:50%;display:grid;place-items:center}
+#leaderList [aria-current=true] strong{color:white;background:#2672d3}
+#leaderList small{display:block;color:#4c6683;font-size:.89rem}
+#numbering{width:100%;margin-top:12px}
+.course{padding:5px}
+.course .panorama{border-radius:17px 17px 0 0}
+#track{background:#495e7b;position:relative;border-block:5px solid #7389a6;border-radius:0 0 16px 16px}
+#track:after{content:"";position:absolute;top:0;bottom:0;right:5%;width:20px;background:repeating-conic-gradient(#fff 0 25%,#15243d 0 50%) 0 0 / 20px 20px}
+.lane{height:49px;position:relative;margin-inline:5.5%}
+#blueLane{border-top:3px dashed #dce4eb}
+.lane svg{position:absolute;z-index:1;width:clamp(47px,8%,84px);bottom:5px;transform:translateX(-50%);color:#ff574a;transition:left .7s ease}
+#carBlue{color:#57baff}
+#lobby .raceBar{margin:24px 0 16px}
+.raceBar .modes button{padding:9px 19px}
+#raceMenu{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#raceMenu button{display:flex;flex-direction:column;justify-content:start;min-height:220px;gap:9px;padding:17px 12px;border-top:6px solid #4788e1}
+#raceMenu button:nth-child(2){border-top-color:#30ad87}
+#raceMenu button:nth-child(3){border-top-color:#8361d3}
+#raceMenu button:nth-child(4){border-top-color:#f7ad34}
+#raceMenu svg{width:91px;height:69px}
+#raceMenu .icon{color:#167b62;fill:#b7ead3;stroke-width:1.4}
+#raceMenu strong{font:600 1.42rem/1.1 var(--display)}
+#raceMenu span{color:#506886;font-size:1rem;line-height:1.24;font-weight:730}
+#raceMenu small{margin-top:auto;background:#e6f2ff;color:#1458a9;border-radius:10px;padding:7px 12px;font-size:.96rem}
+#raceRules{text-align:center;margin-top:20px;font-size:1rem}
+#raceCard{margin-top:20px}
+#raceQuestion{font-size:1.5rem;line-height:1.26;margin:10px 0 17px}
+#raceQuestion:focus,#leaderName:focus{outline:none}
+#raceAnswers{grid-template-columns:repeat(3,minmax(0,1fr))}
+#raceAnswers .answer{font-size:1.02rem;padding:12px;gap:10px}
+#raceAnswers svg{width:45px;height:38px;fill:#3981d4;flex-shrink:0}
+#raceAnswers svg+b{display:none}
+#garage{font-size:.95rem;min-height:36px;padding:6px 12px}
+#raceNote{font-size:1.06rem}
+#raceButtons{justify-content:flex-end}
+#raceButtons .gold{max-width:300px}
+#civics:has(#gameRoom:not([hidden])) #instruction{white-space:pre-wrap}
+@media(max-width:850px){
+#presidentRoom{grid-template-columns:1fr}
+#leaderList{height:222px}
+#raceMenu{grid-template-columns:1fr 1fr}
+#raceMenu button{min-height:155px}
+#raceAnswers{grid-template-columns:1fr}
+#raceAnswers svg{height:28px}
+#raceAnswers .answer{min-height:46px;padding:8px 12px}
+}
+@media(max-width:650px){
+.leaderText,.leaderBrowse,#raceCard{padding:15px}
+#leaderName{font-size:1.6rem}
+#leaderClue,#leaderFact,#raceNote{font-size:1rem}
+.raceActions{gap:7px}
+.raceActions button{min-height:45px;font-size:.9rem;padding:6px 9px;line-height:1.2}
+#raceMenu{gap:10px}
+#raceMenu button{gap:6px;padding:9px 6px}
+#raceMenu svg{height:46px;width:60px}
+#raceMenu strong{font-size:1.15rem}
+#raceMenu span,#raceMenu small{font-size:.89rem}
+#raceMenu small{padding:5px 8px}
+#lobby .raceBar{margin:14px 0 12px}
+.raceBar h2,#raceQuestion{font-size:1.22rem}
+.raceBar .modes button{font-size:.9rem;padding:7px 10px}
+.lane{height:32px;margin-inline:9%}
+#track:after{right:7%;width:14px;background-size:14px 14px}
+.lane svg{bottom:3px}
+#raceCard{margin-top:13px}
+.course .panorama{width:144%;margin-left:-22%}
+#raceRules{font-size:.94rem}
+.eyebrow{font-size:.94rem}
+#garage{font-size:.88rem;padding:6px 9px}
+}
 
 </style>
 </head>
@@ -432,11 +535,12 @@ details p{margin:8px 0 0}
 <nav class="activities" aria-label="Activities">
 <a href="#map"><svg class="icon"><use href="#mapIcon"/></svg>State map</a>
 <a href="#capitals"><svg class="icon" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Capitals</a>
+<a href="#presidents"><svg class="icon" viewBox="0 0 24 24"><path d="M5 21V3m0 2c5-5 9 4 15-1v10c-6 5-10-4-15 1"/></svg>Presidents</a>
 <a href="#constitution"><svg class="icon"><use href="#paperIcon"/></svg>Constitution</a>
 <a href="#branches"><svg class="icon" viewBox="0 0 24 24"><path d="M12 6v5M4 15v-4h16v4M12 11v4"/><circle cx="12" cy="4" r="2.5"/><circle cx="4" cy="18" r="2.5"/><circle cx="12" cy="18" r="2.5"/><circle cx="20" cy="18" r="2.5"/></svg>Branches</a>
 <a href="#bill-to-law"><svg class="icon"><use href="#lawIcon"/></svg>Bill to law</a>
 </nav>
-<nav aria-label="Tools"><button id="journal"><svg class="icon"><use href="#book"/></svg>History journal</button>
+<nav aria-label="Tools"><a id="gameLink" href="#games"><svg class="icon" viewBox="0 0 24 24"><path d="M4 6Q6 3 12 6Q18 3 20 6L23 17Q22 22 16 16H8Q2 22 1 17Z"/><path d="M6 11h4M8 9v4m7-1h.1M18 10h.1"/></svg>Games</a><button id="journal"><svg class="icon"><use href="#book"/></svg>History journal</button>
 <button id="studyLink" hidden><svg class="icon"><use href="#book"/></svg>Study guide</button><button id="how" aria-label="How to play"><svg class="icon"><use href="#help"/></svg><span>How to play</span></button></nav>
 </div></header>
 <main class="wrap" id="mapGame">
@@ -767,6 +871,102 @@ details p{margin:8px 0 0}
       <button id="cityAction" class="gold">Get a hint</button>
     </article>
   </div>
+</section>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="pine"><path stroke="#774a2b" stroke-width="6" d="M0 0v-29"/><path fill="#248362" d="M0-76l-16 33h7l-15 31h48L9-43h7Z"/><path fill="#43b275" d="M0-76l-16 33h7l-15 31L0-19Z"/></g>
+  <g id="houseWindow" fill="#427099" stroke="#c3d9ed" stroke-width="2"><rect width="11" height="19"/><path d="M0 8h11M5 0v19" stroke-width="1"/></g>
+  <g id="houseSide">
+    <path d="M0 0h100v70H0Z" fill="#fffdf5" stroke="#8eb5d4" stroke-width="2"/>
+    <path d="M0 2h100M0 36h100M0 68h100" stroke="#cedfec" stroke-width="5"/>
+    <use href="#houseWindow" x="9" y="10"/><use href="#houseWindow" x="32" y="10"/><use href="#houseWindow" x="55" y="10"/><use href="#houseWindow" x="78" y="10"/>
+    <use href="#houseWindow" x="9" y="43"/><use href="#houseWindow" x="32" y="43"/><use href="#houseWindow" x="55" y="43"/><use href="#houseWindow" x="78" y="43"/>
+  </g>
+  <g id="executiveHome">
+    <path d="M0-92v-59" stroke="#496d96" stroke-width="3"/><circle cy="-153" r="3" fill="#ffbe29"/>
+    <path d="M1-148q13-5 25 0t24-1v27q-12 6-24 1t-25 0Z" fill="#fff"/>
+    <path d="M1-147q13-5 25 0t24-1M1-139q13-5 25 0t24-1M1-131q13-5 25 0t24-1M1-123q13-5 25 0t24-1" fill="none" stroke="#e74944" stroke-width="4"/>
+    <path fill="#285296" d="M1-149q10-4 22-1v16q-12-3-22 1Z"/><path d="M4-145h16m-16 6h16" stroke="white" stroke-width="2" stroke-dasharray="2 3"/>
+    <path d="M-149-68l20-19h258l21 19" fill="#57749b"/><path stroke="#fff8eb" stroke-width="9" d="M-112-82v-16m224 0v16"/>
+    <use href="#houseSide" x="-149" y="-70"/><use href="#houseSide" x="49" y="-70"/>
+    <path fill="#cddeee" d="M-52 0v-74H52V0"/><path fill="#26496a" d="M-13 0v-29a13 13 0 0 1 26 0V0"/>
+    <path d="M-47-60v59m21 0v-59m52 0v59m21 0v-59" stroke="#fffdf5" stroke-width="11"/>
+    <path d="M-60-62v-10l60-31 60 31v10Z" fill="#fffdf4" stroke="#8eb5d4" stroke-width="2"/><path d="M-40-73L0-93 40-73Z" fill="#cedfed"/>
+    <circle cy="-80" r="6" fill="#fff"/>
+    <path d="M-60-4H60l9 12H-69Z" fill="#f8fcff" stroke="#b2c7da" stroke-width="2"/>
+  </g>
+  <symbol id="rallyView" viewBox="0 0 1080 190">
+    <defs><linearGradient id="skyTrip" x2="0" y2="1"><stop stop-color="#82d4ff"/><stop offset="1" stop-color="#e2f8ff"/></linearGradient></defs>
+    <rect width="1080" height="190" fill="url(#skyTrip)"/>
+    <circle cx="245" cy="74" r="50" fill="#fff8bd" opacity=".45"/><circle cx="245" cy="74" r="39" fill="#ffdb56"/>
+    <use href="#cloud" transform="translate(65 55) scale(.75)"/><use href="#cloud" transform="translate(340 70) scale(.58)"/><use href="#cloud" x="837" y="57"/>
+    <use href="#gull" transform="translate(696 40) scale(.75)"/><use href="#gull" transform="translate(727 31) scale(.53)"/>
+    <path fill="#69add4" d="M0 117 77 63 110 96 164 38 283 151 355 90 467 164 762 161 885 83 920 108 982 40 1080 118v72H0Z"/>
+    <path fill="#effaff" d="m126 79 38-41 44 42-26-10-10 10-15-13ZM948 77l34-37 48 38-28-7-11 9-14-15Z"/>
+    <path fill="#50ae85" d="M0 97Q180 173 299 119T564 148Q724 70 850 126T1080 90v100H0Z"/>
+    <path fill="#82cd71" d="M0 181Q240 114 450 154T902 143L1080 168v22H0Z"/>
+    <use href="#executiveHome" transform="translate(540 164) scale(.98)"/>
+    <g><use href="#pine" x="27" y="160"/><use href="#pine" x="96" y="185"/><use href="#pine" x="301" y="169"/><use href="#pine" x="364" y="178"/><use href="#pine" x="715" y="176"/><use href="#pine" x="760" y="159"/><use href="#pine" x="968" y="161"/><use href="#pine" x="1052" y="182"/></g>
+    <path fill="#b0e070" d="M0 152Q181 183 321 171T727 169Q868 183 1080 152V190H0Z"/>
+    <path fill="#fff1c5" d="M480 171h120l35 19H445Z"/>
+  </symbol>
+  <symbol id="roadster" viewBox="0 0 102 52">
+    <g stroke="#183859" stroke-width="3" stroke-linejoin="round">
+      <path d="M6 38V19h21l9-13h26l14 14 17 3 5 15Z" fill="currentColor"/>
+      <path d="M35 20l6-10h17l11 10Z" fill="#bcefff"/><path d="M50 9v11"/>
+      <path d="M5 22h12m69 7h9" stroke="#fff6b5" stroke-width="5"/>
+      <path d="M2 37h97" stroke-width="5"/><g fill="#304867"><circle cx="23" cy="39" r="10"/><circle cx="78" cy="39" r="10"/></g>
+      <path d="M3 20v-9h15" stroke-width="5"/>
+    </g>
+    <g fill="white"><circle cx="23" cy="39" r="4"/><circle cx="78" cy="39" r="4"/><path d="M43 24h15l-4 9H39Z"/></g>
+  </symbol>
+</defs></svg>
+<section id="presidentRoom" class="layout" hidden>
+  <article class="sheet leaderCard">
+    <svg class="panorama" viewBox="245 0 590 190" aria-hidden="true"><use href="#rallyView" width="1080" height="190"/></svg>
+    <div class="leaderText">
+      <div class="eyebrow" id="leaderTerm"></div>
+      <h2 id="leaderName" tabindex="-1"></h2>
+      <p id="leaderClue"></p>
+      <p id="leaderFact"></p>
+      <div class="raceActions">
+        <button class="secondary" id="earlier">Previous</button>
+        <button class="gold" id="cupStart">Play Presidents Cup</button>
+        <button class="secondary" id="later">Next</button>
+      </div>
+    </div>
+  </article>
+  <aside class="sheet leaderBrowse">
+    <h2>Timeline</h2>
+    <input type="search" id="leaderFind" aria-label="Find a president by name or number" placeholder="Find a name or number">
+    <div id="leaderList"></div>
+    <button class="secondary" id="numbering">Why 47 numbers?</button>
+  </aside>
+</section>
+<section id="gameRoom" hidden>
+  <div class="sheet course">
+    <svg class="panorama" viewBox="0 0 1080 190" aria-hidden="true"><use href="#rallyView" width="1080" height="190"/></svg>
+    <div id="track" aria-hidden="true">
+      <div class="lane"><svg viewBox="0 0 102 52" id="carRed"><use href="#roadster"/></svg></div>
+      <div id="blueLane" class="lane"><svg viewBox="0 0 102 52" id="carBlue"><use href="#roadster"/></svg></div>
+    </div>
+  </div>
+  <div id="lobby">
+    <div class="raceBar"><h2>Choose a race</h2>
+      <div class="modes"><button id="solo">Solo</button><button id="pair">2 players</button></div>
+    </div>
+    <div id="raceMenu"></div>
+    <p id="raceRules"></p>
+  </div>
+  <article id="raceCard" class="sheet" hidden>
+    <div class="raceBar"><div class="eyebrow" id="raceTurn"></div><button class="secondary" id="garage">Game Room</button></div>
+    <h2 id="raceQuestion" tabindex="-1"></h2>
+    <div id="raceAnswers" class="answerGrid"></div>
+    <div class="learningNote" id="raceNote" role="status"></div>
+    <div id="raceButtons" class="raceActions">
+      <button id="rematch" class="secondary">New race</button>
+      <button id="drive" class="gold">Next turn</button>
+    </div>
+  </article>
 </section>
 
   <div class="references"></div>
@@ -2017,6 +2217,10 @@ byId("startAgain").onclick=()=>{
   };
 };
 const activityInfo={
+  presidents:["U.S. Presidents","Meet the leaders in order or look up a name.","presidentRoom",
+    ()=>modal("Meet the presidents","<p>Pick a name or number, or use Next to explore in order. Read each clue and try to remember the name. Play Presidents Cup for six challenges.</p><p>Choose Games for a two-player race.</p>")],
+  games:["Game Room","","gameRoom",
+    ()=>modal("How to race","<p>Choose Solo or 2 players and pick a race. Answer six questions. A first try earns two points. A retry earns one. Each point moves your car forward.</p><p>In Solo, earn all 12 points to collect a trophy. In 2 players, take turns on one device. Red goes first. Each player gets three turns. The higher score wins.</p><p>After the race you can practice missed questions. Leaving the race ends the round. Solo best scores stay in this browser.</p>")],
   map:["U.S. Map Challenge","",null,mapHelp],
   constitution:["The U.S. Constitution","Pick an answer and find out why it matters.","lesson",
     ()=>modal("How to play","<p>Choose a chapter and answer five questions. If you miss one, use the explanation to try again. The study guide has interactive cards and practice questions.</p><p>Correct answers are saved in this browser. Practice a completed chapter as often as you like.</p>")],
@@ -2032,11 +2236,13 @@ function route(){
   if(dialog.open)dialog.close();
   cancelLetter();
   const key=location.hash.slice(1);
-  activity=Object.hasOwn(activityInfo,key)?key:"map";
+  activity=key==="presidents-cup"?"games":Object.hasOwn(activityInfo,key)?key:"map";
   const [title,instruction,panel,help]=activityInfo[activity];
   byId("mapGame").hidden=byId("journal").hidden=activity!=="map";
   byId("civics").hidden=activity==="map";
   byId("studyLink").hidden=activity!=="constitution";
+  byId("gameLink").setAttribute("aria-current",activity==="games"?"page":"false");
+  byId("startAgain").hidden=["games","presidents"].includes(activity);
   const navKey=activity==="study"?"constitution":activity;
   document.querySelectorAll(".activities a").forEach(a=>a.setAttribute("aria-current",a.hash==="#"+navKey?"page":"false"));
   document.title="State Quest • "+title;
@@ -2047,6 +2253,12 @@ function route(){
     textAt("instruction",instruction);
     let sources=links.slice(0,3);
     switch(activity){
+      case "presidents":sources=presidentLinks;showLeader(leaderIndex);break;
+      case "games":
+        sources=rallyLinks;
+        if(key==="presidents-cup"){players=1;lobby();startRace(0,presidents[leaderIndex])}
+        else lobby();
+        break;
       case "branches":
         sources=[["Branches of government","https://www.usa.gov/branches-of-government"],links[0]];
         refreshMail(); break;
@@ -2562,6 +2774,297 @@ byId("cityLand").onclick=e=>{
 byId("cityLand").onkeydown=e=>{
   if(["Enter"," "].includes(e.key)){e.preventDefault();byId("cityLand").onclick(e)}
 };
+// Start years are in order of presidency. One year can have several presidents.
+const roll=[
+  [1789,"George Washington","Led the Continental Army before becoming the first U.S. president.","He stepped down after two terms. More than a century passed before a president won a third term."],
+  [1797,"John Adams","Was the first president to live in the White House.","He moved in while workers were still building it. His son later lived there as president too."],
+  [1801,"Thomas Jefferson","Bought the Louisiana Territory from France in 1803.","The purchase roughly doubled the size of the United States. Many Native nations already lived on that land."],
+  [1809,"James Madison","Helped write the Constitution and led the country during the War of 1812.","He took detailed notes at the Constitutional Convention. Those notes help us understand what the delegates debated."],
+  [1817,"James Monroe","Warned European countries against starting new colonies in the Americas in 1823.","This message became known as the Monroe Doctrine. A doctrine is a guiding idea for how a country acts."],
+  [1825,"John Quincy Adams","Was the first son of a U.S. president to become president.","No candidate won enough electoral votes in 1824, so the House of Representatives chose him. His father was John Adams."],
+  [1829,"Andrew Jackson","Signed the Indian Removal Act in 1830.","The U.S. government forced many Native peoples from their homes in the Southeast. Thousands died on the journeys west."],
+  [1837,"Martin Van Buren","Was the first president born after the United States declared independence.","He was born in New York in 1782. All seven earlier presidents were born before the Declaration of Independence."],
+  [1841,"William Henry Harrison","Served just 31 days, the shortest presidency.","He was the first president to die in office. The country had to decide exactly how the vice president would take over."],
+  [1841,"John Tyler","Was the first vice president to become president when a president died.","He took the presidential oath and used the full powers of the office. Later vice presidents followed his example."],
+  [1845,"James K. Polk","Was president during the Mexican-American War.","The treaty ending the war in 1848 transferred a huge area to the United States, including what is now California."],
+  [1849,"Zachary Taylor","Took office in 1849 as thousands headed west for the California Gold Rush.","Gold seekers arrived by land and sea. California grew quickly and became a state shortly after his death."],
+  [1850,"Millard Fillmore","Signed the laws known as the Compromise of 1850.","California joined as a free state. Another law forced officials to help capture people who had escaped slavery."],
+  [1853,"Franklin Pierce","Was president during the Gadsden Purchase.","The U.S. bought land from Mexico for a possible railroad route. Find that land in southern Arizona and New Mexico today."],
+  [1857,"James Buchanan","Was in office when South Carolina voted to leave the Union in 1860.","Six more Southern states voted to leave before his term ended. The Civil War began the following spring."],
+  [1861,"Abraham Lincoln","Issued the Emancipation Proclamation during the Civil War.","It declared enslaved people in areas still in rebellion free. The 13th Amendment later abolished slavery nationwide, with an exception for criminal punishment."],
+  [1865,"Andrew Johnson","Was the first president impeached by the House of Representatives.","Impeachment brings formal charges. The Senate held a trial and fell one vote short of convicting him, so he stayed in office."],
+  [1869,"Ulysses S. Grant","Led Union armies in the Civil War and later signed the law creating the Department of Justice.","His administration used federal law to fight the Ku Klux Klan’s violent attacks on Black Americans."],
+  [1877,"Rutherford B. Hayes","Hosted the first White House Easter Egg Roll in 1878.","Children rolled eggs on the South Lawn. The tradition of opening the grounds to families continues today."],
+  [1881,"James A. Garfield","Was a teacher and a Union general before becoming president in 1881.","He was shot by a man who wanted a government job and died later that year. People pushed for fairer hiring rules."],
+  [1881,"Chester A. Arthur","Signed the Pendleton Act in 1883 to change how federal workers got jobs.","Some jobs now required exams. A person could qualify by showing skills instead of helping a politician win."],
+  [1885,"Grover Cleveland","Dedicated the Statue of Liberty in New York Harbor in 1886.","France gave the statue to the United States. Its parts arrived by ship and workers put them together on an island."],
+  [1889,"Benjamin Harrison","Served between two presidencies of Grover Cleveland.","Six states joined the Union during his term, including both Dakotas. His grandfather was President William Henry Harrison."],
+  [1893,"Grover Cleveland","Was the first person to return to the presidency after losing a bid for reelection.","He served as number 22 and number 24. Benjamin Harrison held office for the four years in between."],
+  [1897,"William McKinley","Was president during the Spanish-American War in 1898.","After the war, Spain gave up control of Puerto Rico, Guam and the Philippines to the United States."],
+  [1901,"Theodore Roosevelt","Was the youngest person to take office as president, at age 42.","He protected forests and wildlife. He also used a law called the Antiquities Act to create national monuments."],
+  [1909,"William Howard Taft","Later became chief justice of the United States.","He led the executive branch as president and later led the Supreme Court in the judicial branch."],
+  [1913,"Woodrow Wilson","Asked Congress to declare war on Germany in 1917.","Congress voted to enter World War I. The Constitution gives Congress the power to declare war."],
+  [1921,"Warren G. Harding","Signed a 1921 law requiring a yearly presidential budget proposal.","The President proposes how to spend federal money. Congress decides what spending to approve."],
+  [1923,"Calvin Coolidge","Took the presidential oath from his father in Vermont in 1923.","His father was a notary who could give oaths. They held the ceremony at home after learning President Harding had died."],
+  [1929,"Herbert Hoover","Was in office when the stock market crashed in 1929.","The Great Depression began that year. Millions of people lost jobs and families struggled to afford food."],
+  [1933,"Franklin D. Roosevelt","Won four presidential elections and launched the New Deal.","New Deal programs put people to work during the Great Depression. The 22nd Amendment later limited presidents to two election wins."],
+  [1945,"Harry S. Truman","Ordered equal treatment in the U.S. armed forces in 1948.","His executive order helped end racial segregation in the military. An executive order directs how the executive branch does its work."],
+  [1953,"Dwight D. Eisenhower","Signed the 1956 law that funded the Interstate Highway System.","The highways connect states and cities. Look for red, white and blue interstate signs on your next road trip."],
+  [1961,"John F. Kennedy","Asked the nation in 1961 to land a person on the Moon before the decade ended.","Thousands worked on the goal. In 1969, Apollo 11 landed two astronauts on the Moon and brought them home safely."],
+  [1963,"Lyndon B. Johnson","Signed the Civil Rights Act of 1964 and the Voting Rights Act of 1965.","Civil rights activists pushed for these laws to fight discrimination in public places and barriers to voting."],
+  [1969,"Richard Nixon","Was the first U.S. president to resign.","He left office during the Watergate scandal in 1974. His vice president took the oath that same day."],
+  [1974,"Gerald Ford","Became president without being elected president or vice president.","Congress had approved his nomination to fill a vacancy as vice president. He became president when Richard Nixon resigned."],
+  [1977,"Jimmy Carter","Helped Egypt and Israel reach the Camp David Accords in 1978.","The leaders met at a presidential retreat in Maryland. Their agreements helped lead to a peace treaty the next year."],
+  [1981,"Ronald Reagan","Was a movie actor and governor of California before taking office in 1981.","As president he signed a treaty with the Soviet Union to eliminate a whole class of missiles."],
+  [1989,"George H. W. Bush","Signed the Americans with Disabilities Act in 1990.","The law protects people with disabilities from discrimination. Accessible entrances are one way buildings can welcome more people."],
+  [1993,"Bill Clinton","Signed the Family and Medical Leave Act in 1993.","The law lets eligible workers take unpaid time off for reasons like caring for a new baby, with their jobs protected."],
+  [2001,"George W. Bush","Was president during the September 11 attacks in 2001.","After the attacks, Congress passed and he signed a law creating the Department of Homeland Security. His father was president number 41."],
+  [2009,"Barack Obama","Became the first Black president of the United States.","Before his election in 2008, he represented Illinois in the U.S. Senate. He served two terms as president."],
+  [2017,"Donald Trump","Signed the law creating the U.S. Space Force in 2019.","The Space Force became the sixth branch of the armed forces. Military branches are different from the three branches of government."],
+  [2021,"Joe Biden","Signed a major infrastructure law in 2021.","Infrastructure means things we use together. The law provided funds for projects such as repairing bridges and improving internet access."],
+  [2025,"Donald Trump","Returned to office in 2025 as the 47th president.","He served as number 45 and number 47. Like Grover Cleveland, he served two terms with another president in between."]
+];
+const presidents=roll.map(([from,name,clue,fact],i)=>{
+  const end=roll[i+1]?.[0]??"present";
+  return {name,clue,fact,num:i+1,years:from===end?String(from):from+"–"+end};
+});
+const presidentLinks=[
+  ["Presidential history","https://millercenter.org/president"],
+  ["Library of Congress","https://guides.loc.gov/presidents-portraits/chronological"]
+];
+let leaderIndex=0;
+function showLeader(i){
+  if(!validIndex(i,presidents.length))return;
+  leaderIndex=i;
+  const p=presidents[i];
+  textAt("leaderName",p.name);
+  textAt("leaderTerm","President #"+p.num+"  ·  "+p.years);
+  textAt("leaderClue",p.clue);
+  textAt("leaderFact",p.fact);
+  byId("earlier").disabled=i===0;
+  byId("later").disabled=i===presidents.length-1;
+  meter(p.num,presidents.length,"entries");
+  filterLeaders();
+}
+function filterLeaders(){
+  const term=(byId("leaderFind").value||"").toLowerCase().trim().replace(/^#/,"");
+  const matches=presidents.filter(p=>p.name.toLowerCase().includes(term)||String(p.num)===term);
+  byId("leaderList").innerHTML=matches.map(p=>'<button data-number="'+p.num+'" aria-current="'+(leaderIndex===p.num-1)+'"><strong>'+p.num+'</strong><span>'+p.name+'<small>'+p.years+'</small></span></button>').join("")||"<p>Try another name or number.</p>";
+  const list=byId("leaderList"),active=list.querySelector('[aria-current="true"]');
+  if(active)list.scrollTop=active.offsetTop-list.clientHeight/2+active.clientHeight/2;
+}
+byId("leaderFind").oninput=filterLeaders;
+byId("leaderList").onclick=e=>{
+  const row=e.target.closest("[data-number]");
+  if(row){
+    byId("leaderFind").value="";
+    showLeader(Number(row.dataset.number)-1);
+    byId("leaderName").focus({preventScroll:true});
+    revealTop();
+  }
+};
+byId("earlier").onclick=()=>showLeader(leaderIndex-1);
+byId("later").onclick=()=>showLeader(leaderIndex+1);
+byId("numbering").onclick=()=>modal("Why 47 numbers?", "<p>45 people have served as U.S. president. Two of them left office and later came back, so each has two numbers.</p><p><b>Grover Cleveland</b> was #22 and #24. Benjamin Harrison was #23.</p><p><b>Donald Trump</b> was #45 and #47. Joe Biden was #46.</p><p>Two terms in a row count as just one presidency.</p>");
+// Each pair of turns uses the same kind of challenge so both players get a turn.
+const civicJobs=[
+  [0,"Your city wants to add swings to a city playground. Which level would you ask?","A city council can set aside money for its parks. You can share ideas at a council meeting."],
+  [0,"Your town wants to set a noise rule for its downtown. Which level votes on the town rule?","A town council can pass a local law, often called an ordinance."],
+  [0,"Who decides how to spend the county’s library budget?","Counties and cities are examples of local government. Their budgets help pay for community services."],
+  [1,"Who sets the rules for getting a driver’s license in Alabama?","Each state sets its own licensing rules. Local offices can help carry them out."],
+  [1,"A governor signs a bill for every county in her state. Which level made this law?","A governor leads a state’s executive branch. State lawmakers vote on bills for that state."],
+  [1,"Which level has a legislature in Montgomery that makes laws for all of Alabama?","Montgomery is the state capital. The Alabama Legislature meets there."],
+  [2,"Your family needs U.S. passports. Which level issues them?","The U.S. Department of State issues passports for international travel."],
+  [2,"Which level can declare war for the United States?","The Constitution gives that power to Congress, part of the federal government."],
+  [2,"Which level runs the National Park Service?","The National Park Service is a federal agency. State and city parks have their own managers."]
+];
+const parkStops={ME:"Acadia",SD:"Badlands",OR:"Crater Lake",FL:"Everglades",AZ:"Grand Canyon",CA:"Yosemite",UT:"Zion",TX:"Big Bend",OH:"Cuyahoga Valley",AK:"Denali",MT:"Glacier",WY:"Grand Teton",AR:"Hot Springs",KY:"Mammoth Cave",CO:"Mesa Verde",WA:"Mount Rainier",NM:"Carlsbad Caverns",HI:"Hawaiʻi Volcanoes"};
+const circuits=[
+  ["Presidents Cup","Clues, dates and who came first","scroll",["clue","office","first"]],
+  ["State Sprint","Map clues, capitals and national parks","mapIcon",["location","capital","park"]],
+  ["Civic Challenge","Levels of government, branches and rights","capitol",["level","branch","rights"]],
+  ["Road Trip Rally","A mix of all three races","ballot",null]
+];
+const rallyLinks=[presidentLinks[0],["National parks","https://www.nps.gov/aboutus/national-park-system.htm"],["State and local government","https://www.usa.gov/state-local-elections"],links[0]];
+function raceDeck(course,featured){
+  const pool=circuits[course][3]||circuits.slice(0,3).map(c=>shuffle(c[3])[0]);
+  const rounds=shuffle(pool).flatMap(kind=>[kind,kind]);
+  const leaders=shuffle(presidents.filter((p,i)=>i===0||!presidents.slice(0,i).some(prev=>prev.name===p.name)));
+  if(featured)leaders.splice(leaders.findIndex(p=>p.name===featured.name),1);
+  const states=shuffle(ids), parks=shuffle(Object.keys(parkStops)),jobs=shuffle(civicJobs);
+  const cards=shuffle(studyCards.slice(8,18)), letters=shuffle(routes.flatMap(r=>r.letters));
+  return rounds.map(kind=>{
+    if(["first","clue","office"].includes(kind)){
+      if(kind==="first"){
+        const trio=leaders.splice(0,3).sort((a,b)=>a.num-b.num);
+        return task("Who became president first?",trio.map(p=>p.name),trio.map(p=>p.name+" (#"+p.num+")").join(", ")+" is the order they first took office.");
+      }
+      let p;
+      if(kind==="clue"&&featured){
+        p=featured;
+        featured=null;
+      }else{
+        p=leaders.pop();
+        if([22,45].includes(p.num)&&Math.random()<.5)p=presidents[p.num===22?23:46];
+      }
+      const prompt=kind==="clue"?"Who fits this clue? "+p.clue:"Who was president #"+p.num+" ("+p.years+")?";
+      return task(prompt,[p.name,...shuffle(leaders).slice(0,2).map(l=>l.name)],p.name+" (#"+p.num+", "+p.years+"). "+(kind==="clue"?p.fact:p.clue));
+    }
+    if(kind==="level"){
+      const [answer,prompt,why]=jobs.pop();
+      return task(prompt,["Local","State","Federal"],why,answer);
+    }
+    if(kind==="branch"){
+      const [answer,prompt,,why]=letters.pop();
+      return task("Which branch? "+prompt,offices.map(o=>o[0]),why,answer);
+    }
+    if(kind==="rights"){
+      const card=cards.pop();
+      return task(card.question,card.choices,card.title+". "+card.note);
+    }
+    const id=kind==="park"?parks.pop():states.pop();
+    const name=shapes[id].name;
+    const options=[id,...shuffle(ids.filter(s=>s!==id)).slice(0,2)];
+    const prompt=kind==="park"?"Which state is home to "+parkStops[id]+" National Park?":kind==="capital"?"Which state has its capital in "+cities[id]+"?":raceClue(id);
+    const fact=kind==="park"?parkStops[id]+" National Park is in "+name+". "+raceClue(id):cities[id]+" is the capital of "+name+". "+stories[id].fact;
+    return {...task(prompt,options.map(s=>shapes[s].name),fact),states:options};
+  });
+}
+function raceClue(id){
+  if(id==="AK")return "Which state lies northwest of Canada and reaches the Arctic Ocean?";
+  if(id==="HI")return "Which state is a chain of islands in the Pacific Ocean?";
+  return stories[id].clue.replace("Zoom in on","Find");
+}
+function task(prompt,options,why,index=0){
+  const choices=shuffle(options);
+  return {prompt,choices,why,right:choices.indexOf(options[index])};
+}
+const raceKey="statequest-races-v1";
+function raceRecords(){
+  try{
+    const best=JSON.parse(localStorage.getItem(raceKey));
+    if(Array.isArray(best)&&best.length===circuits.length&&best.every(n=>validIndex(n,13)))return best;
+  }catch{}
+  return circuits.map(()=>0);
+}
+let players=1, race=null;
+const bestRuns=raceRecords();
+const carNames=["Red","Blue"];
+function showCars(scores){
+  byId("blueLane").hidden=players===1;
+  carNames.forEach((color,i)=>byId("car"+color).style.left=(100*scores[i]*players/12)+"%");
+}
+function lobby(){
+  race=null;
+  textAt("activityTitle","Game Room");
+  textAt("instruction","Pick a car race. Solve six challenges to move down the track.");
+  meter(bestRuns.filter(x=>x===12).length,4,"trophies");
+  byId("lobby").hidden=false;
+  byId("raceCard").hidden=true;
+  showCars([0,0]);
+  byId("solo").setAttribute("aria-pressed",players===1);
+  byId("pair").setAttribute("aria-pressed",players===2);
+  textAt("raceRules",(players===1?"Score 12 to earn a trophy.":"Take turns on one device. Each driver gets three turns. Most points wins.")+" Earn 2 points on your first try or 1 after a retry.");
+  byId("raceMenu").innerHTML=circuits.map(([name,detail,picture],i)=>
+    '<button data-circuit="'+i+'" class="sheet">'+(i===1?icon(picture):art(picture))+'<strong>'+name+'</strong><span>'+detail+'</span><small>'+(players===2?"Play together":bestRuns[i]===12?"★ Trophy won":bestRuns[i]?"Best score · "+bestRuns[i]+"/12":"Start race")+'</small></button>').join("");
+}
+function startRace(course,featured){
+  if(!validIndex(course,circuits.length))return;
+  race={course,deck:raceDeck(course,featured),turn:0,attempts:[],scores:[0,0],misses:[],review:false};
+  byId("lobby").hidden=true;
+  byId("raceCard").hidden=false;
+  textAt("activityTitle",circuits[course][0]);
+  drawRace();
+  focusRace();
+}
+function focusRace(){
+  byId("raceQuestion").focus({preventScroll:true});
+  revealTop();
+}
+function drawRace(){
+  const {turn,deck,attempts,scores,review,misses}=race;
+  const current=deck[turn], finished=turn===deck.length;
+  const driver=turn%players;
+  showCars(scores);
+  const score=players===1?"Score · "+scores[0]+" / 12":"Red · "+scores[0]+"     Blue · "+scores[1];
+  textAt("instruction",review?"Try the missed clues again. Your race score stays the same.":score);
+  meter(Math.min(turn+(current&&attempts.includes(current.right)?1:0),deck.length),deck.length,review?"reviewed":"turns");
+  byId("rematch").hidden=!finished;
+  byId("raceAnswers").hidden=finished;
+  byId("raceButtons").hidden=false;
+  byId("drive").hidden=false;
+  const turnLabel=review?"Practice":players===2?carNames[driver]+"’s turn":"Solo";
+  textAt("raceTurn",finished?"Finish line":turnLabel+" · "+(turn+1)+" of "+deck.length);
+  learningNote("race");
+  if(finished){
+    const winner=players===1?(scores[0]===12?"Perfect race! Trophy earned!":"Race complete!"):scores[0]===scores[1]?"It’s a tie!":carNames[scores[1]>scores[0]?1:0]+" wins!";
+    textAt("raceQuestion",review?"Practice complete!":winner);
+    learningNote("race",review?"You worked through every missed clue. "+score:score+". "+(misses.length?"Practice the tricky ones or start another race.":"Every answer was right on the first try!"),"good");
+    textAt("drive",!review&&misses.length?"Practice misses":"Choose a race");
+    return;
+  }
+  textAt("raceQuestion",current.prompt);
+  showChoices("race",current.choices,attempts,current.right);
+  if(current.states){
+    byId("raceAnswers").querySelectorAll("button").forEach((btn,i)=>{
+      const id=current.states.find(s=>shapes[s].name===current.choices[i]);
+      btn.insertAdjacentHTML("afterbegin",'<svg viewBox="'+shapes[id].box+'" aria-hidden="true"><path d="'+shapes[id].path+'"/></svg>');
+    });
+  }
+  if(attempts.includes(current.right)){
+    learningNote("race",(review?"Correct! ":attempts.length===1?"+2 points! ":"+1 point! ")+current.why,"good");
+    textAt("drive",turn+1===deck.length?"See results":!review&&players===2?"Pass to "+carNames[1-driver]:"Next challenge");
+  }else{
+    byId("raceButtons").hidden=true;
+    if(attempts.length)learningNote("race","Try another answer. "+(review?"": "You can still earn a point!"),"clue");
+  }
+}
+function racePick(i){
+  if(!race||!validIndex(i,3))return;
+  const {deck,turn,attempts,scores,misses,review}=race;
+  const current=deck[turn];
+  if(!current||attempts.includes(i)||attempts.includes(current.right))return;
+  attempts.push(i);
+  if(i===current.right&&!review){
+    scores[turn%players]+=attempts.length===1?2:1;
+    if(attempts.length>1)misses.push(current);
+    if(players===1&&turn===deck.length-1){
+      bestRuns[race.course]=Math.max(bestRuns[race.course],scores[0]);
+      try{localStorage.setItem(raceKey,JSON.stringify(bestRuns))}catch{}
+    }
+  }
+  drawRace();
+  if(i===current.right)byId("drive").focus({preventScroll:true});
+  else byId("raceAnswers").querySelector("button:enabled")?.focus({preventScroll:true});
+}
+byId("drive").onclick=()=>{
+  const {turn,deck,misses,review,attempts}=race;
+  if(turn===deck.length){
+    if(!review&&misses.length){
+      race.deck=misses.map(q=>({...task(q.prompt,q.choices,q.why,q.right),states:q.states}));
+      race.turn=0;
+      race.review=true;
+    }else {lobby();revealTop();return}
+  }else if(attempts.includes(deck[turn].right))race.turn++;
+  else return;
+  race.attempts=[];
+  drawRace();
+  focusRace();
+};
+chooseFrom("race",racePick);
+byId("garage").onclick=()=>{
+  if(race.turn===race.deck.length||race.review){lobby();revealTop();return}
+  modal("Leave this race?",'<p>This round will end. You keep your high scores.</p><button id="quitRace" class="gold">Leave race</button>');
+  byId("quitRace").onclick=()=>{dialog.close();lobby();revealTop()};
+};
+byId("rematch").onclick=()=>startRace(race.course);
+byId("solo").onclick=()=>{players=1;lobby()};
+byId("pair").onclick=()=>{players=2;lobby()};
+byId("raceMenu").onclick=e=>{
+  const btn=e.target.closest("[data-circuit]");
+  if(btn)startRace(Number(btn.dataset.circuit));
+};
+byId("cupStart").onclick=()=>{location.hash="presidents-cup"};
 
 route();
 

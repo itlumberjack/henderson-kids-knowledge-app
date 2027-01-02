@@ -1,0 +1,103 @@
+#gameLink{display:flex;align-items:center;gap:7px;padding:10px 12px;text-decoration:none;font-weight:900;background:#edeaff;color:#5742aa;border-radius:13px}
+#gameLink .icon{color:inherit}
+#gameLink:hover,#gameLink[aria-current=page]{background:#664fc2;color:white}
+.nav .activities a{padding-inline:8px}
+.nav nav[aria-label=Tools] button{padding-inline:7px}
+@media(min-width:1001px){.nav #how span{display:none}.nav .activities a{gap:5px}.nav .logo{font-size:1.7rem}.nav .logo svg{width:43px;margin-right:4px}}
+@media(min-width:1001px) and (max-width:1250px){.nav .activities .icon,#journal .icon,#studyLink .icon{display:none}.nav .activities a{padding-inline:6px;font-size:.92rem}.nav #gameLink{padding:8px;font-size:.94rem}.nav .logo{font-size:1.45rem}}
+@media(max-width:650px){
+.nav .activities{display:grid;grid-template-columns:1fr 1fr 1fr}
+.nav .activities a{font-size:.92rem;padding:7px 1px;width:100%;max-width:none}
+.nav #gameLink{font-size:.88rem;padding:6px 8px;gap:4px}
+.nav #journal svg,.nav #studyLink svg{display:none}
+.nav nav[aria-label=Tools] button{padding-inline:4px}
+.nav .logo{font-size:1.18rem}
+.nav .logo svg{width:31px;margin-right:3px}
+}
+@media(max-width:400px){.nav #gameLink svg{display:none}.nav #journal,.nav #studyLink{font-size:.8rem}.nav nav[aria-label=Tools]{gap:2px}}
+@media(max-width:360px){.nav .logo svg{display:none}.nav .logo{font-size:1rem}.nav #gameLink{padding:6px}.nav .activities a{font-size:.86rem}}
+.panorama{width:100%;display:block}
+.leaderText,#raceCard{padding:24px 30px 28px}
+.eyebrow{font-size:1rem;color:#235eae;font-weight:950}
+#leaderName{font-size:2rem;margin-top:9px}
+#leaderClue{color:var(--ink);font-weight:850;margin-top:12px}
+#leaderFact{font-size:1.06rem;margin-top:12px}
+.raceActions,.raceBar{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.raceActions{margin-top:20px}
+.raceActions .gold{flex:1;margin:0}
+.leaderBrowse{padding:18px}
+#leaderFind{border-radius:12px;border:2px solid var(--edge);padding:9px 12px;font:inherit;color:inherit;width:100%;margin:12px 0}
+#leaderList{position:relative;height:354px;overflow-y:auto;overscroll-behavior:contain}
+#leaderList button{width:100%;text-align:left;justify-content:flex-start;line-height:1.25;gap:12px;padding:9px 6px}
+#leaderList button[aria-current=true]{background:#e4f3ff;color:#165cba}
+#leaderList button:focus-visible{outline-offset:-3px}
+#leaderList strong{background:#eef3fa;border:2px solid white;min-width:37px;height:37px;border-radius:50%;display:grid;place-items:center}
+#leaderList [aria-current=true] strong{color:white;background:#2672d3}
+#leaderList small{display:block;color:#4c6683;font-size:.89rem}
+#numbering{width:100%;margin-top:12px}
+.course{padding:5px}
+.course .panorama{border-radius:17px 17px 0 0}
+#track{background:#495e7b;position:relative;border-block:5px solid #7389a6;border-radius:0 0 16px 16px}
+#track:after{content:"";position:absolute;top:0;bottom:0;right:5%;width:20px;background:repeating-conic-gradient(#fff 0 25%,#15243d 0 50%) 0 0 / 20px 20px}
+.lane{height:49px;position:relative;margin-inline:5.5%}
+#blueLane{border-top:3px dashed #dce4eb}
+.lane svg{position:absolute;z-index:1;width:clamp(47px,8%,84px);bottom:5px;transform:translateX(-50%);color:#ff574a;transition:left .7s ease}
+#carBlue{color:#57baff}
+#lobby .raceBar{margin:24px 0 16px}
+.raceBar .modes button{padding:9px 19px}
+#raceMenu{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#raceMenu button{display:flex;flex-direction:column;justify-content:start;min-height:220px;gap:9px;padding:17px 12px;border-top:6px solid #4788e1}
+#raceMenu button:nth-child(2){border-top-color:#30ad87}
+#raceMenu button:nth-child(3){border-top-color:#8361d3}
+#raceMenu button:nth-child(4){border-top-color:#f7ad34}
+#raceMenu svg{width:91px;height:69px}
+#raceMenu .icon{color:#167b62;fill:#b7ead3;stroke-width:1.4}
+#raceMenu strong{font:600 1.42rem/1.1 var(--display)}
+#raceMenu span{color:#506886;font-size:1rem;line-height:1.24;font-weight:730}
+#raceMenu small{margin-top:auto;background:#e6f2ff;color:#1458a9;border-radius:10px;padding:7px 12px;font-size:.96rem}
+#raceRules{text-align:center;margin-top:20px;font-size:1rem}
+#raceCard{margin-top:20px}
+#raceQuestion{font-size:1.5rem;line-height:1.26;margin:10px 0 17px}
+#raceQuestion:focus,#leaderName:focus{outline:none}
+#raceAnswers{grid-template-columns:repeat(3,minmax(0,1fr))}
+#raceAnswers .answer{font-size:1.02rem;padding:12px;gap:10px}
+#raceAnswers svg{width:45px;height:38px;fill:#3981d4;flex-shrink:0}
+#raceAnswers svg+b{display:none}
+#garage{font-size:.95rem;min-height:36px;padding:6px 12px}
+#raceNote{font-size:1.06rem}
+#raceButtons{justify-content:flex-end}
+#raceButtons .gold{max-width:300px}
+#civics:has(#gameRoom:not([hidden])) #instruction{white-space:pre-wrap}
+@media(max-width:850px){
+#presidentRoom{grid-template-columns:1fr}
+#leaderList{height:222px}
+#raceMenu{grid-template-columns:1fr 1fr}
+#raceMenu button{min-height:155px}
+#raceAnswers{grid-template-columns:1fr}
+#raceAnswers svg{height:28px}
+#raceAnswers .answer{min-height:46px;padding:8px 12px}
+}
+@media(max-width:650px){
+.leaderText,.leaderBrowse,#raceCard{padding:15px}
+#leaderName{font-size:1.6rem}
+#leaderClue,#leaderFact,#raceNote{font-size:1rem}
+.raceActions{gap:7px}
+.raceActions button{min-height:45px;font-size:.9rem;padding:6px 9px;line-height:1.2}
+#raceMenu{gap:10px}
+#raceMenu button{gap:6px;padding:9px 6px}
+#raceMenu svg{height:46px;width:60px}
+#raceMenu strong{font-size:1.15rem}
+#raceMenu span,#raceMenu small{font-size:.89rem}
+#raceMenu small{padding:5px 8px}
+#lobby .raceBar{margin:14px 0 12px}
+.raceBar h2,#raceQuestion{font-size:1.22rem}
+.raceBar .modes button{font-size:.9rem;padding:7px 10px}
+.lane{height:32px;margin-inline:9%}
+#track:after{right:7%;width:14px;background-size:14px 14px}
+.lane svg{bottom:3px}
+#raceCard{margin-top:13px}
+.course .panorama{width:144%;margin-left:-22%}
+#raceRules{font-size:.94rem}
+.eyebrow{font-size:.94rem}
+#garage{font-size:.88rem;padding:6px 9px}
+}

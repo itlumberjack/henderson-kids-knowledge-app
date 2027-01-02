@@ -309,6 +309,10 @@ byId("startAgain").onclick=()=>{
   };
 };
 const activityInfo={
+  presidents:["U.S. Presidents","Meet the leaders in order or look up a name.","presidentRoom",
+    ()=>modal("Meet the presidents","<p>Pick a name or number, or use Next to explore in order. Read each clue and try to remember the name. Play Presidents Cup for six challenges.</p><p>Choose Games for a two-player race.</p>")],
+  games:["Game Room","","gameRoom",
+    ()=>modal("How to race","<p>Choose Solo or 2 players and pick a race. Answer six questions. A first try earns two points. A retry earns one. Each point moves your car forward.</p><p>In Solo, earn all 12 points to collect a trophy. In 2 players, take turns on one device. Red goes first. Each player gets three turns. The higher score wins.</p><p>After the race you can practice missed questions. Leaving the race ends the round. Solo best scores stay in this browser.</p>")],
   map:["U.S. Map Challenge","",null,mapHelp],
   constitution:["The U.S. Constitution","Pick an answer and find out why it matters.","lesson",
     ()=>modal("How to play","<p>Choose a chapter and answer five questions. If you miss one, use the explanation to try again. The study guide has interactive cards and practice questions.</p><p>Correct answers are saved in this browser. Practice a completed chapter as often as you like.</p>")],
@@ -324,11 +328,13 @@ function route(){
   if(dialog.open)dialog.close();
   cancelLetter();
   const key=location.hash.slice(1);
-  activity=Object.hasOwn(activityInfo,key)?key:"map";
+  activity=key==="presidents-cup"?"games":Object.hasOwn(activityInfo,key)?key:"map";
   const [title,instruction,panel,help]=activityInfo[activity];
   byId("mapGame").hidden=byId("journal").hidden=activity!=="map";
   byId("civics").hidden=activity==="map";
   byId("studyLink").hidden=activity!=="constitution";
+  byId("gameLink").setAttribute("aria-current",activity==="games"?"page":"false");
+  byId("startAgain").hidden=["games","presidents"].includes(activity);
   const navKey=activity==="study"?"constitution":activity;
   document.querySelectorAll(".activities a").forEach(a=>a.setAttribute("aria-current",a.hash==="#"+navKey?"page":"false"));
   document.title="State Quest • "+title;
@@ -339,6 +345,12 @@ function route(){
     textAt("instruction",instruction);
     let sources=links.slice(0,3);
     switch(activity){
+      case "presidents":sources=presidentLinks;showLeader(leaderIndex);break;
+      case "games":
+        sources=rallyLinks;
+        if(key==="presidents-cup"){players=1;lobby();startRace(0,presidents[leaderIndex])}
+        else lobby();
+        break;
       case "branches":
         sources=[["Branches of government","https://www.usa.gov/branches-of-government"],links[0]];
         refreshMail(); break;
