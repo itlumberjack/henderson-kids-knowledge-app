@@ -7,7 +7,7 @@ const node = id => {
   if(!nodes.has(id)) nodes.set(id, {
     getBoundingClientRect:()=>({top:0,bottom:20}),focus(){},classList:{add(){},remove(){},toggle(){}},
     setAttribute(){},addEventListener(){},querySelectorAll(){return []},querySelector(){return node('text')},
-    showModal(){},close(){},style:{}, textContent:''
+    showModal(){},close(){},style:{setProperty(){}}, textContent:''
   })
   return nodes.get(id)
 }
@@ -281,5 +281,94 @@ for(const i of range(4)){
 }
 assert.equal(loadMail().counts[1],1)
 assert.equal(readCivics().quiz.marks[0],1)
+
+// The dashboard imports existing work without changing the game records.
+Object.assign(course,freshCourse())
+location.hash=""
+route()
+assert.equal(activity,"course")
+assert.equal(course.levels[3],1)
+assert.equal(course.levels[7],1)
+assert.equal(coursePercent(),0)
+assert.equal(pools.length,12)
+for(const bank of pools){
+  assert.ok(bank.length>=5)
+  for(const q of bank){
+    assert.equal(new Set(q.options).size,3)
+    assert.ok(q.options[q.right] && q.prompt && q.note)
+    if(q.shape)assert.equal(shapes[q.shape].name,q.options[q.right])
+  }
+}
+const pickCorrect=t=>t.order.indexOf(pools[t.s][t.q].right)
+function finishRun(missed=[]){
+  const run=course.active
+  for(let i=run.answers.length;i<run.items.length;i++){
+    const choice=pickCorrect(run.items[i])
+    pickPath(missed.includes(i)?(choice+1)%3:choice)
+    pickPath(choice)
+    assert.equal(run.answers.length,i+1)
+    byId("continueCheck").onclick()
+  }
+  assert.equal(course.active,null)
+  assert.equal(byId("report").hidden,false)
+  assert.equal(loadCourse().last.run.items.length,run.items.length)
+}
+byId("continueCourse").onclick()
+assert.equal(course.active.kind,"practice")
+const firstCourseItem=course.active.items[0]
+pickPath((pickCorrect(firstCourseItem)+1)%3)
+byId("pauseCheck").onclick()
+assert.equal(byId("continueCourse").textContent,"Resume")
+Object.assign(course,loadCourse())
+assert.equal(course.active.answers.length,1)
+byId("continueCourse").onclick()
+finishRun()
+assert.equal(course.levels[0],3)
+assert.equal(coursePercent(),8)
+assert.equal(percent(unitSkills(0)),33)
+assert.equal(course.review[0][0],firstCourseItem.q)
+assert.match(byId("reportScore").textContent,/4 of 5/)
+byId("toPath").onclick()
+byId("lastResults").onclick()
+assert.equal(course.levels[0],3)
+requestCheck("practice",0)
+assert.ok(course.active.items.some(item=>item.q===firstCourseItem.q))
+finishRun()
+assert.equal(course.review[0].length,0)
+assert.equal(course.levels[0],3)
+for(const u of range(4)){
+  for(const s of unitSkills(u)){
+    if(s===0)continue
+    doNext()
+    assert.equal(course.active.index,s)
+    finishRun()
+    assert.equal(course.levels[s],3)
+  }
+  doNext()
+  assert.equal(course.active.kind,"unit")
+  assert.equal(course.active.index,u)
+  assert.equal(course.active.items.length,6)
+  finishRun()
+  assert.ok(unitSkills(u).every(s=>course.levels[s]===4))
+}
+assert.equal(coursePercent(),100)
+doNext()
+assert.equal(course.active.kind,"challenge")
+assert.equal(new Set(course.active.items.map(t=>t.s)).size,12)
+const weak=course.active.items[0].s
+finishRun([0])
+assert.equal(course.levels[weak],3)
+assert.equal(coursePercent(),100)
+assert.equal(recommendation().index,unitOf(weak))
+assert.equal(nextLevel(3,0,2),2)
+assert.equal(nextLevel(0,3,5),2)
+assert.equal(nextLevel(0,2,5),1)
+assert.equal(nextLevel(2,2,2),3)
+assert.equal(nextLevel(4,1,2),3)
+assert.equal(nextLevel(0,1,1),2)
+assert.equal(validRun({kind:"unit",index:9,items:[],answers:[]}),false)
+assert.equal(loadMail().counts[1],1)
+assert.equal(readCivics().quiz.marks[0],1)
 `,{window:{addEventListener(){},scrollTo(){},innerHeight:900},location:{hash:""},document:{getElementById:node,querySelector:node,querySelectorAll(){return []}},assert,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},setTimeout(){},clearTimeout(){}})
 console.log('Passed 47 presidencies, all four races in solo and two-player modes, 50 states, 50 capitals, 35 study cards, review lists, 20 quiz questions, 3 seven-step bill puzzles, 18 branch deliveries, retries, hints, progress, practice, completion and independent resets.')
+console.log("Passed 12 skill practices, 4 unit tests, course challenge, saved rounds, last results, missed questions, skill gains and drops.")

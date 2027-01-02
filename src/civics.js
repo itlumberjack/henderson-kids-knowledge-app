@@ -309,6 +309,7 @@ byId("startAgain").onclick=()=>{
   };
 };
 const activityInfo={
+  course:["My learning path","",null,()=>levelsHelp()],
   presidents:["U.S. Presidents","Meet the leaders in order or look up a name.","presidentRoom",
     ()=>modal("Meet the presidents","<p>Pick a name or number, or use Next to explore in order. Read each clue and try to remember the name. Play Presidents Cup for six challenges.</p><p>Choose Games for a two-player race.</p>")],
   games:["Game Room","","gameRoom",
@@ -328,14 +329,19 @@ function route(){
   if(dialog.open)dialog.close();
   cancelLetter();
   const key=location.hash.slice(1);
-  activity=key==="presidents-cup"?"games":Object.hasOwn(activityInfo,key)?key:"map";
+  activity=["presidents-cup","park-race","civic-race"].includes(key)?"games":Object.hasOwn(activityInfo,key)?key:"course";
   const [title,instruction,panel,help]=activityInfo[activity];
   byId("mapGame").hidden=byId("journal").hidden=activity!=="map";
-  byId("civics").hidden=activity==="map";
+  byId("civics").hidden=activity==="map"||activity==="course";
+  byId("learning").hidden=activity!=="course";
+  byId("pathLink").setAttribute("aria-current",activity==="course"?"page":"false");
+  byId("browseActivities").open=false;
+  byId("how").hidden=activity==="course";
+  if(activity==="course"){openedUnit=null;showOverview()}
   byId("studyLink").hidden=activity!=="constitution";
   byId("gameLink").setAttribute("aria-current",activity==="games"?"page":"false");
   byId("startAgain").hidden=["games","presidents"].includes(activity);
-  const navKey=activity==="study"?"constitution":activity;
+  const navKey=activity;
   document.querySelectorAll(".activities a").forEach(a=>a.setAttribute("aria-current",a.hash==="#"+navKey?"page":"false"));
   document.title="State Quest • "+title;
   byId("how").onclick=help;
@@ -349,6 +355,7 @@ function route(){
       case "games":
         sources=rallyLinks;
         if(key==="presidents-cup"){players=1;lobby();startRace(0,presidents[leaderIndex])}
+        else if(key==="park-race"||key==="civic-race"){players=1;lobby();startRace(key==="park-race"?1:2)}
         else lobby();
         break;
       case "branches":

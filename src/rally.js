@@ -158,6 +158,7 @@ function racePick(i){
   if(!current||attempts.includes(i)||attempts.includes(current.right))return;
   attempts.push(i);
   if(i===current.right&&!review){
+    if(players===1)soloCredit(current.prompt);
     scores[turn%players]+=attempts.length===1?2:1;
     if(attempts.length>1)misses.push(current);
     if(players===1&&turn===deck.length-1){

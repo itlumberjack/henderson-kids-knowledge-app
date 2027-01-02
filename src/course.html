@@ -1,0 +1,64 @@
+<main id="learning" class="wrap" hidden>
+  <p id="storageWarning" role="alert" hidden>This browser can’t save progress. Keep the page open to continue.</p>
+  <section id="overview">
+    <div class="pathTitle">
+      <h1>My learning path</h1>
+      <button id="levelsHelp"><svg class="icon"><use href="#help"/></svg>How levels work</button>
+    </div>
+    <div class="courseLayout">
+      <div id="suggested" class="sheet">
+        <svg viewBox="0 0 370 230" class="trail" aria-hidden="true">
+          <circle cx="263" cy="72" r="53" fill="#fff3ae"/><circle cx="263" cy="72" r="45" fill="#ffda58"/>
+          <use href="#cloud" transform="translate(31 61) scale(.7)"/><use href="#cloud" transform="translate(277 84) scale(.7)"/>
+          <use href="#gull" x="168" y="47"/><use href="#gull" transform="translate(201 33) scale(.65)"/>
+          <path fill="#73b7df" d="M0 174 92 87l44 39 53-56 83 89 56-44 60 41v74H0Z"/>
+          <path fill="#e8faff" d="m54 123 38-36 37 33-31-10-10 12-6-11zm100-16 35-37 42 46-33-16-9 11-10-11Z"/>
+          <path fill="#5ab587" d="M0 158Q83 115 201 164T380 129V230H0Z"/>
+          <path fill="#a1da73" d="M0 189q55-30 140-10t230-10v64H0Z"/>
+          <path fill="#ffedb8" d="M125 173q120 11 10 31-31 5 50 26H96q-45-23 26-33t3-24"/>
+          <use href="#pine" x="62" y="190"/><use href="#pine" transform="translate(31 186) scale(.65)"/>
+          <use href="#pine" transform="translate(351 186) scale(.9)"/>
+          <g transform="translate(163 72) scale(1.31)"><!-- @guideBird --></g>
+        </svg>
+        <div class="suggestText">
+          <div id="upLabel"></div><h2 id="upTitle"></h2>
+          <p id="upNote"></p><button id="continueCourse" class="gold">Start practice</button>
+        </div>
+      </div>
+      <aside id="masterySide">
+        <section class="sheet" id="courseStats">
+          <h2>Course mastery</h2>
+          <div class="masteryTotal"><strong id="masteryRing"></strong><div id="masteryDetail"></div></div>
+          <div id="levelCounts"></div>
+          <button id="lastResults" hidden>Last results</button>
+        </section>
+        <section class="sheet" id="challengeBox">
+          <h2><svg class="icon"><use href="#stack"/></svg>Course challenge</h2>
+          <p>Try one question from each skill. See what you know across all four units.</p>
+          <button class="secondary" id="challenge">Start 12 questions</button>
+        </section>
+      </aside>
+      <div id="courseUnits"></div>
+    </div>
+  </section>
+  <section id="assessment" hidden>
+    <div class="pathTitle"><button id="pauseCheck" class="secondary">Save &amp; exit</button><strong id="checkProgress"></strong></div>
+    <article class="sheet checkSheet">
+      <progress id="checkMeter" aria-label="Questions answered"></progress>
+      <div id="checkBody">
+        <div class="eyebrow" id="checkSkill"></div>
+        <h1 id="checkPrompt" tabindex="-1"></h1>
+        <div id="checkShape"></div>
+        <div class="answerGrid" id="pathAnswers"></div>
+        <div class="learningNote" role="status" id="pathNote"></div>
+        <div id="checkActions"><button class="gold" id="continueCheck" hidden>Next question</button></div>
+      </div>
+    </article>
+  </section>
+  <section id="report" class="sheet checkSheet" hidden>
+    <div class="eyebrow" id="reportTitle"></div>
+    <h1 id="reportScore" tabindex="-1"></h1>
+    <p id="reportSummary"></p><div id="reportRows"></div>
+    <div class="raceActions"><button class="secondary" id="toPath">My course</button><button class="gold" id="afterCheck"></button></div>
+  </section>
+</main>

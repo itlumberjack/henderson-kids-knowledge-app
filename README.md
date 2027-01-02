@@ -1,6 +1,15 @@
 # State Quest
 
-Eight U.S. history and civics activities in one offline-capable HTML file. Open `index.html` in a modern browser or serve it from a static host. The app requires no installation, tracking scripts or player accounts. Source links open external sites only when selected.
+A U.S. history and geography course with eight activities in one offline-capable HTML file. Open `index.html` in a modern browser or serve it from a static host. The app requires no installation, tracking scripts or player accounts. Source links open external sites only when selected.
+
+## My course
+
+The default screen (`#course`) groups 12 skills into geography, the Constitution, government and presidents. Each skill has study notes, a link to a related activity and a five-question practice round. Any unit or skill is open from the start. The suggested next step resumes the current round, recommends practice for the first skill below Proficient, then recommends a unit test to reach Mastered.
+
+- With five practice questions, three correct earns Familiar and four or five earns Proficient. A lower score moves down one level, with Attempted as the floor.
+- A unit test asks two questions per skill. The course challenge asks one per skill. Getting all questions for a skill right moves it to Familiar, from Familiar to Proficient or from Proficient to Mastered. Getting none right drops it one level, with Attempted as the floor. One of two earns at least Familiar and at most Proficient.
+- Unit and course percentages count skills at Proficient or Mastered. Missed questions come back in later rounds. Game results with retries can give credit up to Familiar. Matching solo race answers can start a skill. Two-player results do not affect mastery.
+- The browser stores skill levels, review items, one unfinished round and the most recent result under `statequest-course-v1`. Progress is local to the browser and site. Starting over in a game leaves course levels intact.
 
 ## Activities
 
@@ -17,11 +26,13 @@ Progress stays in this browser, when available, under `stateQuest-v1`, `civics-p
 
 ## Development
 
-Use Node.js 18 or later. No packages are required. Edit `src/presidents.js` for the timeline, `src/rally.js` for the races, `src/study-data.js` for capital names and card exercises, `src/lessons.js` for the Constitution and bill activities, `src/branches.js` for the mail game, `src/history.js` for state stories, and the associated CSS, HTML, SVG and JavaScript files for the game and interface. The first answer in each source question is correct. The app shuffles choices and bill steps for play.
+Use Node.js 18 or later. Course questions and grading are in `src/course-model.js`, with navigation and reports in `src/course.js`. No packages are required. Edit `src/presidents.js` for the timeline, `src/rally.js` for the races, `src/study-data.js` for capital names and card exercises, `src/lessons.js` for the Constitution and bill activities, `src/branches.js` for the mail game, `src/history.js` for state stories, and the associated CSS, HTML, SVG and JavaScript files for the game and interface. The first answer in each source question is correct. The app shuffles choices and bill steps for play.
 
 Run `node build.mjs` to regenerate the standalone page, then `node test.mjs` to run game logic tests. The tests use a small simulated DOM and cover all eight activities, independent resets, completion, incorrect answers and saved progress. Test drag, tap, keyboard and layout changes in a browser as well.
 
 ## Sources and credits
+
+- [Khan Academy overview of course and unit mastery](https://support.khanacademy.org/hc/en-us/articles/115002552631-What-are-Course-and-Unit-Mastery). State Quest uses its own scoring thresholds.
 
 - [Miller Center presidential biographies](https://millercenter.org/president), [Library of Congress chronology](https://guides.loc.gov/presidents-portraits/chronological) and [White House](https://www.whitehouse.gov/administration/donald-j-trump/)
 - [National parks by state](https://www.nps.gov/aboutus/national-park-system.htm) and [state and local elections](https://www.usa.gov/state-local-elections)
